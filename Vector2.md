@@ -1,5 +1,3 @@
-<h2>Vector2</h2>
-
 <h3>Description</h3>
 A universal container for two numbers representing horizontal (<code>x</code>) and vertical (<code>y</code>) parameters of a point in a two-dimensional space.
 <br>
