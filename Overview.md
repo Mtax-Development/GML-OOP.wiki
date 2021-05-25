@@ -1,0 +1,104 @@
+This page contains a general overview introducing to the ways <b>GML-OOP</b> works.
+<hr>
+
+<h3>Construction</h3>
+Each constructor has multiple construction types, which allow them to be constructed based on different information they are provided. The most generic one is tagged to be suggested by the GameMaker Studio 2 code editor tooltip and is usually referred to as the "New constructor", in which case its arguments are not listed alongside other constructor types above the code of the constructor, as it is done by the tags. Every constructor also has a "Constructor copy" construction type, which will cause them to duplicate the properties of the constructor of the same type as itself, when they are provided as the first argument.
+<br>
+<br>
+All construction arguments are always saved in the <code>argument_original</code> array, which is not used by the <b>GML-OOP</b> code and is created for the reference by the user. The arguments are then parsed in the <code>construct()</code> method, which is the only method that is generally not intended to be manually run. The <code>isFunctional()</code> method can be called at any point after construction in each constructor to confirm that the constructor has been constructed properly and is keeping its ability to function.
+<br>
+<br>
+Since the <code>construct()</code> method and <code>argument_original</code> variable are relevant only for the construction and their purpose is the same for all constructors, they are not listed in the documentation page of each constructor.
+
+<hr>
+<h3>Properties and methods</h3>
+In the context of this project, the word "property" refers to a non-method variable that the constructor creates in itself, which then can be read. Some can be freely modified, others are crucial for the functionality of the constructor. The type and modifiability of each is noted on the documentation page of each constructor. The word "method" refers to a static variable that holds a function declared originally by the constructon upon its construction.
+<br>
+<br>
+After creating a constructor with the <code><b><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/new.htm">new</a></b></code> operator or returned from a function, its properties and methods can be used while the construction is functional. All properties are declared as variables in the <code>construct()</code> method and all useable methods are declared below it. Methods have to be called using their name ended with a pair of curly baskets. Using their name without them will cause GameMaker Studio 2 to read the variable that stores the function, rather than actually call that function.
+<br>
+<br>
+If the construction failed, all its properties will be declared either as <code>{undefined}</code>, which can be stringified if the property was meant to be a string. The methods will be declared regardless, but will not fully execute if called while the constructor is not functional. Most methods first check if their constructor is useable and will create an <b><a href="https://github.com/Mtax-Development/GML-OOP/wiki/ErrorReport">ErrorReport</a></b> if the execution was not possible, with the intention of notifying the user about the nature of the error. This by itself will not cause a crash of the application if not specifically configured to do so, but will alter the result of the <code><b><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/return.htm">return</a></b></code> statement to the one documented as returned "On error".
+
+<hr>
+<h3>Arguments</h3>
+Every argument used in construction or to call a method is documented, either directly in code above the constructor or method, or in this documentation, in a more detailed way. Their type is documented first and followed by its name.
+<br>
+<br>
+Most of the arguments are optional, aside from the ones that are vital to execute the code. Optional arguments are be noted with a question mark after their name and can be skipped by either not providing them or specifying them as <code>{undefined}</code>. In that case, the code will be executed in a way that either does not use the information otherwise provided by that argument or by replacing it with a default value that is the most similar to skipping the feature that the argument interacts with.
+<br>
+<br>
+<b>GML-OOP</b> constructors can often be specified as an argument, which is done through variable referring to them or by constructing them directly while listing an argument.
+<br>
+<br>
+Some arguments can be repeated if noted with three dots after their name. If more than one arguments are listed in such a way, all of them can be repeated and it has to be done by specifying all of them in the exact order as they are listed in, each time they are repeated.
+
+<hr>
+<h3>Element constructors</h3>
+Some constructors have their code declared inside of the code of other constructors, being subsidiary to them. Such constructors are referred to as the element constructors. They cannot be constructed globally, only within the scope of the constructor in which their code was declared in, so they can be constructed using its method or a <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a></code> statement. Aside from that, element constructors are not functionally different from other constructors, including the fact that they also can have their own element constructors.
+
+<hr>
+<h3>Data type listing</h3>
+Each property, argument or a returned value can accept one or multiple data types. They are either of a data type used normally GameMaker Language or a <b>GML-OOP</b> constructor. Recognized data types will be listed in curly brackets, separated by a vertical bar if multiple data types are relevant in the context. If a <b>GML-OOP</b> constructor can be specified as an argument, its exact name will be listed, including capital letters. All other data types are listed fully in lowercase. Non-constructor listings can also narrow the data type to more specific values or formats, as written after a colon. If an array is applicable, it will be listed with square brackets after its recognized data type and it can only contain values of that data type. Arrays are listed separately if a non-array value of the same type is also applicable.
+<br>
+<br>
+Since <code>{undefined}</code> is used to skip all optional arguments, it is not listed as an acceptable data type for such arguments, but will still work. Methods that return nothing, but have their call assigned to a variable will set it to <code>{undefined}</code>.
+<br>
+<br>
+Examples of data type listing are the following: <code>{int}</code>, <code>{real|<b><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Range">Range</a></b>}</code>, <code>{real|real[]}</code>, <code>{int:color}</code>, <code>{string:path}</code>, <code>{undefined}</code>.
+<br>
+<br>
+Listed below are the descriptions of data type keywords that refer to concepts found natively in GameMaker Language.
+<br>
+<br>
+<table>
+    <tr>
+    <td><b>Keyword</b></td>
+    <td><b>Description</b></td>
+    </tr>
+    <tr>
+    <td>{void}</td> <td>Refers to the act of not inputing any value as an argument.</td>
+    </tr>
+    <tr>
+    <td>{any}</td> <td>Any other data type can be in its place. If noted as <code>{any:string}</code>, the value will be stringified when used.</td>
+    </tr>
+    <tr>
+    <td>{undefined}</td> <td>A value literally declared as <code>undefined</code>, a unique data type in GameMaker Language that is not shared with any other data types. It always stringifies as it is written. A function or method that would not return any value will always return <code>undefined</code> on attempt to read its result.</td>
+    </tr>
+    <tr>
+    <td>{bool}</td> <td>A boolean value. Can be either a <code>true</code> or <code>false</code> constant (corresponding <code>1</code> and <code>0</code> respectively), a result of a conditional statement or a value. A numerical value that is higher than <code>0.5</code> is treated as <code>true</code> and any other values is treated as <code>false</code>.</td>
+    </tr>
+    <tr>
+    <td>{int}</td> <td>An integer number. Refers to a whole number without a fraction. Specifying a number with a fraction in its place is not errorous, but can cause unexpected behavior, as how it will be treated in each function by GameMaker Studio 2 is not disclosed. Most of features in GameMaker Studio 2 are referred to through an integer ID number, in which case the name of the required resource ID will be listed after a colon.</td>
+    </tr>
+    <tr>
+    <td>{real}</td> <td>A number that is either an integer or has a fraction. While <code>Infinity</code> and <code>NaN</code> are technically treated as real numbers, they are never expected to work in <b>GML-OOP</b> and can cause unexpected behavior.</td>
+    </tr>
+    <tr>
+    <td>{string}</td> <td>A line of text of any length declared in quotation marks. If noted as <code>{string:path}</code> it has to follow a file path format unique to the function it is being used with.</td>
+    </tr>
+    <tr>
+    <td>{char}</td> <td>A string containing exactly one character.</td>
+    </tr>
+    <tr>
+    <td>{struct}</td> <td>A struct that was not constructed by one of <b>GML-OOP</b> constructors.</td>
+    </tr>
+    <tr>
+    <td>{function}</td> <td>Either a native GameMaker Language function, a method declared to a variable or a <a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Script_Functions.htm"><b>function</b></a> statement directly specified as an argument.</td>
+    </tr>
+    <tr>
+    <td>{constant}</td>
+    <td>A numeric value referred to by a constant used in GameMaker Studio 2. The begining of the name of the relevant group of constants is always written after a colon and ended with an asterisk where the name similarities end. Note that some groups of constants are named similarly and cannot be differentiated in such a way. The relevant constants will be listed on the relevant documentation pages.</td>
+    <tr>
+    <td>{pointer}</td> <td>A pointer to a location in the memory. While <code>pointer_null</code> and <code>pointer_invalid</code> are technically treated as pointer they are never expected to work in <b>GML-OOP</b> and can cause unexpected behavior, although they can be returned if a valid pointer could not be returned.</td>
+    </tr>
+    <tr>
+    <td>{self}</td> <td>Used in constructor or instance code or in a <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a></code> statement. Refers to the constructor or instance currently running the code, which can be used either to refer to its own methods and properties or return that constructor or instance as a result of a method call. Internally treated as the value <code>-1</code>.</td>
+    </tr>
+    <tr> <td>{all}</td> <td>Used either while specifying instances to collectively refer to all active ones in the current room or as an argument if listed directly to alter the result, most often to scope the number of affected elements to all existing ones. Internally treated as the value <code>-3</code>.</td>
+    </tr>
+    <tr>
+    <td>{noone}</td> <td>Returned if a constructor or an instance would be returned, but was not possible to. Internally treated as the value <code>-4</code>.</td>
+    </tr>
+    </tr>
+</table>
