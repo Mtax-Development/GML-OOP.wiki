@@ -81,7 +81,7 @@ Listed below are the descriptions of data type keywords that refer to concepts f
     <td>{char}</td> <td>A string containing exactly one character.</td>
     </tr>
     <tr>
-    <td>{struct}</td> <td>A struct that was not constructed by one of <b>GML-OOP</b> constructors.</td>
+    <td>{struct}</td> <td>A struct of any type, not necessarily constructed by one of <b>GML-OOP</b> constructors.</td>
     </tr>
     <tr>
     <td>{function}</td> <td>Either a native GameMaker Language function, a method declared to a variable or a <a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Script_Functions.htm"><b>function</b></a> statement directly specified as an argument.</td>
