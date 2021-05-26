@@ -14,6 +14,9 @@ The core of the design of this project is to provide an additional layer of code
 <hr>
 <h3>Altered workflow</h3>
 Attempting to use this project to its full extent will change the way the code is written. This elevates the learning curve of the codebase of a project created using it and therefore can increase difficulty of understanding and communication for the programmers unfamiliar with this project or the ones created with it.
+<br>
+<br>
+Constructors and their methods in general can be erroneous if a resource with the exact same name exists in the project. This necessitates extra attention to ensure that none of pre-existing or later added assets share names with the contents of <b>GML-OOP</b>.
 
 <hr>
 <h3>Intended use</h3>
