@@ -16,7 +16,7 @@
     <summary>Containers</summary>
     <blockquote>
         <details>
-            <summary>Angle</summary>
+            <summary><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Angle">Angle</a></summary>
             <blockquote>
                 <details>
                     <summary>Management</summary>
