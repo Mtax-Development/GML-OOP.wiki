@@ -33,6 +33,8 @@
                 <details>
                     <summary>Setters</summary>
                         <blockquote>
+                            &#x25cf; set()
+                            <br>
                             &#x25cf; modify()
                         </blockquote>
                 </details>
@@ -235,6 +237,8 @@
                             <br>
                             &#x25cf; interpolate()
                             <br>
+                            &#x25cf; percent()
+                            <br>
                             &#x25cf; randomReal()
                             <br>
                             &#x25cf; randomInt()
@@ -270,15 +274,19 @@
                         <blockquote>
                             &#x25cf; equals()
                             <br>
+                            &#x25cf; percent()
+                            <br>
                             &#x25cf; isBoundary()
                         </blockquote>
                 </details>
                 <details>
                     <summary>Setters</summary>
                         <blockquote>
-                            &#x25cf; add()
+                            &#x25cf; modify()
                             <br>
-                            &#x25cf; addWrap()
+                            &#x25cf; modifyWrap()
+                            <br>
+                            &#x25cf; modifyBounce()
                             <br>
                             &#x25cf; interpolate()
                             <br>
@@ -311,13 +319,25 @@
                         </blockquote>
                 </details>
                 <details>
+                    <summary>Getters</summary>
+                        <blockquote>
+                            &#x25cf; getMinimum()
+                            <br>
+                            &#x25cf; getMaximum()
+                        </blockquote>
+                </details>
+                <details>
                     <summary>Setters</summary>
                         <blockquote>
+                            &#x25cf; approach()
+                            <br>
                             &#x25cf; mirror()
                             <br>
                             &#x25cf; mirrorX()
                             <br>
                             &#x25cf; mirrorY()
+                            <br>
+                            &#x25cf; set()
                         </blockquote>
                 </details>
                 <details>
@@ -415,6 +435,11 @@
                             &#x25cf; quotientX()
                             <br>
                             &#x25cf; quotientY()
+                            <br>
+                            &#x25cf; getMinimum()
+                            <br>
+                            &#x25cf; getMaximum()
+                            <br>
                         </blockquote>
                 </details>
                 <details>
@@ -428,6 +453,8 @@
                             <br>
                             &#x25cf; divide()
                             <br>
+                            &#x25cf; approach()
+                            <br>
                             &#x25cf; flip()
                             <br>
                             &#x25cf; mirror()
@@ -435,6 +462,8 @@
                             &#x25cf; mirrorX()
                             <br>
                             &#x25cf; mirrorY()
+                            <br>
+                            &#x25cf; set()
                             <br>
                             &#x25cf; setCursor()
                         </blockquote>
@@ -499,6 +528,10 @@
                             <br>
                             &#x25cf; getDistance()
                             <br>
+                            &#x25cf; getMinimum()
+                            <br>
+                            &#x25cf; getMaximum()
+                            <br>
                             &#x25cf; getMiddle()
                             <br>
                             &#x25cf; getMiddleX()
@@ -518,6 +551,8 @@
                             &#x25cf; multiply()
                             <br>
                             &#x25cf; divide()
+                            <br>
+                            &#x25cf; approach()
                             <br>
                             &#x25cf; flip()
                         </blockquote>
@@ -1064,6 +1099,29 @@
                             &#x25cf; remove()
                             <br>
                             &#x25cf; sort()
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>Conversion</summary>
+                        <blockquote>
+                            &#x25cf; toString()
+                        </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
+            <summary>SpriteDraw</summary>
+            <blockquote>
+                <details>
+                    <summary>Management</summary>
+                        <blockquote>
+                            &#x25cf; isFunctional()
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>Execution</summary>
+                        <blockquote>
+                            &#x25cf; render()
                         </blockquote>
                 </details>
                 <details>
