@@ -1,4 +1,3 @@
-<h2>Directory ignore list</h2>
 This page contains directory listing that can be added to a <code>.gitignore</code> file in the main folder of a git repository. If done so, <b>GML-OOP</b> files that have been included in a GameMaker Studio 2 project will be ignored while creating new commits. The main file of the GameMaker Studio 2 project will still expect these files to exist among the project files when it is opened, so they should either already exist in there or be imported after opening it.
 
 <h3>.gitignore</h3>
