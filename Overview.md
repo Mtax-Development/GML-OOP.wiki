@@ -42,7 +42,7 @@ Some constructors have their code declared inside of the code of other construct
 Each property, argument or a returned value can accept one or multiple data types. They are either of a data type used normally GameMaker Language or a <b>GML-OOP</b> constructor. Recognized data types will be listed in curly brackets, separated by a vertical bar if multiple data types are relevant in the context. If a <b>GML-OOP</b> constructor can be specified as an argument, its exact name will be listed, including capital letters. All other data types are listed fully in lowercase. Non-constructor listings can also narrow the data type to more specific values or formats, as written after a colon. If an array is applicable, it will be listed with square brackets after its recognized data type and it can only contain values of that data type. Arrays are listed separately if a non-array value of the same type is also applicable.
 <br>
 <br>
-Since <code>{undefined}</code> is used to skip all optional arguments, it is not listed as an acceptable data type for such arguments, but will still work. Methods that return nothing, but have their call assigned to a variable will set it to <code>{undefined}</code>.
+Since <code>{undefined}</code> is used to skip all optional arguments, it is not listed as an acceptable data type for such arguments, but will still work. Methods that are documented to return nothing will return <code>{self}</code>.
 <br>
 <br>
 Examples of data type listing are the following: <code>{int}</code>, <code>{real|<b><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Range">Range</a></b>}</code>, <code>{real|real[]}</code>, <code>{int:color}</code>, <code>{string:path}</code>, <code>{undefined}</code>.
