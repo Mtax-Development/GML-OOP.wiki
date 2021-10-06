@@ -63,7 +63,7 @@ Listed below are the descriptions of data type keywords that refer to concepts f
     <td>{any}</td> <td>Any other data type can be in its place. If noted as <code>{any:string}</code>, the value will be stringified when used.</td>
     </tr>
     <tr>
-    <td>{undefined}</td> <td>A value literally declared as <code>undefined</code>, a unique data type in GameMaker Language that is not shared with any other data types. It always stringifies as it is written. A function or method that would not return any value will always return <code>undefined</code> on attempt to read its result.</td>
+    <td>{undefined}</td> <td>A value literally declared as <code>undefined</code>, a unique data type in GameMaker Language that is not shared with any other data types. It always stringifies as it is written. A function or method that would not return any value by default returns <code>undefined</code> on attempt to read its result, but methods of <b>GML-OOP</b> constructors will return <code>{self}</code> in such case.</td>
     </tr>
     <tr>
     <td>{bool}</td> <td>A boolean value. Can be either a <code>true</code> or <code>false</code> constant (corresponding <code>1</code> and <code>0</code> respectively), a result of a conditional statement or a value. A numerical value that is higher than <code>0.5</code> is treated as <code>true</code> and any other values is treated as <code>false</code>.</td>
