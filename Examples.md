@@ -110,3 +110,30 @@ The output of Data Structures is shortened, as they can have a potentially infin
 <br>
 <br>
 The constructors are automatically stringified while shown in the <a href="https://docs2.yoyogames.com/source/_build/2_interface/2_extras/debugging.html">Debugger</a>. Calling the <code>toString()</code> method in code allows for configuring the resulting string through the arguments. This has been done in the above example with the <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Stack">Stack</a> constructor to make the output multiline, as well as to change the number of elements shown and their length, in which case using the <code>all</code> constant removed these limits.
+
+<hr>
+<h3>Method chaining</h3>
+Each <b>GML-OOP</b> constructor method that is not documented to return anything will return <code>{self}</code>, which is the reference to the constructor of which the method was called. Calling a method directly off that result allows for multiple calls of methods of the same constructor by mentioning the starting constructor only one time. This is comparable to the use of the <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm">with</a></code> statement, however it does not change the scope in which the code is currently executed.  If a method returns a value, it cannot be chained from, unless that value is another struct containing a callable method.
+
+<h5><u>Setup</u></h5>
+<pre>
+exampleVector2 = <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>(5, -15);
+</pre>
+
+<h5><u>Inline</u></h5>
+<pre>
+<b>var</b> result = exampleVector2.<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.add()">add</a>(5).<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.multiply()">multiply</a>(exampleVector2).<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.sum()">sum</a>().x;
+</pre>
+
+<h5><u>Multiline</u></h5>
+<pre>
+<b>var</b> result = exampleVector2
+	      .<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.add()">add</a>(5)
+	      .<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.multiply()">multiply</a>(-1)
+	      .<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.sum()">sum</a>(exampleVector2)
+	      .x;
+</pre>
+
+The methods in a chain are executed in order from closest to the variable referring to the constructor and its values are updated instantly with each call, allowing for seamless operations, including the constructor using itself as an argument. The chain can be continued on a new constructor that was returned in a part of it. It can also end on a value that does not allow further chaining, which can then be set to a variable.
+
+Changes in whitespace are allowed in such chains if they are not breaking the naming of their elements. The use of semi-colon is supported only after the final element.
