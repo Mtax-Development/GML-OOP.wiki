@@ -29,7 +29,7 @@ The List has been automatically cleared during the construction, but it still ha
 
 <hr>
 <h3>Particle Type configuration</h3>
-This example will setup the properties of a Particle Type to demonstrate how <b>GML-OOP</b> interacts with the features of GameMaker Studio 2, as well as how constructors can be opareted through the <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm">with</a></code> statement.
+This example will setup the properties of a Particle Type to demonstrate how <b>GML-OOP</b> interacts with the features of GameMaker Studio 2, as well as how constructors can be operated through the <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm">with</a></code> statement.
 <br>
 <h5><u>Native GML</u></h5>
 <pre>
