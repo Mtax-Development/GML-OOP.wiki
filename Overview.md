@@ -66,7 +66,7 @@ Listed below are the descriptions of data type keywords that refer to concepts f
     <td>{undefined}</td> <td>A value literally declared as <code>undefined</code>, a unique data type in GameMaker Language that is not shared with any other data types. It always stringifies as it is written. A function or method that would not return any value by default returns <code>undefined</code> on attempt to read its result, but methods of <b>GML-OOP</b> constructors will return <code>{self}</code> in such case.</td>
     </tr>
     <tr>
-    <td>{bool}</td> <td>A boolean value. Can be either a <code>true</code> or <code>false</code> constant (corresponding <code>1</code> and <code>0</code> respectively), a result of a conditional statement or a value. A numerical value that is higher than <code>0.5</code> is treated as <code>true</code> and any other values is treated as <code>false</code>.</td>
+    <td>{bool}</td> <td>A boolean value. Can be either a <code>true</code> or <code>false</code> constant (corresponding <code>1</code> and <code>0</code> respectively), a result of a conditional statement or a value. A numerical value that is higher than <code>0.5</code> is treated as <code>true</code> and any other values are treated as <code>false</code>.</td>
     </tr>
     <tr>
     <td>{int}</td> <td>An integer number. Refers to a whole number without a fraction. Specifying a number with a fraction in its place is not errorous, but can cause unexpected behavior, as how it will be treated in each function by GameMaker Studio 2 is not disclosed. Most of features in GameMaker Studio 2 are referred to through an integer ID number, in which case the name of the required resource ID will be listed after a colon.</td>
