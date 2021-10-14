@@ -2,7 +2,7 @@ This page contains directory listing that can be added to a <code>.gitignore</co
 
 <h3>.gitignore</h3>
 <pre>
-## GML-OOP (Beta Version 4)
+## GML-OOP (Beta Version 5)
 # Containers
 scripts/Angle/
 scripts/Color2/
