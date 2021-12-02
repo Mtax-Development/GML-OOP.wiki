@@ -38,6 +38,13 @@ Some arguments can be repeated if noted with three dots after their name. If mor
 Some constructors have their code declared inside of the code of other constructors, being subsidiary to them. Such constructors are referred to as the element constructors. They cannot be constructed globally, only within the scope of the constructor in which their code was declared in, so they can be constructed using its method or a <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a></code> statement. Aside from that, element constructors are not functionally different from other constructors, including the fact that they also can have their own element constructors.
 
 <hr>
+<h3>Event system</h3>
+Constructors which render graphics have an event system that can be set up through their <code>event</code> struct. This struct contains another structs named after the timing in which their respective event is triggered. Each has two properties: the <code>callback</code> property is a <code>{function}</code> called automatically on the event timing and the <code>argument</code> property is a value or an array of such provided to it. The scope of its call is the constructor running it.
+<br>
+<br>
+The properties of the <code>event</code> struct are declared with <code>{undefined}</code> values upon construction and are optional to being configured separately after that. The entire <code>event</code> struct can also be replaced with <code>{undefined}</code>, after which the event system is no longer operated by its constructor.
+
+<hr>
 <h3>Data type listing</h3>
 Each property, argument or a returned value can accept one or multiple data types. They are either of a data type used normally GameMaker Language or a <b>GML-OOP</b> constructor. Recognized data types will be listed in curly brackets, separated by a vertical bar if multiple data types are relevant in the context. If a <b>GML-OOP</b> constructor can be specified as an argument, its exact name will be listed, including capital letters. All other data types are listed fully in lowercase. Non-constructor listings can also narrow the data type to more specific values or formats, as written after a colon. If an array is applicable, it will be listed with square brackets after its recognized data type and it can only contain values of that data type. Arrays are listed separately if a non-array value of the same type is also applicable.
 <br>
