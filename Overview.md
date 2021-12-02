@@ -1,4 +1,4 @@
-This page contains a general overview introducing to the ways <b>GML-OOP</b> works.
+This page presents a general overview of how <b>GML-OOP</b> operates.
 <hr>
 
 <h3>Construction</h3>
