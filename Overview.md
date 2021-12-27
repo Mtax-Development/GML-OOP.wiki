@@ -67,7 +67,7 @@ Listed below are the descriptions of data type keywords that refer to concepts f
     <td>{void}</td> <td>Refers to the act of not inputing any value as an argument.</td>
     </tr>
     <tr>
-    <td>{any}</td> <td>Any other data type can be in its place. If noted as <code>{any:string}</code>, the value will be stringified when used.</td>
+    <td>{any}</td> <td>Any other non-void data type can be in its place. If noted along other data types, they will be handled differently. If noted as <code>{any:string}</code>, the value will be stringified when used.</td>
     </tr>
     <tr>
     <td>{undefined}</td> <td>A value literally declared as <code>undefined</code>, a unique data type in GameMaker Language that is not shared with any other data types. It always stringifies as it is written. A function or method that would not return any value by default returns <code>undefined</code> on attempt to read its result, but methods of <b>GML-OOP</b> constructors will return <code>{self}</code> in such case.</td>
