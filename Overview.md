@@ -64,7 +64,7 @@ Listed below are the descriptions of data type keywords that refer to concepts f
     <td><b>Description</b></td>
     </tr>
     <tr>
-    <td>{void}</td> <td>Refers to the act of not inputing any value as an argument.</td>
+    <td>{void}</td> <td>Refers to the act of not providing any value as an argument.</td>
     </tr>
     <tr>
     <td>{any}</td> <td>Any other non-void data type can be in its place. If noted along other data types, they will be handled differently. If noted as <code>{any:string}</code>, the value will be stringified when used.</td>
