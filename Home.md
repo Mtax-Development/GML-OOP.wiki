@@ -16,10 +16,10 @@ This wiki contains the documentation for each constructor and general informatio
 
 <h3>The current state of the project</h3>
 
-The project is in the <u>Beta</u> stage of development. Its use in any demanding projects is not recommended until a stable implementation is reached. The entire codebase of this project is a subject to change and the code written using it can lose compatibility with the updated versions.
+The project is in the <u>Release Candidate</u> stage of development. Its use in any demanding projects is not recommended until a stable implementation is reached. Parts of the codebase of this project are a subject to change and the code written using it can lose compatibility with the updated versions.
 <br>
 <br>
 Several constructors for some of the major features of the engine have not been introduced yet. They are mostly related to operating audio and features of the GameMaker Language introduced in versions 2.3 and onwards.
 <br>
 <br>
-Filling the documentation, gathering feedback and correcting errors are the current development priorities.
+Filling the documentation, gathering feedback and improving the design of the project are the current development priorities.
