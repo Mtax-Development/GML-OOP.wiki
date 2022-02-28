@@ -39,10 +39,10 @@ Some constructors have their code declared inside of the code of other construct
 
 <hr>
 <h3>Event system</h3>
-Constructors which render graphics have an event system that can be set up through their <code>event</code> struct. This struct contains another structs named after the timing in which their respective event is triggered. Each has two properties: the <code>callback</code> property is a <code>{function}</code> called automatically on the event timing and the <code>argument</code> property is a value or an array of such provided to it. The scope of its call is the constructor running it.
+Constructors which render graphics have an event system that can be set up through their <code>event</code> struct. This struct contains another structs named after the timing in which their respective event is triggered. Each has two properties: the <code>callback</code> property is a <code>{function}</code> called automatically on the event timing and the <code>argument</code> property is a value or an array of such provided to it. The <code>callback</code> property can also be an array of functions, which will be executed from its beginning. In that case, the <code>argument</code> property can be a single value provided to each of these calls or an array of them, provided to each call at the respective array position. Each of these array values can also be an array in order to provide multiple arguments separately to the respective function call.  
 <br>
 <br>
-The properties of the <code>event</code> struct are declared with <code>{undefined}</code> values upon construction and are optional to being configured separately after that. The entire <code>event</code> struct can also be replaced with <code>{undefined}</code>, after which the event system is no longer operated by its constructor.
+The scope of event function calls is the constructor executing them. The properties of the <code>event</code> struct are declared with <code>{undefined}</code> values upon construction and are optional to being configured separately after that. The entire <code>event</code> struct can also be replaced with <code>{undefined}</code>, after which the event system is no longer operated by its constructor.
 
 <hr>
 <h3>Data type listing</h3>
