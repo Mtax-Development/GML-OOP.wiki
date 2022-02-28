@@ -122,7 +122,7 @@ exampleVector2 = <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP
 
 <h5><u>Inline</u></h5>
 <pre>
-<b>var</b> result = exampleVector2.<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.add()">add</a>(5).<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.multiply()">multiply</a>(exampleVector2).<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.sum()">sum</a>().x;
+<b>var</b> result = exampleVector2.<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.add()">add</a>(5).<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.multiply()">multiply</a>(-1).<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2.sum()">sum</a>(exampleVector2).x;
 </pre>
 
 <h5><u>Multiline</u></h5>
