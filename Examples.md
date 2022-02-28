@@ -134,6 +134,6 @@ exampleVector2 = <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP
 	      .x;
 </pre>
 
-The methods in a chain are executed in order from closest to the variable referring to the constructor and its values are updated instantly with each call, allowing for seamless operations, including the constructor using itself as an argument. The chain can be continued on a new constructor that was returned in a part of it. It can also end on a value that does not allow further chaining, which can then be set to a variable.
+The methods in a chain are executed in order from closest to the reference to the constructor. Its values are updated instantly with each call, allowing for seamless operations, including the constructor using itself as an argument. The chain can be continued on a new constructor that was returned as a part of it. It can also end on a value that does not allow further chaining, which can then be read as the result.
 
-Changes in whitespace are allowed in such chains if they are not breaking the naming of their elements. The use of semi-colon is supported only after the final element.
+Changes in whitespace are allowed in such chains if they are not breaking the names of their elements. The use of semi-colon is allowed only after the final element.
