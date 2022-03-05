@@ -2,7 +2,7 @@ This page contains directory listing that can be added to a <code>.gitignore</co
 
 <h3>.gitignore</h3>
 <pre>
-## GML-OOP (Release Candidate 3)
+## GML-OOP (Release Candidate 4)
 # Containers
 scripts/Angle/
 scripts/Color2/
@@ -29,9 +29,10 @@ scripts/ErrorReport/
 
 # Handlers
 scripts/ArrayParser/
-scripts/SpriteDraw/
+scripts/SpriteRenderer/
 scripts/StringParser/
-scripts/TextDraw/
+scripts/TextRenderer/
+scripts/SurfaceRenderer/
 
 # Resources
 scripts/Buffer/
