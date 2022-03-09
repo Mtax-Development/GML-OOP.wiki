@@ -9,10 +9,10 @@ The following code will create a List, ensure it is empty, add three numbers to 
 <h5><u>Native GML</u></h5>
 <pre>
 exampleList = <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_create.htm">ds_list_create</a>();
-<a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_clear.htm">ds_list_clear</a>();
+<a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_clear.htm">ds_list_clear</a>(exampleList);
 <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_add.htm">ds_list_add</a>(5, 20, 21);
 <b>var</b> listValue = exampleList[| 1];
-<a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_destroy.htm">ds_list_destroy</a>();
+<a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_destroy.htm">ds_list_destroy</a>(exampleList);
 </pre>
 <h5><u>GML-OOP</u></h5>
 <pre>
