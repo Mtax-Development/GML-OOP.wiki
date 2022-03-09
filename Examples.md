@@ -103,7 +103,7 @@ GML-OOP
 </pre>
 <h5><u>Result: Map</u></h5>
 <pre>
-Map<>
+Map&lt;&gt;
 </pre>
 
 The output of Data Structures is shortened, as they can have a potentially infinite number of values inside of them. The constructors that are not functional because they are invalid or have been destroyed will output the name of the constructor and then a pair of angle brackets, as exemplified above with the <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Map()">Map</a> constructor. 
