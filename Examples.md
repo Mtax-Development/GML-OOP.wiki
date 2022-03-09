@@ -47,7 +47,7 @@ exampleParticleType = <a href="https://manual-en.yoyogames.com/#t=GameMaker_Lang
 <h5><u>GML-OOP</u></h5>
 <pre>
 exampleParticleType = <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/ParticleType">ParticleType</a>();
-<p>
+<p></p>
 <a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a> (exampleParticleType)
 {
     <a href="https://github.com/Mtax-Development/GML-OOP/wiki/ParticleType.setLife()">setLife</a>(<b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Range">Range</a>(150, 2500));
@@ -59,7 +59,7 @@ exampleParticleType = <b>new</b> <a href="https://github.com/Mtax-Development/GM
     <a href="https://github.com/Mtax-Development/GML-OOP/wiki/ParticleType.setColorRGB()">setColorRGB</a>(<b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Range">Range</a>(55, 255), <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Range">Range</a>(55, 255), <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Range">Range</a>(55, 255));
     <a href="https://github.com/Mtax-Development/GML-OOP/wiki/ParticleType.setAlpha()">setAlpha</a>(1, 0.4, 0);
 }
-</p></pre>
+</pre>
 
 Since <b>GML-OOP</b> operates on constructors, their methods can be called through the use of <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a></code> statement, which can reduce the number of times a variable referring to them has to be mentioned. These methods treat arguments that are not absolutely necessary to execute a function as optional and can be skipped by not specifying them or using <code>{undefined}</code>. In that case, default values will be supplied to skip the use of the feature that the argument is responsible for. Some features in the above code, such as the ones responsible for <code>increase</code> and <code>wiggle</code> parts of the particle properties are not used, therefore the value of <code>0</code> has to be used in the native code for them and they can be omitted in <b>GML-OOP</b>.
 <br>
