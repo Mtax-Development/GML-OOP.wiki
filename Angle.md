@@ -46,8 +46,13 @@ In GameMaker Studio 2, the angle equaling <code>0</code> generally refers to a c
     </tr>
     <tr>
         <td><div align="center">Default value</div></td>
-        <td><div align="center"><code>{void|undefined}</code></div></td>
+        <td><div align="center"><code>{void}</code></div></td>
         <td>Assigns <code>0</code> to the <code>value</code> property of the constructor.</td>
+    </tr>
+    <tr>
+        <td><div align="center">Empty</div></td>
+        <td><div align="center"><code>{undefined}</code></div></td>
+        <td>Non-functional construction that assigns <code>{undefined}</code> to the <code>value</code> property of the constructor.</td>
     </tr>
     <tr>
         <td><div align="center">Constructor copy</div></td>
