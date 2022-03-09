@@ -1,8 +1,8 @@
 <h3>Description</h3>
-A universal container for two numbers representing horizontal (<code>x</code>) and vertical (<code>y</code>) parameters of a point in a two-dimensional space.
+A universal container for two numbers representing <code>x</code> (horizontal) and <code>y</code> (vertical) parameters of a point in two-dimensional space.
 <br>
 <br>
-The <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector4">Vector4</a> constructor is a similar container for two <code>x</code> and <code>y</code> values.
+<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector4">Vector4</a> is a similar container constructor for two pairs of <code>x</code> and <code>y</code> values.
 
 <h4>Specification</h4>
 <table style="text-align:center;">
@@ -69,7 +69,7 @@ The <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector4">Vector4</
     <tr>
         <td><div align="center">From Scale</div></td>
         <td><div align="center"><code>{<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Scale">Scale</a>} other</code></div></td>
-        <td>Assigns the <code>x</code> and <code>y</code> properties of the specified <code><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Scale">Scale</a></code> to the properties of this constructor.</td>
+        <td>Assigns the <code>x</code> and <code>y</code> properties of the specified <code><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Scale">Scale</a></code> constructor to the properties of this constructor.</td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>
@@ -79,6 +79,6 @@ The <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector4">Vector4</
     <tr>
         <td><div align="center">Constructor copy</div></td>
         <td><div align="center"><code>{<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>} other</code></div></td>
-        <td>Assigns the <code>x</code> and <code>y</code> properties of the specified <code><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a></code> to the properties of this constructor.</td>
+        <td>Assigns the <code>x</code> and <code>y</code> properties of the specified <code><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a></code> constructor to the properties of this constructor.</td>
     </tr>
 </table>
