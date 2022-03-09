@@ -106,7 +106,7 @@ GML-OOP
 Map&lt;&gt;
 </pre>
 
-The output of Data Structures is shortened, as they can have a potentially infinite number of values inside of them. The constructors that are not functional because they are invalid or have been destroyed will output the name of the constructor and then a pair of angle brackets, as exemplified above with the <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Map()">Map</a> constructor. 
+The output of Data Structures is shortened, as they can have a potentially infinite number of values inside of them. The constructors that are not functional because they are invalid or have been destroyed will output the name of the constructor and then a pair of angle brackets, as exemplified above with the destroyed <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Map()">Map</a> constructor. 
 <br>
 <br>
 The constructors are automatically stringified while shown in the <a href="https://docs2.yoyogames.com/source/_build/2_interface/2_extras/debugging.html">Debugger</a>. Calling the <code>toString()</code> method in code allows for configuring the resulting string through the arguments. This has been done in the above example with the <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Stack">Stack</a> constructor to make the output multiline, as well as to change the number of elements shown and their length, in which case using the <code>all</code> constant removed these limits.
