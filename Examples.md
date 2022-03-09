@@ -113,7 +113,7 @@ Calling the <code>toString()</code> method of a constructor allows for configura
 
 <hr>
 <h3>Method chaining</h3>
-Each <b>GML-OOP</b> constructor method that is not documented to return anything will return <code>{self}</code>, which is the reference to the constructor of which the method was called. Calling a method directly off that result allows for multiple calls of methods of the same constructor by mentioning the starting constructor only one time. This is comparable to the use of the <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm">with</a></code> statement, however it does not change the scope in which the code is currently executed.  If a method returns a value, it cannot be chained from, unless that value is another struct containing a callable method.
+Each <b>GML-OOP</b> constructor method that is not documented to return anything will return <code>{self}</code>. It is the reference to the constructor of which the method was called. Calling a method directly off that result allows for multiple calls of methods of the same constructor by mentioning the starting constructor only one time. This is comparable to the use of the <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm">with</a></code> statement, however it does not change the scope in which the code is currently executed.  If a method returns a value, it cannot be chained from, unless that value is another struct containing a callable method.
 
 <h5><u>Setup</u></h5>
 <pre>
