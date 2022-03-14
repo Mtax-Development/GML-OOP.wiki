@@ -4,7 +4,7 @@ A universal container for two numbers representing <code>x</code> (horizontal) a
 <br>
 <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector4">Vector4</a> is a similar container constructor for two pairs of <code>x</code> and <code>y</code> values.
 
-<h4>Specification</h4>
+<h3>Specification</h3>
 <table style="text-align:center;">
     <tr>
         <td><b><div align="center">Destruction</div></b></td>
@@ -16,7 +16,7 @@ A universal container for two numbers representing <code>x</code> (horizontal) a
     </tr>
 </table>
 
-<h4>Properties</h4>
+<h3>Properties</h3>
 <table>
     <tr>
         <td><b><div align="center">Name</td>
@@ -38,7 +38,7 @@ A universal container for two numbers representing <code>x</code> (horizontal) a
     </tr>
 </table>
 
-<h4>Construction types</h4>
+<h3>Construction types</h3>
 <table>
     <tr>
         <td><b><div align="center">Name</td>
