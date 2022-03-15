@@ -35,9 +35,9 @@ Modifies the <code><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vec
 <blockquote>
 <b>Code</b>
 <pre>
-constructor = [<a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/new.htm"><b>new</b></a> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>(5, 50), <a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/new.htm"><b>new</b></a> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>(5, 50)];
+constructor = [<a href="https://manual.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/new.htm"><b>new</b></a> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>(5, 50), <a href="https://manual.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/new.htm"><b>new</b></a> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>(5, 50)];
 constructor[0].<b>add</b>(5);
-constructor[1].<b>add</b>(<a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/new.htm"><b>new</b></a> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>(0.5, -5));
+constructor[1].<b>add</b>(<a href="https://manual.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/new.htm"><b>new</b></a> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>(0.5, -5));
 </pre>
 <b>Result</b>
 <pre>
