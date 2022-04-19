@@ -10,7 +10,7 @@ The following code will create a List, ensure it is empty, add three numbers to 
 <pre>
 exampleList = <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_create.htm">ds_list_create</a>();
 <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_clear.htm">ds_list_clear</a>(exampleList);
-<a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_add.htm">ds_list_add</a>(5, 20, 21);
+<a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_add.htm">ds_list_add</a>(exampleList, 5, 20, 21);
 <b>var</b> listValue = exampleList[| 1];
 <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/ds_list_destroy.htm">ds_list_destroy</a>(exampleList);
 </pre>
@@ -78,7 +78,7 @@ exampleSprite = <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/
 exampleList = <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/List">List</a>();
 exampleStack = <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Stack">Stack</a>();
 exampleMap = <b>new</b> <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Map">Map</a>();
-exampleList.<a href="https://github.com/Mtax-Development/GML-OOP/wiki/List.add()">add</a>(5, "GML-OOP", exampleSprite);
+exampleList.<a href="https://github.com/Mtax-Development/GML-OOP/wiki/List.add()">add</a>("GML-OOP", 55555, exampleSprite);
 exampleStack.<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Stack.add()">add</a>("GML-OOP", [5, 25, 125, 625, 3125], exampleVector2);
 exampleMap.<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Map.destroy()">destroy</a>();
 <p></p>
@@ -93,7 +93,7 @@ Vector2(x: 5, y: 50)
 </pre>
 <h5><u>Result: List</u></h5>
 <pre>
-List(3 - 5, GML-OOP, Sprite("TestSp...)
+List(3 - GML-OOP, 55555, Sprite("TestSp...)
 </pre>
 <h5><u>Result: Stack</u></h5>
 <pre>
