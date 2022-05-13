@@ -52,5 +52,5 @@ scripts/Line/
 scripts/Point/
 scripts/Rectangle/
 scripts/RoundRectangle/
-scripts/Triangle/    
+scripts/Triangle/
 </pre>
