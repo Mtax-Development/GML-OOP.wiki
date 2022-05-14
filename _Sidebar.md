@@ -310,7 +310,7 @@
             </blockquote>
         </details>
         <details>
-            <summary>Scale</summary>
+            <summary><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Scale">Scale</a></summary>
             <blockquote>
                 <details>
                     <summary>Management</summary>
