@@ -3,6 +3,8 @@ A universal container for two numbers representing <code>x</code> (horizontal) a
 <br>
 <br>
 <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector4">Vector4</a> is a similar container constructor for two pairs of <code>x</code> and <code>y</code> values.
+<br>
+<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Scale">Scale</a> is a similar container constructor for <code>x</code> and <code>y</code> values intended to represent scaling of two-dimensional graphics.
 
 <h3>Specification</h3>
 <table style="text-align:center;">
