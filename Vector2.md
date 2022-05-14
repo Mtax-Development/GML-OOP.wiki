@@ -78,7 +78,7 @@ A universal container for two numbers representing <code>x</code> (horizontal) a
     </tr>
     <tr>
         <td><div align="center">Constructor copy</div></td>
-        <td><div align="center"><code>{<a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a>} other</code></div></td>
-        <td>Assigns the <code>x</code> and <code>y</code> properties of the specified <code><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a></code> constructor to the properties of this constructor.</td>
+        <td><div align="center"><code>{<b>Vector2</b>} other</code></div></td>
+        <td>Assigns the <code>x</code> and <code>y</code> properties of the specified <code><b>Vector2</b></code> constructor to the properties of this constructor.</td>
     </tr>
 </table>
