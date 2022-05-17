@@ -1,5 +1,5 @@
 <h3>Description</h3>
-A container for two numbers intending to represent <code>x</code> (horizontal) and <code>y</code> (vertical) parameters of a two-dimensional graphic scaling. The value of <code>1</code> represents the default scale of the axis. Any other value is a multiplication of that scale. Negative values represent a mirrored graphic on that axis.
+A container for two numbers intending to represent <code>x</code> (horizontal) and <code>y</code> (vertical) parameters of a two-dimensional graphic scaling. The value of <code>1</code> represents the default scale of the axis. Any other value is a multiplication of that scale. Negative values represent a graphic mirrored on that axis.
 <br>
 <br>
 <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector2">Vector2</a> is a similar container constructor for universal use of <code>x</code> and <code>y</code> values.
