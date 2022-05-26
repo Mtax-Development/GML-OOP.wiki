@@ -479,7 +479,7 @@
             </blockquote>
         </details>
         <details>
-            <summary>Vector4</summary>
+            <summary><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Vector4">Vector4</a></summary>
             <blockquote>
                 <details>
                     <summary>Management</summary>
