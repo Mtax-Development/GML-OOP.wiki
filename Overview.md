@@ -8,7 +8,7 @@ Each constructor has multiple construction types, which allow them to be constru
 All construction arguments are always saved in the <code>argument_original</code> array, which is not used by the <b>GML-OOP</b> code and is created for the reference by the user. The arguments are then parsed in the <code>construct()</code> method, which is the only method that is generally not intended to be manually run. The <code>isFunctional()</code> method can be called at any point after construction in each constructor to confirm that the constructor has been constructed properly and is keeping its ability to function.
 <br>
 <br>
-Since the <code>construct()</code> method and <code>argument_original</code> variable are relevant only for the construction and their purpose is the same for all constructors, they are not listed in the documentation page of each constructor.
+Since the <code>construct()</code> method and <code>argument_original</code> variable are relevant only for the construction and their purpose is the same for all constructors, they are not listed in the documentation of each constructor.
 
 <hr>
 <h3>Properties and methods</h3>
