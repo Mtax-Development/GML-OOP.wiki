@@ -64,9 +64,9 @@ A universal container for two numbers representing <code>x</code> (horizontal) a
         <td><div align="center"><code>{real[]} array</code></div></td>
         <td>Assigns the <code>x</code> and <code>y</code> properties depending on the size of the array:</div>
         <br>
-        - Exactly 1: The value in the first position of the array is assigned to both <code>x</code> and <code>y</code>.
+        - Exactly 1: The value in the first position of the array is assigned to both <code>x</code> and <code>y</code> properties.
         <br>
-        - 2 or more: The value in the first position of the array is assigned to <code>x</code> and value in the second position of the array is assigned to <code>y</code>.</td>
+        - 2 or more: The value in the first position of the array is assigned to <code>x</code> property and value in the second position of the array is assigned to <code>y</code> property.</td>
     </tr>
     <tr>
         <td><div align="center">From Scale</div></td>
@@ -76,7 +76,7 @@ A universal container for two numbers representing <code>x</code> (horizontal) a
     <tr>
         <td><div align="center">Empty</div></td>
         <td><div align="center"><code>{void|undefined}</code></div></td>
-        <td>Non-functional construction that assigns the <code>x</code> and <code>y</code> properties to <code>{undefined}</code>.</td>
+        <td>Non-functional construction which assigns <code>{undefined}</code> to the <code>x</code> and <code>y</code> properties.</td>
     </tr>
     <tr>
         <td><div align="center">Constructor copy</div></td>
