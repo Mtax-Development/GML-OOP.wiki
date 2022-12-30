@@ -95,7 +95,7 @@ Listed below are the descriptions of data type keywords that refer to concepts f
     </tr>
     <tr>
     <td>{constant}</td>
-    <td>A numeric value referred to by a constant used in GameMaker. The beginning of the name of the relevant group of constants is always written after a colon and ended with an asterisk where the name similarities end. Note that some groups of constants are named similarly and cannot be differentiated in such a way. The appropriate constants will be listed on the relevant documentation pages.</td>
+    <td>A numeric value referred to by a constant used in GameMaker. The beginning of the name of the relevant group of constants is always written after a colon and ended with an asterisk where the name similarities end. Note that some groups of constants are named similarly and cannot be differentiated in such a way. The appropriate constants are be listed on the relevant documentation pages.</td>
     <tr>
     <td>{pointer}</td> <td>A pointer to a location in the memory. While <code>pointer_null</code> and <code>pointer_invalid</code> are technically treated as pointer they are never expected to work in <b>GML-OOP</b> and can cause unexpected behavior, although they can be returned if a valid pointer could not be returned.</td>
     </tr>
