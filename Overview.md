@@ -31,7 +31,7 @@ Most of arguments are optional, aside from the ones that are vital for the execu
 <b>GML-OOP</b> constructors can often be specified as an argument, which is done through variable referring to them or by constructing them directly while listing an argument.
 <br>
 <br>
-Some arguments can be repeated if noted with three dots after their name. If more than one arguments are listed in such a way, all of them can be repeated and it has to be done by specifying all of them in the exact order as they are listed in, each time they are repeated.
+Some arguments can be repeated if noted with <code>...</code> after their name. If several arguments are listed in such a way, all of them can be repeated. It is done by specifying all repeatable arguments in the exact order as they are listed in, each time they are repeated.
 
 <hr>
 <h3>Element constructors</h3>
