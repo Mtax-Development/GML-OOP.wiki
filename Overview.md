@@ -22,7 +22,7 @@ If the construction failed, all of its properties will be declared as <code>{und
 
 <hr>
 <h3>Arguments</h3>
-Every argument used in construction or to call a method is documented, either directly in code above the constructor or method, or in this documentation, in a more detailed way. Their supported data types are documented first, followed by their name. One argument can support more than one data type, each separated by the <code>|</code> symbol in the documentation. In that case, only one data type can be provided as that argument for one specific call. The execution of the code will be adjusted according to each supported type of the argument.
+Every argument used in construction or to call a method is documented, either directly in code above the constructor and method or in this documentation in a more detailed way. Their supported data types are documented first, followed by their name. One argument can support more than one data type, each separated by the <code>|</code> symbol in the documentation. In that case, only one data type can be provided as that argument for one specific call. The execution of the code will be adjusted according to each supported type of the argument.
 <br>
 <br>
 Most of arguments are optional, aside from the ones that are vital for the execution of the code. Optional arguments are be noted with the <code>?</code> symbol after their name and can be skipped by either not providing them or specifying them as <code>{undefined}</code>. In that case, the code will be executed in a way that either does not use the information otherwise provided by that argument or by replacing it with a default value that is the most similar to skipping the feature the respective argument interacts with.
