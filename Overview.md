@@ -35,7 +35,7 @@ Some arguments can be repeated if noted with <code>...</code> after their name. 
 
 <hr>
 <h3>Element constructors</h3>
-Some constructors have their code declared inside of the code of other constructors, being subsidiary to them. Such constructors are referred to as the element constructors. They cannot be constructed globally, only within the scope of the constructor in which their code was declared in, so they can be constructed using its method or a <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a></code> statement. Aside from that, element constructors are not functionally different from other constructors, including the fact that they also can have their own element constructors.
+Several constructors have their code declared inside of the code of other constructors, making them subsidiary to them. Such constructors are referred to as the element constructors. They are not accessible globally and can be constructed only within the scope of the constructor in which their code was declared in, so by using its method or through the <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a></code> statement. The <code><a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/instanceof.htm">instanceof()</a></code> function will append additional information while used with them. Aside from that, element constructors are not functionally different from other constructors, including the fact that they also can have their own element constructors. 
 
 <hr>
 <h3>Event system</h3>
