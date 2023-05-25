@@ -46,13 +46,16 @@ The scope of event function calls is the constructor executing them, allowing fo
 
 <hr>
 <h3>Data type listing</h3>
-Each property, argument or a returned value can accept one or multiple data types. They are either of a data type used normally in GameMaker Language or a <b>GML-OOP</b> constructor. Recognized data types will be listed in curly brackets, separated by a vertical bar if multiple data types are relevant to the context. If a <b>GML-OOP</b> constructor can be specified as an argument, its exact name will be listed, including capital letters. All other data types are listed fully in lowercase. Non-constructor listings can also narrow the data type to more specific values or formats, as written after the <code>:</code> symbol. If an array is applicable, it will be listed with square brackets after its recognized data type and it can only contain values of that data type. Arrays are listed separately if a non-array value of the same type is also applicable.
+Each property, argument or a returned value can accept one or multiple data types. They are either of a data type used normally in GameMaker Language or a <b>GML-OOP</b> constructor. Recognized data types will be listed in curly brackets, separated by a vertical bar if multiple data types are relevant to the context. If a <b>GML-OOP</b> constructor can be specified as an argument, its exact name will be listed, including capital letters. All other data types are listed fully in lowercase. Type listings can also narrow the data type to more specific values, formats or groups when written after the <code>:</code> symbol.
+<br>
+<br>
+If an array is an applicable type, it will be listed with square brackets after its recognized data type and it can only contain values of that data type. Arrays are listed separately if a non-array value of the same type is also applicable. However, arrays can be listed without type as <code>[]</code>, in which case values contained in it can be of every type listed prior. Arrays listed with <code>[+]</code> will contain values of that listed type, but each of them can also be a nested array containing values of the same type.
 <br>
 <br>
 Since <code>{undefined}</code> is used to skip all optional arguments, it is not listed as an acceptable data type for such arguments, but will still work. Methods that are not documented to return anything will return <code>{self}</code> for the purposes of <a href="https://github.com/Mtax-Development/GML-OOP/wiki/Examples#method-chaining">method chaining</a>.
 <br>
 <br>
-Examples of data type listing are the following: <code>{int}</code>, <code>{real|<b><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Range">Range</a></b>}</code>, <code>{real|real[]}</code>, <code>{int:color}</code>, <code>{string:path}</code>, <code>{undefined}</code>.
+Examples of data type listing are the following: <code>{int}</code>, <code>{real|<b><a href="https://github.com/Mtax-Development/GML-OOP/wiki/Range">Range</a></b>}</code>, <code>{real|real[]}</code>, <code>{real[+]}</code>, <code>{int:color}</code>, <code>{string:path}</code>, <code>{int:instance|struct|string|[]}</code>, <code>{undefined}</code>.
 <br>
 <br>
 Listed below are the descriptions of data type keywords that refer to concepts found natively in GameMaker Language.
