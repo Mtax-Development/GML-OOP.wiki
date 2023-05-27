@@ -67,7 +67,7 @@ Listed below are the descriptions of data type keywords that refer to concepts f
     <td><b>Description</b></td>
     </tr>
     <tr>
-    <td>{void}</td> <td>Refers to the act of not providing any value as an argument.</td>
+    <td>{void}</td> <td>Refers to the act of not providing any value as an argument. Used in branching the code according to <code><a href="https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/argument_count.htm">argument_count</a></code> with arguments that were not named in function declaration.</td>
     </tr>
     <tr>
     <td>{any}</td> <td>Any other non-void data type can be in its place. If noted along other data types, they will be handled differently. If noted as <code>{any:string}</code>, the value will be stringified when used.</td>
