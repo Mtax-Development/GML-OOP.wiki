@@ -4,7 +4,7 @@ This listing also functions as a note about the version of <b>GML-OOP</b> includ
 
 <h3>.gitignore</h3>
 <pre>
-## GML-OOP (Version Gold)
+## GML-OOP (Release 1)
 # Containers
 scripts/Angle/
 scripts/Color2/
