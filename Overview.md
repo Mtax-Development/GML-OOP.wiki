@@ -25,7 +25,7 @@ If the construction failed, all of its properties will be declared as <code>{und
 Every argument used in construction or to call a method is documented, either directly in code above the constructor and method or in this documentation in a more detailed way. Their supported data types are documented first, followed by their name. One argument can support more than one data type, each separated by the <code>|</code> symbol in the documentation. In that case, only one data type can be provided as that argument for one specific call. The execution of the code will be adjusted according to each supported type of the argument.
 <br>
 <br>
-Most of arguments are optional, aside from the ones that are vital for the execution of the code. Optional arguments are be noted with the <code>?</code> symbol after their name and can be skipped by either not providing them or by specifying them as <code>{undefined}</code>. In that case, the code will be executed in a way that either does not use the information otherwise provided by that argument or by replacing it with a default value that is the most similar to skipping the feature the respective argument interacts with.
+Most of arguments are optional, aside from the ones that are vital for the execution of the code. Optional arguments are noted with the <code>?</code> symbol after their name and can be skipped by either not providing them or by specifying them as <code>{undefined}</code>. In that case, the code will be executed in a way that either does not use the information otherwise provided by that argument or by replacing it with a default value that is the most similar to skipping the feature the respective argument interacts with.
 <br>
 <br>
 <b>GML-OOP</b> constructors can often be specified as an argument, which is done through variable referring to them or by constructing them directly while listing an argument.
@@ -98,7 +98,7 @@ Listed below are the descriptions of data type keywords that refer to concepts f
     </tr>
     <tr>
     <td>{constant}</td>
-    <td>A numeric value referred to by a constant used in GameMaker. The beginning of the name of the relevant group of constants is always written after a colon and ended with an asterisk where the name similarities end. Note that some groups of constants are named similarly and cannot be differentiated in such a way. The appropriate constants are be listed on the relevant documentation pages.</td>
+    <td>A numeric value referred to by a constant used in GameMaker. The beginning of the name of the relevant group of constants is always written after a colon and ended with an asterisk where the name similarities end. Note that some groups of constants are named similarly and cannot be differentiated in such a way. The appropriate constants are listed on the relevant documentation pages.</td>
     <tr>
     <td>{pointer}</td> <td>A pointer to a location in the memory. While <code>pointer_null</code> and <code>pointer_invalid</code> are technically treated as pointer they are never expected to work in <b>GML-OOP</b> and can cause unexpected behavior, although they can be returned if a valid pointer could not be returned.</td>
     </tr>
