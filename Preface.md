@@ -3,9 +3,6 @@ This page describes points of notice a potential user should consider before att
 
 <h3>Difficulty of use</h3>
 This project is generally not recommended for use by beginners. While it provides a grouped overview of the possibilities of GML features in each constructor and can ease the introduction to by basing it on concepts of object-oriented programming, it needs to be noted that this is an unofficial layer put over the native code that is bound by no warranty. It is advised for the user to have the experience with the elements used in the creation of this project and therefore posses the ability to correct potential disruptions on their own.
-<br>
-<br>
-A notable drawback hindering the accessibility of this project is the lack of its ability to provide tooltips with argument descriptions for constructor methods the way GameMaker provides for global functions, as there is no support for such action in the official IDE. Details for each method, including arguments, are provided in the constructor code itself, as well as on this Wiki. The project code attempts to ease this inconvenience by attempting to have consistent naming and argument ordering for similar methods across different constructors.
 
 <hr>
 <h3>Performance impact</h3>
