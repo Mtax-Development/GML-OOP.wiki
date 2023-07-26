@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check if the specified key is storing a bound <a href="Map">Map</a>. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this Data Structure does not exists or if the specified key does not hold a Data Structure.
+Check if the specified key is storing a bound <code><a href="Map">Map</a></code>. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this Data Structure does not exists or if the specified key does not hold a Data Structure.

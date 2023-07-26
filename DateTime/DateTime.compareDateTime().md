@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Compare this <a href="DateTime">DateTime</a> with an other one and check which is first. Returns -1 if this date and time is earlier, 0 if even, 1 if later.
+Compare this <code><a href="DateTime">DateTime</a></code> with an other one and check which is first. Returns -1 if this date and time is earlier, 0 if even, 1 if later.

@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return an arra<code><a href="Scale#properties">y</a></code> containing all values of this Container.
+Return an array containing all values of this Container.

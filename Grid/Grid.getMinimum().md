@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the lowest numerical value found in cells within the specified region of this <a href="Grid">Grid</a>. If the region contains values other than numerical, it might be found instead and will be returned as <code>{<a href="Overview#data-type-listing">undefined</a>}</code>.
+Return the lowest numerical value found in cells within the specified region of this <code><a href="Grid">Grid</a></code>. If the region contains values other than numerical, it might be found instead and will be returned as <code>{<a href="Overview#data-type-listing">undefined</a>}</code>.

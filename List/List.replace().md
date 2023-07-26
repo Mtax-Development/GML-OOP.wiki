@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set a specified position of the <a href="List">List</a> to the specified value, but only if it already exists.
+Set a specified position of the <code><a href="List">List</a></code> to the specified value, but only if it already exists.

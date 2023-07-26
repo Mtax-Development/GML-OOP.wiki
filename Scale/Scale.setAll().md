@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set all of the values to one specified value or first two values of the specified arra<code><a href="Scale#properties">y</a></code>.
+Set all of the values to one specified value or first two values of the specified array.

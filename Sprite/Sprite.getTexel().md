@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Get the texel <code><a href="Sprite#properties">size</a></code> of the texture page of the specified frame of this <a href="Sprite">Sprite</a>.
+Get the texel <code><a href="Sprite#properties">size</a></code> of the texture page of the specified frame of this <code><a href="Sprite">Sprite</a></code>.

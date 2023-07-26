@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Change the size of this <a href="Grid">Grid</a>. If the specified size is lower than current, values from the end will be removed. If the specified size is higher than current, values in new cells will be set to the default value of 0.
+Change the size of this <code><a href="Grid">Grid</a></code>. If the specified size is lower than current, values from the end will be removed. If the specified size is higher than current, values in new cells will be set to the default value of 0.

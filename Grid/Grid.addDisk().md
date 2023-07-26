@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add the specified value to values in cells in the specified disk of this <a href="Grid">Grid</a>. The values will be replaced if they are not the same type as the one already existing in the cell.
+Add the specified value to values in cells in the specified disk of this <code><a href="Grid">Grid</a></code>. The values will be replaced if they are not the same type as the one already existing in the cell.

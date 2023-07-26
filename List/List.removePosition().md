@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Remove a value at a specified position from the <a href="List">List</a> and push the positions of all values after it back by one.
+Remove a value at a specified position from the <code><a href="List">List</a></code> and push the positions of all values after it back by one.

@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check whether the specified instance is bound to this <a href="Layer">Layer</a>.
+Check whether the specified instance is bound to this <code><a href="Layer">Layer</a></code>.

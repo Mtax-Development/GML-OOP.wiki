@@ -43,4 +43,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Modify any component of this <a href="DateTime">DateTime</a> by a specified number.
+Modify any component of this <code><a href="DateTime">DateTime</a></code> by a specified number.

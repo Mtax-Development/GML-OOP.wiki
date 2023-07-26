@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the value at the position within this <a href="Range">Range</a> of the specified precentage.
+Return the value at the position within this <code><a href="Range">Range</a></code> of the specified precentage.

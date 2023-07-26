@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Load or unload the texture page of this <a href="Sprite">Sprite</a> in the memory.
+Load or unload the texture page of this <code><a href="Sprite">Sprite</a></code> in the memory.

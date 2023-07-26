@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Get the time component of this <a href="DateTime">DateTime</a>.
+Get the time component of this <code><a href="DateTime">DateTime</a></code>.

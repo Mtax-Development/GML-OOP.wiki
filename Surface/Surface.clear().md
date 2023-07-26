@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the entire content of this <a href="Surface">Surface</a> to the specified color.
+Set the entire content of this <code><a href="Surface">Surface</a></code> to the specified color.

@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Get the value of the specified data type at the specified offset from the start of this <a href="Buffer">Buffer</a> without interacting with the seek position.
+Get the value of the specified data type at the specified offset from the start of this <code><a href="Buffer">Buffer</a></code> without interacting with the seek position.

@@ -86,9 +86,9 @@ It is a universal constructor containing two sets of values expressing two point
     <tr>
         <td><div align="center">From array</div></td>
         <td><div align="center"><code>array {<a href="Overview#data-type-listing">real</a>[]}</code></div></td>
-        <td><div align="center">Array positions will be applied depending on its size: <code><code>1</code>: <code>array[0]</code> will be set to all values. 2: <code>array[0]</code> will be set to x<code>1</code> and y<code>1</code></code>, array[<code>1</code>] will be set to
+        <td><div align="center">Array positions will be applied depending on its size: 1: <code>array[0]</code> will be set to all values. 2: <code>array[0]</code> will be set to x1 and y1, <code>array[1]</code> will be set to
                                 <br>
-                                x2 and y2. 4+: <code>array[0]</code> will be set to x<code>1</code>, array[<code>1</code>] will be set to y<code>1</code>, <code>array[2]</code> will be set to x2, <code>array[3]</code> will be set to y2.</div></td>
+                                x2 and y2. 4+: <code>array[0]</code> will be set to x1, <code>array[1]</code> will be set to y1, <code>array[2]</code> will be set to x2, <code>array[3]</code> will be set to y2.</div></td>
     </tr>
     <tr>
         <td><div align="center">From Scale or Vector2</div></td>

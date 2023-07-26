@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check if this and the specified <a href="Scale">Scale</a> have the same values.
+Check if this and the specified <code><a href="Scale">Scale</a></code> have the same values.

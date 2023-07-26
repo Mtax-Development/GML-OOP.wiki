@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add key and value pairs from the specified struct to this <a href="Map">Map</a> and its nested structs to newly created <a href="Map">Map</a>s nested in this <a href="Map">Map</a>. Already existing keys will not be overwritten.
+Add key and value pairs from the specified struct to this <code><a href="Map">Map</a></code> and its nested structs to newly created <code><a href="Map">Map</a></code>s nested in this <code><a href="Map">Map</a></code>. Already existing keys will not be overwritten.

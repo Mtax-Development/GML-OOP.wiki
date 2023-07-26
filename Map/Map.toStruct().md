@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Create a struct with all keys and values of this <a href="Map">Map</a>, as well as its nested <a href="Map">Map</a>s represented as structs. Keys with names that do not follow variable naming rules will not be accessible with the struct variable dot notation, but can still be accessed through a function or an accessor.
+Create a struct with all keys and values of this <code><a href="Map">Map</a></code>, as well as its nested <code><a href="Map">Map</a></code>s represented as structs. Keys with names that do not follow variable naming rules will not be accessible with the struct variable dot notation, but can still be accessed through a function or an accessor.

@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Multiply by the specified value the numerical values in cells in the specified disk of this <a href="Grid">Grid</a>.
+Multiply by the specified value the numerical values in cells in the specified disk of this <code><a href="Grid">Grid</a></code>.

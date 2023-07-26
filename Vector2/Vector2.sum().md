@@ -32,27 +32,27 @@ Performs mathematical addition to return a sum of a calculation involving the <c
 
 <hr>
 
-<details><<b>sum</b>mary><b>Example</b></<b>sum</b>mary>
+<details><summary><b>Example</b></summary>
 <blockquote>
 <b>Code</b>
 <pre>
-constructor = <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Language_Features/new.htm">new</a> <b>Vector2</b>(5, 50);
-result = [constructor.<b>sum</b>(), constructor.<b>sum</b>(-0.5), constructor.<b>sum</b>(constructor)];
+constructor = <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Language_Features/new.htm">new</a> <code><a href="Vector2">Vector2</a></code>(5, 50);
+result = [constructor.<b>sum</b>(), constructor.<b>sum</b>(-5), constructor.<b>sum</b>(constructor)];
 </pre>
 
 <b>Result</b>
 <pre>
-[55, <a href="Vector2">Vector2</a>(x: 4.50, y: 49.50), <a href="Vector2">Vector2</a>(x: 10, y: 100)]
+[55, <code><a href="Vector2">Vector2</a></code>(x: 0, y: 45), <code><a href="Vector2">Vector2</a></code>(x: 10, y: 100)]
 </pre>
 
 <hr>
 
 <b>Explanation</b>
 <br>
-<b>• Line 1:</b> A <a href="Vector2">Vector2</a> is constructed.
+<b>• Line 1:</b> A <code><a href="Vector2">Vector2</a></code> is constructed.
 <br>
-<b>• Line 2:</b> This method is called with three different argument types and the results returned b<code><a href="Vector2#properties">y</a></code> these calls are saved in an arra<code><a href="Vector2#properties">y</a></code>. The first call returns a {<a href="Overview#data-type-listing">real</a>} number for the sum of the <code><a href="Vector2#properties">x</a></code> and <code><a href="Vector2#properties">y</a></code> properties of the constructor, resulting in the following calculation: <code>5 + 50 = 55. The second call returns a {<a href="Vector2">Vector2</a>} for the sum with the specified {<a href="Overview#data-type-listing">real</a>} number</code>, resulting in the following calculations: <code>5 + (-0.5) = 4.50</code>, <code>50 + (-0</code>.5) = 49.50. The third call returns a {<a href="Vector2">Vector2</a>} for the sum of its respective properties, resulting in the following calculations: <code>5 + 5 = 10</code>, <code>50 + 50 = 100</code>.
+<b>• Line 2:</b> This method is called with three different argument types and the results returned by these calls are saved in an array.<br>The first call returns a <code>{<a href="Overview#data-type-listing">real</a>}</code> number for the sum of the <code><a href="Vector2#properties">x</a></code> and <code><a href="Vector2#properties">y</a></code> properties of the constructor, resulting in the following calculation: <code>5 + 50 = 55</code>.<br>The second call returns a <code>{<a href="Vector2">Vector2</a>}</code> for the sum with the specified <code>{<a href="Overview#data-type-listing">real</a>}</code> number, resulting in the following calculations: <code>5 + (-5) = 0</code>, <code>50 + (-5) = 45</code>.<br>The third call returns a <code>{<a href="Vector2">Vector2</a>}</code> for the sum of its respective properties, resulting in the following calculations: <code>5 + 5 = 10</code>, <code>50 + 50 = 100</code>.
 <br>
-<b>• Result:</b> The properties of the constructor calling this method were not modified. The results of three different calculations performed on its values were saved in an arra<code><a href="Vector2#properties">y</a></code>. The first is a {<a href="Overview#data-type-listing">real</a>} number, the remaining two are separate {<a href="Vector2">Vector2</a>}.
+<b>• Result:</b> The properties of the constructor calling this method were not modified. The results of three different calculations performed on its values were saved in an array. The first is a <code>{<a href="Overview#data-type-listing">real</a>}</code> number, the remaining two are separate <code>{<a href="Vector2">Vector2</a>}</code>.
 </blockquote>
 </details>

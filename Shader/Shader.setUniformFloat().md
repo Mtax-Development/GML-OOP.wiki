@@ -38,4 +38,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Pass one or more float-type numbers as a uniform to this <a href="Shader">Shader</a>. If only one value argument is passed, it can be an array or <a href="Vector2">Vector2</a>. Otherwise all value arguments have to be numbers.
+Pass one or more float-type numbers as a uniform to this <code><a href="Shader">Shader</a></code>. If only one value argument is passed, it can be an array or <a href="Vector2">Vector2</a>. Otherwise all value arguments have to be numbers.

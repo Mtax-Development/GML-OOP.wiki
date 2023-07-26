@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set each value of this <a href="Vector4">Vector4</a>.
+Set each value of this <code><a href="Vector4">Vector4</a></code>.

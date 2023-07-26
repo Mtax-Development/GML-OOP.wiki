@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Copy content of other <a href="Surface">Surface</a> to a specified location on this <a href="Surface">Surface</a>.
+Copy content of other <code><a href="Surface">Surface</a></code> to a specified location on this <code><a href="Surface">Surface</a></code>.

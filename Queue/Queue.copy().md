@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Replace data of this <a href="Queue">Queue</a> with data from another one.
+Replace data of this <code><a href="Queue">Queue</a></code> with data from another one.

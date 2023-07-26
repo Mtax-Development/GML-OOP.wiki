@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Remove the internal information from the memory. Applicable only if this <a href="Sprite">Sprite</a> was created during the runtime.
+Remove the internal information from the memory. Applicable only if this <code><a href="Sprite">Sprite</a></code> was created during the runtime.

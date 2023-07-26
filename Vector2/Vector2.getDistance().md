@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the shortest distance between this and the specified <a href="Vector2">Vector2</a>.
+Return the shortest distance between this and the specified <code><a href="Vector2">Vector2</a></code>.

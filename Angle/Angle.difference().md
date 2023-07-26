@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Returns the difference between this and the specified <a href="Angle">Angle</a>.
+Returns the difference between this and the specified <code><a href="Angle">Angle</a></code>.

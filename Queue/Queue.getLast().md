@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the tail value of this <a href="Queue">Queue</a>, which is the one that would be removed last. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <a href="Queue">Queue</a> does not exists or is empty.
+Return the tail value of this <code><a href="Queue">Queue</a></code>, which is the one that would be removed last. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Queue">Queue</a></code> does not exists or is empty.

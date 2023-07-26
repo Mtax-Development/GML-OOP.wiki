@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the animation speed of this <a href="Sprite">Sprite</a> for every object instance.
+Set the animation speed of this <code><a href="Sprite">Sprite</a></code> for every object instance.

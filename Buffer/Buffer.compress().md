@@ -27,4 +27,4 @@
 
 <h3>Description</h3>
 
-Use the zlib compression to create a copy of this <a href="Buffer">Buffer</a> with entirety or part of its data compressed. A byte offset can be specified for where the operation will start and then continue until either the specified size in bytes was affected or the end of this <a href="Buffer">Buffer</a> is reached. A compressed <a href="Buffer">Buffer</a> will be returned. If this <a href="Buffer">Buffer</a> was replaced by it, self will be returned for this. Otherwise it will be a new, separate <a href="Buffer">Buffer</a>.
+Use the zlib compression to create a copy of this <code><a href="Buffer">Buffer</a></code> with entirety or part of its data compressed. A byte offset can be specified for where the operation will start and then continue until either the specified size in bytes was affected or the end of this <code><a href="Buffer">Buffer</a></code> is reached. A compressed <code><a href="Buffer">Buffer</a></code> will be returned. If this <code><a href="Buffer">Buffer</a></code> was replaced by it, self will be returned for this. Otherwise it will be a new, separate <code><a href="Buffer">Buffer</a></code>.

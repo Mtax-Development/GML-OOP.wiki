@@ -22,7 +22,7 @@
 
 <h3>Description</h3>
 
-Return the UV coordinates for the location of the specified frame of this <a href="Sprite">Sprite</a> on its texture page. It will be returned as an <a href="Vector4">Vector4</a> if the full information is not requested. Otherwise, an array with 8 elements will be returned with the following data at respective positions: 
+Return the UV coordinates for the location of the specified frame of this <code><a href="Sprite">Sprite</a></code> on its texture page. It will be returned as an <a href="Vector4">Vector4</a> if the full information is not requested. Otherwise, an array with 8 elements will be returned with the following data at respective positions: 
 <br>
 &emsp; • <code>array[0]</code>: UV left <code>{<a href="Overview#data-type-listing">real</a>}</code> 
 <br>

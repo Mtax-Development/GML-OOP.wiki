@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return all elements of this <a href="DateTime">DateTime</a> as an array, ordered from the longest units of time to the shortest.
+Return all elements of this <code><a href="DateTime">DateTime</a></code> as an array, ordered from the longest units of time to the shortest.

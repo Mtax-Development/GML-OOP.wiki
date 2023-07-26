@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the <a href="Angle">Angle</a> from first set of the values of this <a href="Vector4">Vector4</a> towards the second, or if specified, from second set of values towards the first.
+Return the <a href="Angle">Angle</a> from first set of the values of this <code><a href="Vector4">Vector4</a></code> towards the second, or if specified, from second set of values towards the first.

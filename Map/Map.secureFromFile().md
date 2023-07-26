@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Deobfuscate a <a href="Map">Map</a> that was obfuscated and fingeprinted for this device only from its local storage. Arrays will be loaded as DS <a href="List">List</a>s. <code><a href="Map#properties">ID</a></code> of this <a href="Map">Map</a> will be returned or -1 if the operation failed.
+Deobfuscate a <code><a href="Map">Map</a></code> that was obfuscated and fingeprinted for this device only from its local storage. Arrays will be loaded as DS <a href="List">List</a>s. <code><a href="Map#properties">ID</a></code> of this <code><a href="Map">Map</a></code> will be returned or -1 if the operation failed.

@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the <a href="Angle">Angle</a> from this <a href="Vector2">Vector2</a> towards the specified one.
+Return the <a href="Angle">Angle</a> from this <code><a href="Vector2">Vector2</a></code> towards the specified one.

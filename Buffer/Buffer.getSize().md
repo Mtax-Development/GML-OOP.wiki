@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the size of this <a href="Buffer">Buffer</a> in bytes.
+Return the size of this <code><a href="Buffer">Buffer</a></code> in bytes.

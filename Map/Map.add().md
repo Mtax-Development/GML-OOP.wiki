@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Add one or more key and value pairs to this <a href="Map">Map</a>. Fails if a key already existed for that specific addition. Returns true if the addition was successful, false if it was not or an array of such in case of multiple additions.
+Add one or more key and value pairs to this <code><a href="Map">Map</a></code>. Fails if a key already existed for that specific addition. Returns true if the addition was successful, false if it was not or an array of such in case of multiple additions.

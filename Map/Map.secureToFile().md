@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Obfuscate and save this <a href="Map">Map</a> in the local storage of this device, fingerprinted for use on this device only. Arrays will be saved as DS <a href="List">List</a>s.
+Obfuscate and save this <code><a href="Map">Map</a></code> in the local storage of this device, fingerprinted for use on this device only. Arrays will be saved as DS <a href="List">List</a>s.

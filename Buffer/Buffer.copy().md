@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Copy all data or a segment of it from other <a href="Buffer">Buffer</a> to this one. For both <a href="Buffer">Buffer</a>s, a byte offset can be specified for where the operation will start and then continue until either the specified size in bytes was affected or the end of this <a href="Buffer">Buffer</a> is reached.
+Copy all data or a segment of it from other <code><a href="Buffer">Buffer</a></code> to this one. For both <code><a href="Buffer">Buffer</a></code>s, a byte offset can be specified for where the operation will start and then continue until either the specified size in bytes was affected or the end of this <code><a href="Buffer">Buffer</a></code> is reached.

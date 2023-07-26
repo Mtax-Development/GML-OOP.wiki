@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Replace this <a href="Sprite">Sprite</a> with another one. Applicable only if this <a href="Sprite">Sprite</a> was created during the runtime.
+Replace this <code><a href="Sprite">Sprite</a></code> with another one. Applicable only if this <code><a href="Sprite">Sprite</a></code> was created during the runtime.

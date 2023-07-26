@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Change the rendering offset for Elements of this <a href="Layer">Layer</a> except object instances.
+Change the rendering offset for Elements of this <code><a href="Layer">Layer</a></code> except object instances.

@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Recreate a part of a <a href="Buffer">Buffer</a> from the specified file containing a previously saved file and load it to this <a href="Buffer">Buffer</a>. For both this <a href="Buffer">Buffer</a> and the file, a byte offset can be specified forw here the operation will start and then continue until either the specified size in bytes was affected or the end of this <a href="Buffer">Buffer</a> is reached.
+Recreate a part of a <code><a href="Buffer">Buffer</a></code> from the specified file containing a previously saved file and load it to this <code><a href="Buffer">Buffer</a></code>. For both this <code><a href="Buffer">Buffer</a></code> and the file, a byte offset can be specified forw here the operation will start and then continue until either the specified size in bytes was affected or the end of this <code><a href="Buffer">Buffer</a></code> is reached.

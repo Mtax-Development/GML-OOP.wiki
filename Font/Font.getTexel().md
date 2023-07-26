@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Get the texel <code><a href="Font#properties">size</a></code> of the texture page of this <a href="Font">Font</a>.
+Get the texel <code><a href="Font#properties">size</a></code> of the texture page of this <code><a href="Font">Font</a></code>.

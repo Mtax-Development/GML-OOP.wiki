@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the last key in this <a href="Map">Map</a> for use in iterating through it. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <a href="Map">Map</a> does not exists or is empty.
+Return the last key in this <code><a href="Map">Map</a></code> for use in iterating through it. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Map">Map</a></code> does not exists or is empty.

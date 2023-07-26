@@ -27,4 +27,4 @@
 
 <h3>Description</h3>
 
-Create an instance on this <a href="Layer">Layer</a> and return its internal <code><a href="Layer#properties">ID</a></code>.
+Create an instance on this <code><a href="Layer">Layer</a></code> and return its internal <code><a href="Layer#properties">ID</a></code>.

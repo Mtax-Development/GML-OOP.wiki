@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Get the current seek position for this <a href="Buffer">Buffer</a>, which is the position on which simple read and write operations are performed and then that position is advanced by number of bytes affected.
+Get the current seek position for this <code><a href="Buffer">Buffer</a></code>, which is the position on which simple read and write operations are performed and then that position is advanced by number of bytes affected.

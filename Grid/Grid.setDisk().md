@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Replace the values of cells of the specified disk in this <a href="Grid">Grid</a> by the specified value.
+Replace the values of cells of the specified disk in this <code><a href="Grid">Grid</a></code> by the specified value.

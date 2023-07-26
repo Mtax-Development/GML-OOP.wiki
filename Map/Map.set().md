@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add one or more key and value pairs to this <a href="Map">Map</a> or replace the value of the specified key if it already exists.
+Add one or more key and value pairs to this <code><a href="Map">Map</a></code> or replace the value of the specified key if it already exists.

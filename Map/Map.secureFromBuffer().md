@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Load a <a href="Map">Map</a> that is in a <a href="Buffer">Buffer</a> that was loaded from a file and replace this <a href="Map">Map</a> with it.
+Load a <code><a href="Map">Map</a></code> that is in a <a href="Buffer">Buffer</a> that was loaded from a file and replace this <code><a href="Map">Map</a></code> with it.

@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add values from the specified array to this <a href="Queue">Queue</a>, starting from either its beginning or end.
+Add values from the specified array to this <code><a href="Queue">Queue</a></code>, starting from either its beginning or end.

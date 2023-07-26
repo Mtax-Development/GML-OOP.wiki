@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Place this <a href="Surface">Surface</a> on the top of target stack or remove it.
+Place this <code><a href="Surface">Surface</a></code> on the top of target stack or remove it.

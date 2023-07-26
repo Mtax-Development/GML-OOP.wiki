@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Create a <a href="Layer.ParticleSystem">Particle System</a> in this <a href="Layer">Layer</a> and return it.
+Create a <a href="Layer.ParticleSystem">Particle System</a> in this <code><a href="Layer">Layer</a></code> and return it.

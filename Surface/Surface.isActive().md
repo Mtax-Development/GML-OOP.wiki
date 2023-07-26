@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Check whether this <a href="Surface">Surface</a> is the current draw target.
+Check whether this <code><a href="Surface">Surface</a></code> is the current draw target.

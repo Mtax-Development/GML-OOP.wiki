@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Remove the internal information from the memory. If there are persistent instances bound to this <a href="Layer">Layer</a>, they will be not be destroyed, unless the destruction is forced, but all Data Structures of this <a href="Layer">Layer</a> will be always destroyed.
+Remove the internal information from the memory. If there are persistent instances bound to this <code><a href="Layer">Layer</a></code>, they will be not be destroyed, unless the destruction is forced, but all Data Structures of this <code><a href="Layer">Layer</a></code> will be always destroyed.

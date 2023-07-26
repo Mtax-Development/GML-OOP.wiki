@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Check whether this <a href="Shader">Shader</a> is the currently set one.
+Check whether this <code><a href="Shader">Shader</a></code> is the currently set one.

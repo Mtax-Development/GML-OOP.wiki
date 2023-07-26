@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Replace the contents and properties of this <a href="Room">Room</a> with the ones from another one.
+Replace the contents and properties of this <code><a href="Room">Room</a></code> with the ones from another one.

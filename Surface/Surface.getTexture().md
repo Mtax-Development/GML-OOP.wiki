@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Get the pointer to texture page of this <a href="Surface">Surface</a>.
+Get the pointer to texture page of this <code><a href="Surface">Surface</a></code>.

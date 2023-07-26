@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Return the sum of each value of this and other <a href="Vector2">Vector2</a> being multiplied b<code><a href="Vector2#properties">y</a></code> their respective other value, which is an expression of the angular reliationship between its two points. The returned value can be normalized, which will place it between -1 and 1.
+Return the sum of each value of this and other <code><a href="Vector2">Vector2</a></code> being multiplied by their respective other value, which is an expression of the angular reliationship between its two points. The returned value can be normalized, which will place it between -1 and 1.

@@ -43,4 +43,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set this <a href="DateTime">DateTime</a> to a newly created one.
+Set this <code><a href="DateTime">DateTime</a></code> to a newly created one.

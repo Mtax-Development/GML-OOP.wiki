@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set all values of the <a href="Grid">Grid</a> to a specified value.
+Set all values of the <code><a href="Grid">Grid</a></code> to a specified value.

@@ -38,8 +38,8 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the collision mask properties of this <a href="Sprite">Sprite</a>. Applicable only if this <a href="Sprite">Sprite</a> was created during the runtime. The boundary is calculated differently depending on its mode: 
+Set the collision mask properties of this <code><a href="Sprite">Sprite</a></code>. Applicable only if this <code><a href="Sprite">Sprite</a></code> was created during the runtime. The boundary is calculated differently depending on its mode: 
 <br>
 &emsp; • The boundary itself has to be specified only if the manual mode is used. 
 <br>
-&emsp; • Alpha tolerance has to be specified only if the mode is not Full Image and will be used to ignore pixels which have the alpha value that equal or exceed it. A separate mask can be created for each frame of this <a href="Sprite">Sprite</a>, which can be used if their shape or alpha values are to affect the collision mask.
+&emsp; • Alpha tolerance has to be specified only if the mode is not Full Image and will be used to ignore pixels which have the alpha value that equal or exceed it. A separate mask can be created for each frame of this <code><a href="Sprite">Sprite</a></code>, which can be used if their shape or alpha values are to affect the collision mask.

@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return a random integer number from this <a href="Range">Range</a>.
+Return a random integer number from this <code><a href="Range">Range</a></code>.

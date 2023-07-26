@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Swap the columns and rows of this <a href="Grid">Grid</a>.
+Swap the columns and rows of this <code><a href="Grid">Grid</a></code>.

@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set one or more values of the specified keys, but only if each already exists in this <a href="Map">Map</a>. If replacing a bound <a href="Map">Map</a> or <a href="List">List</a>, the new value will become bound and the value that was replaced by it will become unbound.
+Set one or more values of the specified keys, but only if each already exists in this <code><a href="Map">Map</a></code>. If replacing a bound <code><a href="Map">Map</a></code> or <a href="List">List</a>, the new value will become bound and the value that was replaced by it will become unbound.

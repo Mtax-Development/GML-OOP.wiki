@@ -27,4 +27,4 @@
 
 <h3>Description</h3>
 
-Get the location of a cell containing the specified value in the specified disk of this <a href="Grid">Grid</a>. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <a href="Grid">Grid</a> or the specified value does not exist.
+Get the location of a cell containing the specified value in the specified disk of this <code><a href="Grid">Grid</a></code>. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Grid">Grid</a></code> or the specified value does not exist.

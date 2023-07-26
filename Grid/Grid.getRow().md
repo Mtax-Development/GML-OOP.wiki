@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return all values on the specified x position in an array or an empty array if that position is outside of this <a href="Grid">Grid</a>.
+Return all values on the specified x position in an array or an empty array if that position is outside of this <code><a href="Grid">Grid</a></code>.

@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Sort all cells in this <a href="Grid">Grid</a> by individually sorting the specified vertical cell column and then applying its sort order to other columns.
+Sort all cells in this <code><a href="Grid">Grid</a></code> by individually sorting the specified vertical cell column and then applying its sort order to other columns.

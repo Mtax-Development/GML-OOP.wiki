@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the number of cells in this <a href="Grid">Grid</a>.
+Return the number of cells in this <code><a href="Grid">Grid</a></code>.

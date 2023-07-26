@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add key and value pairs from the specified array to this <a href="Map">Map</a>. The first dimension of the array must contain keys and the second their value pairs. Values not provided for a key will be set to <code>{<a href="Overview#data-type-listing">undefined</a>}</code>.
+Add key and value pairs from the specified array to this <code><a href="Map">Map</a></code>. The first dimension of the array must contain keys and the second their value pairs. Values not provided for a key will be set to <code>{<a href="Overview#data-type-listing">undefined</a>}</code>.

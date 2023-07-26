@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return a random real number from this <a href="Range">Range</a>.
+Return a random real number from this <code><a href="Range">Range</a></code>.

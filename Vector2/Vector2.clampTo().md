@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Restrict the values of this <a href="Vector2">Vector2</a> to the boundaries of the specified <a href="Vector4">Vector4</a>.
+Restrict the values of this <code><a href="Vector2">Vector2</a></code> to the boundaries of the specified <a href="Vector4">Vector4</a>.

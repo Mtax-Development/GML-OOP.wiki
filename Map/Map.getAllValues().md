@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return all values in this <a href="Map">Map</a> in an array.
+Return all values in this <code><a href="Map">Map</a></code> in an array.

@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Adds one or more key and value pairs to this <a href="Map">Map</a>, where the value is other <a href="Map">Map</a>. The added value will become bound to this <a href="Map">Map</a> and will be destroyed upon the destruction of this <a href="Map">Map</a>. While encoding this <a href="Map">Map</a> to JSON, binding Data Structures will allow their values be encoded as well, as opposed to just the reference <code><a href="Map#properties">ID</a></code>.
+Adds one or more key and value pairs to this <code><a href="Map">Map</a></code>, where the value is other <code><a href="Map">Map</a></code>. The added value will become bound to this <code><a href="Map">Map</a></code> and will be destroyed upon the destruction of this <code><a href="Map">Map</a></code>. While encoding this <code><a href="Map">Map</a></code> to JSON, binding Data Structures will allow their values be encoded as well, as opposed to just the reference <code><a href="Map#properties">ID</a></code>.

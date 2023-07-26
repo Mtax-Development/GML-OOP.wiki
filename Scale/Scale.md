@@ -68,7 +68,7 @@ It is a universal constructor containing two values that can be expressed on a t
     <tr>
         <td><div align="center">From array</div></td>
         <td><div align="center"><code>array {<a href="Overview#data-type-listing">real</a>[]}</code></div></td>
-        <td><div align="center">Array positions will be applied depending on its size: <code><code>1</code>: <code>array[0]</code> will be set to x and y. 2+: <code>array[0]</code> will be set to x</code>, array[<code>1</code>] will be set to y.</div></td>
+        <td><div align="center">Array positions will be applied depending on its size: 1: <code>array[0]</code> will be set to x and y. 2+: <code>array[0]</code> will be set to x, <code>array[1]</code> will be set to y.</div></td>
     </tr>
     <tr>
         <td><div align="center">From Vector2</div></td>

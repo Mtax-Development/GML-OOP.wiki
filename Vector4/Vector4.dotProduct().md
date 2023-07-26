@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the sum of each value of this <a href="Vector4">Vector4</a> being multiplied by its respective other value, which is an expression of the angular reliationship between its two points. The returned value can be normalized, which will place it between -1 and 1.
+Return the sum of each value of this <code><a href="Vector4">Vector4</a></code> being multiplied by its respective other value, which is an expression of the angular reliationship between its two points. The returned value can be normalized, which will place it between -1 and 1.

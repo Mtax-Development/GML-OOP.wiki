@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add one or more values to this <a href="List">List</a>.
+Add one or more values to this <code><a href="List">List</a></code>.

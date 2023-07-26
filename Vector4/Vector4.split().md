@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return an array of two <a href="Vector2">Vector2</a> with the values of this <a href="Vector4">Vector4</a>.
+Return an array of two <a href="Vector2">Vector2</a> with the values of this <code><a href="Vector4">Vector4</a></code>.

@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Pass the currently set matrix or an array of its values as a uniform to this <a href="Shader">Shader</a>.
+Pass the currently set matrix or an array of its values as a uniform to this <code><a href="Shader">Shader</a></code>.

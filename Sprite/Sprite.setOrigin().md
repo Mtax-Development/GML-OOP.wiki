@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the origin point, which is an offset from the top-left pixel of this <a href="Sprite">Sprite</a> added to its render location and the center of rotation. Applicable only if this <a href="Sprite">Sprite</a> is an asset <a href="Sprite">Sprite</a>.
+Set the origin point, which is an offset from the top-left pixel of this <code><a href="Sprite">Sprite</a></code> added to its render location and the center of rotation. Applicable only if this <code><a href="Sprite">Sprite</a></code> is an asset <code><a href="Sprite">Sprite</a></code>.

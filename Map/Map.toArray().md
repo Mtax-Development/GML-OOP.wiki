@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Create an array with all keys and values of this <a href="Map">Map</a>. The array will contain two arrays. The first one will contain all keys and second one will contain all values.
+Create an array with all keys and values of this <code><a href="Map">Map</a></code>. The array will contain two arrays. The first one will contain all keys and second one will contain all values.

@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set a specified position of this <a href="List">List</a> to the specified value and any empty places before it to 0.
+Set a specified position of this <code><a href="List">List</a></code> to the specified value and any empty places before it to 0.

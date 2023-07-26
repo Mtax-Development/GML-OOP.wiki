@@ -43,4 +43,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Draw this <a href="Sprite">Sprite</a> to the currently active <a href="Surface">Surface</a> with perspective altered by its boundaries.
+Draw this <code><a href="Sprite">Sprite</a></code> to the currently active <a href="Surface">Surface</a> with perspective altered by its boundaries.

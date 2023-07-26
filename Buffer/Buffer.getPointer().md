@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the pointer to the position of this <a href="Buffer">Buffer</a> in the memory.
+Return the pointer to the position of this <code><a href="Buffer">Buffer</a></code> in the memory.

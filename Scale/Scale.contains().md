@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check if this <a href="Scale">Scale</a> contains at least one of the specified values.
+Check if this <code><a href="Scale">Scale</a></code> contains at least one of the specified values.

@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Removes one or more keys and their values from the <a href="Map">Map</a>.
+Removes one or more keys and their values from the <code><a href="Map">Map</a></code>.

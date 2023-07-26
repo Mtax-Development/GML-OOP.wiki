@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the seek position for this <a href="Buffer">Buffer</a>, which is the position at which simple read and write operations are performed, after which that position is then advanced by the number of bytes affected. To set that position, a base is used, which can be the start or end this <a href="Buffer">Buffer</a> or the position relative to the current one. In addition to the base, a byte offset can be specified, which can also be a negative number.
+Set the seek position for this <code><a href="Buffer">Buffer</a></code>, which is the position at which simple read and write operations are performed, after which that position is then advanced by the number of bytes affected. To set that position, a base is used, which can be the start or end this <code><a href="Buffer">Buffer</a></code> or the position relative to the current one. In addition to the base, a byte offset can be specified, which can also be a negative number.

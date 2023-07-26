@@ -38,4 +38,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Draw this <a href="Sprite">Sprite</a> repeatedly tiled through the entire view, the currently active created <a href="Surface">Surface</a> or if neither are used, the current <a href="Room">Room</a>.
+Draw this <code><a href="Sprite">Sprite</a></code> repeatedly tiled through the entire view, the currently active created <a href="Surface">Surface</a> or if neither are used, the current <a href="Room">Room</a>.

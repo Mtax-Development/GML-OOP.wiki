@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the top value of this <a href="Stack">Stack</a>, which is the one that would be removed first. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <a href="Stack">Stack</a> does not exists or is empty.
+Return the top value of this <code><a href="Stack">Stack</a></code>, which is the one that would be removed first. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Stack">Stack</a></code> does not exists or is empty.

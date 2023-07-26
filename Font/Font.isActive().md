@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Check if this <a href="Font">Font</a> is currently used for drawing.
+Check if this <code><a href="Font">Font</a></code> is currently used for drawing.

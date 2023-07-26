@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Toggle the persistence of this <a href="Room">Room</a>. Cannot be used to free the memory if this <a href="Room">Room</a> was active while persistent and is not currently active.
+Toggle the persistence of this <code><a href="Room">Room</a></code>. Cannot be used to free the memory if this <code><a href="Room">Room</a></code> was active while persistent and is not currently active.

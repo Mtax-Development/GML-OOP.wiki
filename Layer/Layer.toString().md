@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the <code><a href="Layer#properties">name</a></code> and <code><a href="Layer#properties">depth</a></code> of this <a href="Layer">Layer</a>.
+Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the <code><a href="Layer#properties">name</a></code> and <code><a href="Layer#properties">depth</a></code> of this <code><a href="Layer">Layer</a></code>.

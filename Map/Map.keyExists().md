@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check if the specified key exists in this <a href="Map">Map</a>.
+Check if the specified key exists in this <code><a href="Map">Map</a></code>.

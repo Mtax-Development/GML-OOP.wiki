@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Remove the internal information from the memory if this <a href="Font">Font</a> is not an asset <a href="Font">Font</a> or if is and the asset deletion was forced. A destroyed asset <a href="Font">Font</a> will be remain unusable until the application is completely shut down and then restarted.
+Remove the internal information from the memory if this <code><a href="Font">Font</a></code> is not an asset <code><a href="Font">Font</a></code> or if is and the asset deletion was forced. A destroyed asset <code><a href="Font">Font</a></code> will be remain unusable until the application is completely shut down and then restarted.

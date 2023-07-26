@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the sum of either the values of this <a href="Vector4">Vector4</a> as a <a href="Vector2">Vector2</a> or them added to the specified value or the ones of the specified <a href="Vector2">Vector2</a> or <a href="Vector4">Vector4</a> as a <a href="Vector4">Vector4</a>.
+Return the sum of either the values of this <code><a href="Vector4">Vector4</a></code> as a <a href="Vector2">Vector2</a> or them added to the specified value or the ones of the specified <a href="Vector2">Vector2</a> or <code><a href="Vector4">Vector4</a></code> as a <code><a href="Vector4">Vector4</a></code>.

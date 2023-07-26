@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set pairs of values of two <a href="Vector2">Vector2</a> to the values of this <a href="Vector4">Vector4</a>.
+Set pairs of values of two <a href="Vector2">Vector2</a> to the values of this <code><a href="Vector4">Vector4</a></code>.

@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add one or more values at the tail of this <a href="Queue">Queue</a>.
+Add one or more values at the tail of this <code><a href="Queue">Queue</a></code>.

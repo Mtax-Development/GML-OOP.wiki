@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Create an array with values of all cells in this <a href="Grid">Grid</a>.
+Create an array with values of all cells in this <code><a href="Grid">Grid</a></code>.

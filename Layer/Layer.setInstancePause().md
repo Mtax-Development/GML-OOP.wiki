@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Activate or deactivate all instances bound to this <a href="Layer">Layer</a>.
+Activate or deactivate all instances bound to this <code><a href="Layer">Layer</a></code>.

@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the output of X and then Y values of this <a href="Vector4">Vector4</a>.
+Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the output of X and then Y values of this <code><a href="Vector4">Vector4</a></code>.

@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set whether this <a href="Shader">Shader</a> is currently applied.
+Set whether this <code><a href="Shader">Shader</a></code> is currently applied.

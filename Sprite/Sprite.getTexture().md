@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return a pointer for the texture page of the specified frame of this <a href="Sprite">Sprite</a>.
+Return a pointer for the texture page of the specified frame of this <code><a href="Sprite">Sprite</a></code>.

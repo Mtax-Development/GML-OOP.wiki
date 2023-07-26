@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the key that is previous to the specified one. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <a href="Map">Map</a> does not exists, is empty or the value was first.
+Return the key that is previous to the specified one. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Map">Map</a></code> does not exists, is empty or the value was first.

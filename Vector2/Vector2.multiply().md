@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Multipl<code><a href="Vector2#properties">y</a></code> the values of this <a href="Vector2">Vector2</a> b<code><a href="Vector2#properties">y</a></code> specified value or the values of other specified <a href="Vector2">Vector2</a>.
+Multiply the values of this <code><a href="Vector2">Vector2</a></code> by specified value or the values of other specified <code><a href="Vector2">Vector2</a></code>.

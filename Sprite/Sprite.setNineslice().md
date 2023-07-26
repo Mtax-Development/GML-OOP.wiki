@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set a Nine Slice struct that is bound to another or no other <a href="Sprite">Sprite</a> to this <a href="Sprite">Sprite</a>.
+Set a Nine Slice struct that is bound to another or no other <code><a href="Sprite">Sprite</a></code> to this <code><a href="Sprite">Sprite</a></code>.

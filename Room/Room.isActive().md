@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Check if this <a href="Room">Room</a> is the one currently active.
+Check if this <code><a href="Room">Room</a></code> is the one currently active.

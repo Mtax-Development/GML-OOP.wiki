@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the unit vector of this <a href="Vector2">Vector2</a>, which will have its values placed between -1 and 1, but with the same direction. These values are then multiplied b<code><a href="Vector2#properties">y</a></code> the specified magnitude.
+Return the unit vector of this <code><a href="Vector2">Vector2</a></code>, which will have its values placed between -1 and 1, but with the same direction. These values are then multiplied by the specified magnitude.

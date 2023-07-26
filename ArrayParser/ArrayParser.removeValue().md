@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Remove all occurences of the specified value and return the number of removed values. If an <a href="ArrayParser">ArrayParser</a> is specified as the value, all occurences of its shared values will be removed.
+Remove all occurences of the specified value and return the number of removed values. If an <code><a href="ArrayParser">ArrayParser</a></code> is specified as the value, all occurences of its shared values will be removed.

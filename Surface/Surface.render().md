@@ -53,4 +53,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Draw this <a href="Surface">Surface</a> or a part of it to the currently active or specified <a href="Surface">Surface</a>.
+Draw this <code><a href="Surface">Surface</a></code> or a part of it to the currently active or specified <code><a href="Surface">Surface</a></code>.

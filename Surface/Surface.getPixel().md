@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Get the pixel color on a specific spot on a <a href="Surface">Surface</a>. A full abgr 32bit information can be obtainted if specified.
+Get the pixel color on a specific spot on a <code><a href="Surface">Surface</a></code>. A full abgr 32bit information can be obtainted if specified.

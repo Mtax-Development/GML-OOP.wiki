@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Use this <a href="Font">Font</a> for further text rendering.
+Use this <code><a href="Font">Font</a></code> for further text rendering.

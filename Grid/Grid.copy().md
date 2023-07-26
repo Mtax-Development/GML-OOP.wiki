@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Replace all data of this <a href="Grid">Grid</a> with data from another one after resizing this <a href="Grid">Grid</a> to match its <code><a href="Grid#properties">size</a></code>.
+Replace all data of this <code><a href="Grid">Grid</a></code> with data from another one after resizing this <code><a href="Grid">Grid</a></code> to match its <code><a href="Grid#properties">size</a></code>.

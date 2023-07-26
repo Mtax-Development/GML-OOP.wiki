@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Destroy the specified or all instances or objects of this <a href="Layer">Layer</a>. If <code>{<a href="Overview#data-type-listing">all</a>}</code> is specified, the instances will be destroyed instantly. Otherwise, they will remain until the next application frame.
+Destroy the specified or all instances or objects of this <code><a href="Layer">Layer</a></code>. If <code>{<a href="Overview#data-type-listing">all</a>}</code> is specified, the instances will be destroyed instantly. Otherwise, they will remain until the next application frame.

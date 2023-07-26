@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Flip the cells of this <a href="Grid">Grid</a> horizontally.
+Flip the cells of this <code><a href="Grid">Grid</a></code> horizontally.

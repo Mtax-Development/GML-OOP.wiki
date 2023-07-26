@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the middle point of this <a href="Vector4">Vector4</a>.
+Return the middle point of this <code><a href="Vector4">Vector4</a></code>.

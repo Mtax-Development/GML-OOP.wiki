@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Restrict the specified number to boundaries of this <a href="Range">Range</a>.
+Restrict the specified number to boundaries of this <code><a href="Range">Range</a></code>.

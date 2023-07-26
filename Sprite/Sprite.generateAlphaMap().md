@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Multiply the value and saturation of the colors of this <a href="Sprite">Sprite</a> by the alpha values of other one and return it as a separate <a href="Sprite">Sprite</a>.
+Multiply the value and saturation of the colors of this <code><a href="Sprite">Sprite</a></code> by the alpha values of other one and return it as a separate <code><a href="Sprite">Sprite</a></code>.

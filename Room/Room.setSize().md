@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the room size property for this <a href="Room">Room</a> if it is not in use.
+Set the room size property for this <code><a href="Room">Room</a></code> if it is not in use.

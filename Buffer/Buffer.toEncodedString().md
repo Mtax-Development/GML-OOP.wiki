@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Encode this <a href="Buffer">Buffer</a> into a string using the Base64 format, from which it can be recreated. A byte offset can be specified for where the operation will start and then continue until either the specified size in bytes was affected or the end of this <a href="Buffer">Buffer</a> is reached.
+Encode this <code><a href="Buffer">Buffer</a></code> into a string using the Base64 format, from which it can be recreated. A byte offset can be specified for where the operation will start and then continue until either the specified size in bytes was affected or the end of this <code><a href="Buffer">Buffer</a></code> is reached.

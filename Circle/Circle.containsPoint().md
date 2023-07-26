@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check whether a point in space is within this <a href="Circle">Circle</a>.
+Check whether a point in space is within this <code><a href="Circle">Circle</a></code>.

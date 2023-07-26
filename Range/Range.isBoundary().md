@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check whether a number is equal to the boundaries of this <a href="Range">Range</a>.
+Check whether a number is equal to the boundaries of this <code><a href="Range">Range</a></code>.

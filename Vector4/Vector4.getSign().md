@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return a <a href="Vector4">Vector4</a> with each respective value representing the sign of the number: -1 for a negative number, 0 for itself and 1 for a positive number. If the result is specified to be returned as the boolean sign, -1 will be set for 0 as well.
+Return a <code><a href="Vector4">Vector4</a></code> with each respective value representing the sign of the number: -1 for a negative number, 0 for itself and 1 for a positive number. If the result is specified to be returned as the boolean sign, -1 will be set for 0 as well.

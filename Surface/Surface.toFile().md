@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Save the content of this <a href="Surface">Surface</a> or a rectangular part of it to the specified .png file.
+Save the content of this <code><a href="Surface">Surface</a></code> or a rectangular part of it to the specified .png file.

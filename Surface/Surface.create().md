@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Create this <a href="Surface">Surface</a> if it does not exists.
+Create this <code><a href="Surface">Surface</a></code> if it does not exists.

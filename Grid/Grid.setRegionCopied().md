@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Copy values of cells from the specified region in this or specified other <a href="Grid">Grid</a> and replace the values of cells in the region of the same <code><a href="Grid#properties">size</a></code> in this <a href="Grid">Grid</a>, starting from the specified target location.
+Copy values of cells from the specified region in this or specified other <code><a href="Grid">Grid</a></code> and replace the values of cells in the region of the same <code><a href="Grid#properties">size</a></code> in this <code><a href="Grid">Grid</a></code>, starting from the specified target location.

@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Checks whether a point in space is within this <a href="Triangle">Triangle</a>.
+Checks whether a point in space is within this <code><a href="Triangle">Triangle</a></code>.

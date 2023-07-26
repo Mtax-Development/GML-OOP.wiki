@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Multiply by the specified values any number of numerical values in the specified cells of this <a href="Grid">Grid</a>.
+Multiply by the specified values any number of numerical values in the specified cells of this <code><a href="Grid">Grid</a></code>.

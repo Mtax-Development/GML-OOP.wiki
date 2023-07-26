@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add all values from the specified array dimension to this <a href="List">List</a>.
+Add all values from the specified array dimension to this <code><a href="List">List</a></code>.

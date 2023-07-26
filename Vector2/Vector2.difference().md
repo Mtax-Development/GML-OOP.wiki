@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the difference between either the values of this <a href="Vector2">Vector2</a> or them and the specified value or the ones of the specified <a href="Vector2">Vector2</a>.
+Return the difference between either the values of this <code><a href="Vector2">Vector2</a></code> or them and the specified value or the ones of the specified <code><a href="Vector2">Vector2</a></code>.

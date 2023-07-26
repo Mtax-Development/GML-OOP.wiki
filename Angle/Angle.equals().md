@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check if the value of this <a href="Angle">Angle</a> is equal to the specified one.
+Check if the value of this <code><a href="Angle">Angle</a></code> is equal to the specified one.

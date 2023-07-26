@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the byte alignment of this <a href="Buffer">Buffer</a>.
+Return the byte alignment of this <code><a href="Buffer">Buffer</a></code>.

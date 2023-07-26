@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return number of hours between time components of this <a href="DateTime">DateTime</a> and an other one. Incomplete hours are returned as a fraction.
+Return number of hours between time components of this <code><a href="DateTime">DateTime</a></code> and an other one. Incomplete hours are returned as a fraction.

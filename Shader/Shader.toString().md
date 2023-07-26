@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the <code><a href="Shader#properties">name</a></code> of this <a href="Shader">Shader</a>. If this <a href="Shader">Shader</a> is not compiled, it will be marked as such.
+Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the <code><a href="Shader#properties">name</a></code> of this <code><a href="Shader">Shader</a></code>. If this <code><a href="Shader">Shader</a></code> is not compiled, it will be marked as such.

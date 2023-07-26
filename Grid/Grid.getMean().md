@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the mean number of numerical values found in cells within the specified region of this <a href="Grid">Grid</a>. If the region contains no numerical values, 0 will be returned.
+Return the mean number of numerical values found in cells within the specified region of this <code><a href="Grid">Grid</a></code>. If the region contains no numerical values, 0 will be returned.

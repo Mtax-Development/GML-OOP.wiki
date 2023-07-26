@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add one or more values at the top of this <a href="Stack">Stack</a>.
+Add one or more values at the top of this <code><a href="Stack">Stack</a></code>.

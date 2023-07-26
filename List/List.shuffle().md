@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Randomize the position of all values in the <a href="List">List</a>.
+Randomize the position of all values in the <code><a href="List">List</a></code>.

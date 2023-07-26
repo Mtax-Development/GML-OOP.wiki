@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Change the value of this <a href="Angle">Angle</a> and wrap it.
+Change the value of this <code><a href="Angle">Angle</a></code> and wrap it.

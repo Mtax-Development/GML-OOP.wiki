@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add the frames of another <a href="Sprite">Sprite</a> after the frames of this <a href="Sprite">Sprite</a>. The added frames will be resized to the <code><a href="Sprite#properties">size</a></code> of this <a href="Sprite">Sprite</a>.
+Add the frames of another <code><a href="Sprite">Sprite</a></code> after the frames of this <code><a href="Sprite">Sprite</a></code>. The added frames will be resized to the <code><a href="Sprite#properties">size</a></code> of this <code><a href="Sprite">Sprite</a></code>.

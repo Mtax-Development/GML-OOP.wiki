@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Create an array with all values of this <a href="List">List</a>.
+Create an array with all values of this <code><a href="List">List</a></code>.

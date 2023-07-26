@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Get the UV coordinates for this location of this <a href="Font">Font</a> on its texture page.
+Get the UV coordinates for this location of this <code><a href="Font">Font</a></code> on its texture page.

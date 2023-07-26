@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Perform a calculation with the specified value b<code><a href="Vector2#properties">y</a></code> substracting it from its respective values with the same sign as the values of this <a href="Vector2">Vector2</a>.
+Perform a calculation with the specified value by substracting it from its respective values with the same sign as the values of this <code><a href="Vector2">Vector2</a></code>.

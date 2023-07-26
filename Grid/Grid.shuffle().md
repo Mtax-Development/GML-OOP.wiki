@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Randomize positions of all cells in this <a href="Grid">Grid</a>.
+Randomize positions of all cells in this <code><a href="Grid">Grid</a></code>.

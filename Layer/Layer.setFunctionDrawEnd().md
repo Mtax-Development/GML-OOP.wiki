@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set a function that will be called during the Draw End of this <a href="Layer">Layer</a>.
+Set a function that will be called during the Draw End of this <code><a href="Layer">Layer</a></code>.

@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the value of a single specified key or final nested key. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <a href="Map">Map</a> does not exists, is empty or the key does not exist.
+Return the value of a single specified key or final nested key. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Map">Map</a></code> does not exists, is empty or the key does not exist.

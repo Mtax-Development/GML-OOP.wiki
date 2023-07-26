@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Get a <code><a href="Shader#properties">sampler</a></code> index of a uniform from this <a href="Shader">Shader</a>
+Get a <code><a href="Shader#properties">sampler</a></code> index of a uniform from this <code><a href="Shader">Shader</a></code>

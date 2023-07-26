@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add values from the specified array to this <a href="Stack">Stack</a>, starting from either the start of the array or its end.
+Add values from the specified array to this <code><a href="Stack">Stack</a></code>, starting from either the start of the array or its end.

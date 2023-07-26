@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set a <a href="Shader">Shader</a> that will be applied to every Element of this <a href="Layer">Layer</a>.
+Set a <a href="Shader">Shader</a> that will be applied to every Element of this <code><a href="Layer">Layer</a></code>.

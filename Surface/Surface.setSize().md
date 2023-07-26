@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the size of the <a href="Surface">Surface</a>.
+Set the size of the <code><a href="Surface">Surface</a></code>.

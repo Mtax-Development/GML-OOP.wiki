@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return number of seconds between time components of this <a href="DateTime">DateTime</a> and an other one.
+Return number of seconds between time components of this <code><a href="DateTime">DateTime</a></code> and an other one.

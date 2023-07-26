@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Remove any number of values from this <a href="Queue">Queue</a> and return them. If more than one value were removed, they will be returned in an array. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <a href="Queue">Queue</a> does not exists or is empty.
+Remove any number of values from this <code><a href="Queue">Queue</a></code> and return them. If more than one value were removed, they will be returned in an array. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Queue">Queue</a></code> does not exists or is empty.

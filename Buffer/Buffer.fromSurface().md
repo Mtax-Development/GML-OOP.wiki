@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Copy information from the specified <a href="Surface">Surface</a> to this <a href="Buffer">Buffer</a>. A byte offset can be specified for where the operation will start. For this operation, this <a href="Buffer">Buffer</a> should be of Grow type with alignment of 1 byte.
+Copy information from the specified <a href="Surface">Surface</a> to this <code><a href="Buffer">Buffer</a></code>. A byte offset can be specified for where the operation will start. For this operation, this <code><a href="Buffer">Buffer</a></code> should be of Grow type with alignment of 1 byte.

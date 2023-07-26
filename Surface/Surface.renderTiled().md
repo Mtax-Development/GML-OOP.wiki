@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Draw this <a href="Surface">Surface</a> tiled across the target created <a href="Surface">Surface</a> or the entire <a href="Room">Room</a> if none is set.
+Draw this <code><a href="Surface">Surface</a></code> tiled across the target created <code><a href="Surface">Surface</a></code> or the entire <a href="Room">Room</a> if none is set.
