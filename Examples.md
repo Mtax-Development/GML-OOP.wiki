@@ -106,7 +106,7 @@ GML-OOP
 Map&lt;&gt;
 </pre>
 
-The output of Data Structures is shortened, as they can have a potentially infinite number of values inside of them. The constructors that are not functional because they are invalid or have been destroyed will output the name of the constructor and then a pair of angle brackets, as exemplified above with the destroyed <a href="Map()">Map</a> constructor. 
+The output of Data Structures is shortened, as they can have a potentially infinite number of values inside of them. The constructors that are not functional because they are invalid or have been destroyed will output the name of the constructor and then a pair of angle brackets, as exemplified above with the destroyed <a href="Map">Map</a> constructor. 
 <br>
 <br>
 Calling the <code>toString()</code> method of a constructor allows for configuration of the resulting string through its arguments. This has been done in the above example with the <a href="Stack">Stack</a> constructor to make the output multiline, as well as to change the number of elements shown and their length, in which case the <code>all</code> constant removed these limits.
