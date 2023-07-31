@@ -2,7 +2,7 @@ This page presents a general overview of how <b>GML-OOP</b> operates.
 <hr>
 
 <h3>Construction</h3>
-Each constructor has multiple construction types, which allow them to be constructed based on different information they are provided. The most generic one is tagged to be suggested by the GameMaker code editor tooltip and is usually referred to as the "New constructor", in which case its arguments are not listed alongside other constructor types above the code of the constructor, as it is done by the tags. Every constructor also has a "Constructor copy" construction type, which will cause them to duplicate the properties of the constructor of the same type as itself, when they are provided as the first argument.
+Each constructor has multiple construction types, which allow them to be constructed based on different information they are provided. The most generic one is tagged to be suggested by the GameMaker code editor tooltip and is usually referred to as the "New constructor", in which case its arguments are not listed alongside other construction types above the code of the constructor, as it is done by the tags. Every constructor also has a "Constructor copy" construction type, which will cause them to duplicate the properties of the constructor of the same type as itself, when they are provided as the first argument.
 <br>
 <br>
 All construction arguments are always saved in the <code>argument_original</code> array, which is not used by the <b>GML-OOP</b> code and is created for the reference by the developer. The arguments are then parsed in the <code>construct()</code> method, which is the only method that is generally not intended to be manually run. The <code>isFunctional()</code> method can be called at any point after construction in each constructor to confirm that the constructor has been constructed properly and is keeping its ability to function.
@@ -36,6 +36,16 @@ Some arguments can be repeated if noted with <code>...</code> symbols after thei
 <hr>
 <h3>Element constructors</h3>
 Several constructors have their code declared inside of the code of other constructors, making them subsidiary to them. Such constructors are referred to as the element constructors. They are not accessible globally and can be constructed only within the scope of the constructor in which their code was declared in, so by using its method or through the <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a></code> statement. The <code><a href="https://manual-en.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/instanceof.htm">instanceof()</a></code> function will not return their exact name, but append additional information while used with them, which can be removed using functions such as <code><a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string_copy.htm">string_copy()</a></code>. Aside from that, element constructors are not functionally different from other constructors, including the fact that they also can have their own element constructors. 
+
+<hr>
+<h3>Constructor prototypes</h3>
+Every constructor contains a <a href="https://manual-en.yoyogames.com/GameMaker_Language/GML_Overview/Functions/Static_Variables.htm"><b>static</b></a> <code>prototype</code> struct property, which allows for overwriting and extending their properties and methods. This struct is empty by default and can be manually filled with values. After that, its contents will be iterated before each construction of a constructor with the same name to add these values to it under the same property or method names.
+<br>
+<br>
+Changes to <code>prototype</code> do not modify other contents of already existing constructors. Added contents can be removed by using <code><a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Variable_Functions/variable_struct_remove.htm">variable_struct_remove()</a></code>. Each constructor has an "Empty" construction type for purposes of configuration.
+<br>
+<br>
+Please remember that values added to a constructor in this way cannot be <a href="https://manual-en.yoyogames.com/GameMaker_Language/GML_Overview/Functions/Static_Variables.htm"><b>static</b></a> themselves and will occupy additional memory per affected constructor. This difference is negligible on its own, but requires cautious use to not become a memory problem due to overly high number of added properties or constructors with them.
 
 <hr>
 <h3>Event system</h3>
