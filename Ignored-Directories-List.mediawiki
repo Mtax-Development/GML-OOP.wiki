@@ -5,7 +5,7 @@ This listing also functions as a note about the version of <b>GML-OOP</b> includ
 <h3>.gitignore</h3>
 <pre>
 ## GML-OOP (Release 1)
-# Containers
+# Container
 scripts/Angle/
 scripts/Color2/
 scripts/Color3/
@@ -18,7 +18,7 @@ scripts/TextAlign/
 scripts/Vector2/
 scripts/Vector4/
 
-# Data Structures
+# Data Structure
 scripts/Grid/
 scripts/List/
 scripts/Map/
@@ -29,14 +29,14 @@ scripts/Stack/
 # Debug
 scripts/ErrorReport/
 
-# Handlers
+# Handler
 scripts/ArrayParser/
 scripts/SpriteRenderer/
 scripts/StringParser/
 scripts/TextRenderer/
 scripts/SurfaceRenderer/
 
-# Resources
+# Resource
 scripts/Buffer/
 scripts/Font/
 scripts/Layer/
@@ -46,7 +46,7 @@ scripts/Shader/
 scripts/Sprite/
 scripts/Surface/
 
-# Shapes
+# Shape
 scripts/Arrow/
 scripts/Circle/
 scripts/Ellipse/
