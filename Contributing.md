@@ -7,9 +7,9 @@ Currently, this project does not accept direct code contributions and therefore 
 <br>
 <table>
   <tr>
-    <td><b>Aspect</b></td>
-    <td><b>Task</b></td>
-    <td><b>Requirements</b></td>
+    <td align="center"><b>Aspect</b></td>
+    <td align="center"><b>Task</b></td>
+    <td align="center"><b>Requirements</b></td>
   </tr>
   <tr>
     <td>
