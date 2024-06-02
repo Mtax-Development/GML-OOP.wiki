@@ -16,4 +16,4 @@ This Wiki contains the documentation for each constructor and general informatio
 
 <h3>The current state of this project</h3>
 
-This project is considered stable and its releases are fully <a href="https://github.com/Mtax-Development/GML-OOP/tree/UnitTests">Unit Tested</a> to ensure their quality. Maintenance and documentation are the current development priorities.
+This project is considered stable and its releases are fully <a href="https://github.com/Mtax-Development/GML-OOP/tree/UnitTests">Unit Tested</a> to ensure their quality. Long-term maintenance is the current development priority.
