@@ -72,53 +72,54 @@ Listed below are the descriptions of data type keywords that refer to concepts f
 <br>
 <br>
 <table>
-    <tr>
+  <tr>
     <td><b>Keyword</b></td>
     <td><b>Description</b></td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{void}</td> <td>Refers to the act of not providing any value as an argument. Used in branching the code according to <code><a href="https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/argument_count.htm">argument_count</a></code> with arguments that were not named in function declaration.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{any}</td> <td>Any other non-void data type can be in its place. If noted along other data types, they will be handled differently. If noted as <code>{any:string}</code>, the value will be stringified when used.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{undefined}</td> <td>A value literally declared as <code>undefined</code>, a unique data type in GameMaker Language that is not shared with any other data types. It always stringifies as it is written. A function or method that would not return any value by default returns <code>undefined</code> on attempt to read its result, but methods of <b>GML-OOP</b> constructors will return <code>{self}</code> in such case to support <a href="Examples#method-chaining">method chaining</a>.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{bool}</td> <td>A boolean value. Can be either a <code>true</code> or <code>false</code> constant (corresponding <code>1</code> and <code>0</code> respectively), a result of a conditional statement or a value. A numerical value that is higher than <code>0.5</code> is treated as <code>true</code> and any other values are treated as <code>false</code>.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{int}</td> <td>An integer number. Refers to a whole number without a fraction. Specifying a number with a fraction in its place is not erroneous, but can cause unexpected behavior, as how it will be treated in each function by GameMaker is not disclosed. Most of features in GameMaker are referred to through an integer ID number, in which case the name of the required resource ID will be listed after a colon.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{real}</td> <td>A number that is either an integer or has a fraction. While <code>Infinity</code> and <code>NaN</code> are technically treated as real numbers, they are never expected to work in <b>GML-OOP</b> and can cause unexpected behavior.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{string}</td> <td>A line of text of any length declared in quotation marks. If noted as <code>{string:path}</code> it has to follow a file path format unique to the function it is being used with.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{char}</td> <td>A string containing exactly one character.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{struct}</td> <td>A struct of any type, not necessarily constructed by one of <b>GML-OOP</b> constructors.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{function}</td> <td>Either a native GameMaker Language function, a method declared to a variable or a <a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Script_Functions.htm"><b>function</b></a> statement directly specified as an argument.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{constant}</td>
     <td>A numeric value referred to by a constant used in GameMaker. The beginning of the name of the relevant group of constants is always written after a colon and ended with an asterisk where the name similarities end. Note that some groups of constants are named similarly and cannot be differentiated in such a way. The appropriate constants are listed on the relevant documentation pages.</td>
-    <tr>
+  <tr>
     <td>{pointer}</td> <td>A pointer to a location in the memory. While <code>pointer_null</code> and <code>pointer_invalid</code> are technically treated as pointer they are never expected to work in <b>GML-OOP</b> and can cause unexpected behavior, although they can be returned if a valid pointer could not be returned.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
     <td>{self}</td> <td>Used in the code of a constructor, instance or a <code><a href="https://manual-en.yoyogames.com/#t=GameMaker_Language/GML_Overview/Language_Features/with.htm"><b>with</b></a></code> statement. Refers to what is currently executing the code and can be used either to refer to its properties and methods or to return it as a value in a result of a <code>{function}</code> call. If stringified, it can return a <code>{string}</code> result of its <code>toString()</code> method, or if it is not present, it will stringify its non-static properties as a <code>{struct}</code>. Internally treated as the value <code>-1</code>.</td>
-    </tr>
-    <tr> <td>{all}</td> <td>Used either while specifying instances to collectively refer to all active ones in the current room or as an argument if listed directly to alter the result, most often to scope the number of affected elements to all existing ones. Internally treated as the value <code>-3</code>.</td>
-    </tr>
-    <tr>
+  </tr>
+  <tr>
+    <td>{all}</td>
+    <td>Used either while specifying instances to collectively refer to all active ones in the current room or as an argument if listed directly to alter the result, most often to scope the number of affected elements to all existing ones. Internally treated as the value <code>-3</code>.</td>
+  </tr>
+  <tr>
     <td>{noone}</td> <td>Returned if a constructor or an instance would be returned, but was not possible to. Internally treated as the value <code>-4</code>.</td>
-    </tr>
-    </tr>
+  </tr>
 </table>
