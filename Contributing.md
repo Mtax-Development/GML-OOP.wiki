@@ -1,8 +1,8 @@
 This page describes how the development of <b>GML-OOP</b> can be affected by its users.
 <hr>
 
-<h3>Task contribution</h3>
-Currently, this project does not accept direct code contributions and therefore has no guidelines for creating such. However, help is welcome with aspects listed in the table below. To offer help, please contact the project author directly through one of methods listed on their <a href="https://github.com/Mtax-Development">profile</a>. Contributions integrated into this repository will be noted in the <a href="https://github.com/Mtax-Development/GML-OOP/graphs/contributors">contribution graph</a> and the <a href="https://github.com/Mtax-Development/GML-OOP/blob/master/README.md#Credits">credits</a>.
+<h3>Code contribution</h3>
+Currently, this project accepts code contributions for specific aspects listed in the table below. To offer help, please contact the project author directly through one of methods listed on their <a href="https://github.com/Mtax-Development">profile</a>. Contributions integrated into this repository will be noted in the <a href="https://github.com/Mtax-Development/GML-OOP/graphs/contributors">contribution graph</a> and the <a href="https://github.com/Mtax-Development/GML-OOP/blob/master/README.md#Credits">credits</a>.
 <br>
 <br>
 <table>
