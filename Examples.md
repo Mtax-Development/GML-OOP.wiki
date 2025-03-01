@@ -117,7 +117,7 @@ Each <b>GML-OOP</b> constructor method that is not documented to return anything
 
 <h5><u>Setup</u></h5>
 <pre>
-exampleVector2 = <b>new</b> <a href="Vector2">Vector2</a>(5, -15);
+exampleVector2 = <b>new</b> <a href="Vector2">Vector2</a>(5, (-15));
 </pre>
 
 <h5><u>Inline</u></h5>
@@ -128,10 +128,10 @@ exampleVector2 = <b>new</b> <a href="Vector2">Vector2</a>(5, -15);
 <h5><u>Multiline</u></h5>
 <pre>
 <b>var</b> result = exampleVector2
-	      .<a href="Vector2.add()">add</a>(5)
-	      .<a href="Vector2.multiply()">multiply</a>(-1)
-	      .<a href="Vector2.sum()">sum</a>(exampleVector2)
-	      .x;
+ .<a href="Vector2.add()">add</a>(5)
+ .<a href="Vector2.multiply()">multiply</a>(-1)
+ .<a href="Vector2.sum()">sum</a>(exampleVector2)
+ .x;
 </pre>
 
 The methods in a chain are executed in order from closest to the reference to the constructor. Its values are updated instantly with each call, allowing for seamless operations, including the constructor using itself as an argument. The chain can be continued on a new constructor that was returned as a part of it. It can also end on a value that does not allow further chaining, which can then be read as the result.
