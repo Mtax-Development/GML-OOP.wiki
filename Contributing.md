@@ -37,4 +37,4 @@ Currently, this project accepts code contributions for specific aspects listed i
 <hr>
 <h3>Other ways to contribute</h3>
 
-The users are encouraged to share their feedback and suggestions related to this project, as well as information that could ease the introduction of a wider userbase to it. One of ways to perform this is through the <a href="https://github.com/Mtax-Development/GML-OOP/discussions">Discussions</a> page in this repository. The project author is also open to <a href="https://github.com/sponsors/Mtax-Development">donations</a>.
+Users are encouraged to share their feedback and suggestions related to this project, as well as information that could ease the introduction of a wider userbase to it. One of ways to perform this is through the <a href="https://github.com/Mtax-Development/GML-OOP/discussions">Discussions</a> page in this repository. The project author is also open to <a href="https://github.com/sponsors/Mtax-Development">donations</a>.
