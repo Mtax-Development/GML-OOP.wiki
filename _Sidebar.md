@@ -3,7 +3,7 @@
 <br>
 <a href="Examples"><b>Examples</b></a>&nbsp;&#x25cf;&nbsp;<a href="Contributing"><b>Contributing</b></a>
 <br>
-<a href="Ignored Directories List"><b>Ignored Directories List</b></a>
+<a href="Ignored-Directories-List"><b>Ignored Directories List</b></a>
 </div>
 
 <hr>
