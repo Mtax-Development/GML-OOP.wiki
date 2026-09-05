@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a container for a 360-degree <b>Angle</b>, wrapped from 0 to 359.
+Constructs a Container for a 360-degree <b>Angle</b>, wrapped from 0 to 359.
 <br>
 <br>
 Values related to angles are automatically treated as wrapped into the 360° range when used by built-in functions, but the actual number provided to them is able to remain outside of that range. This constructor manages that value through its <a href="Angle.set()">set()</a> and <a href="Angle.modify()">modify()</a> methods. With them, the value is set to its equivalent in the 360° range, where 0 and 360 are treated as the same number, with 0 being prioritized. This improves the readability of the value, as it otherwise can be hard to recognize when the value operates on high numbers, especially if it was continously modified.

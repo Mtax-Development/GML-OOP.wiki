@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Decode a string to which a <code><a href="Buffer">Buffer</a></code> was previously encoded into this one. A byte offset can be specified for where the operation will start.
+Decode a string using the Base64 format to recreate a <code><a href="Buffer">Buffer</a></code> into this one. A byte offset can be specified for where the operation will start within the decoded <code><a href="Buffer">Buffer</a></code>.

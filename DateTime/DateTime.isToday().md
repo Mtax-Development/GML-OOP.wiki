@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Check if the date component is the same as local date of this device using the set timezone.
+Check if the date component is the same as local date on the device, using the set timezone.

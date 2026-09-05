@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check if a point in space is within this <code><a href="Vector4">Vector4</a></code>.
+Check if the specified point is within the area of this <code><a href="Vector4">Vector4</a></code>.

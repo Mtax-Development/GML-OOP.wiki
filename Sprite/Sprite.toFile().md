@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Save this <code><a href="Sprite">Sprite</a></code> to the specified .png file, either only its one specified frame or all of them in one file in a horizontal strip. Applicable only if this <code><a href="Sprite">Sprite</a></code> was created during the runtime.
+Save this <code><a href="Sprite">Sprite</a></code> to the specified PNG file, either only its one specified frame or all of them in one file in a horizontal strip. Applicable only if this <code><a href="Sprite">Sprite</a></code> was created during the runtime.

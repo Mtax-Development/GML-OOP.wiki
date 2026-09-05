@@ -7,14 +7,14 @@
     </tr>
     <tr>
         <td><div align="center"><code>frame?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>|<a href="Overview#data-type-listing">int</a>[]|<a href="Overview#data-type-listing">all</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">PointER</a>}</code>
+<code>{po<a href="Overview#data-type-listing">int</a>er|po<a href="Overview#data-type-listing">int</a>er[]} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 
-Return a pointer for the texture page of the specified frame of this <code><a href="Sprite">Sprite</a></code>.
+Return pointers to the texture page of specified frames of this <code><a href="Sprite">Sprite</a></code>.

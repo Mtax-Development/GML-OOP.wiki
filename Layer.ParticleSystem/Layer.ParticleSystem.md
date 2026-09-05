@@ -29,7 +29,7 @@ Constructs a <a href="Layer.ParticleSystem">Particle System</a> Element used to 
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:particleSystem}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:particleSystem}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>

@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a container for a value closed in the specified <a href="Range">Range</a>.
+Constructs a Container for a value enclosed in the specified <a href="Range">Range</a>.
 
 <h3>Specification</h3>
 <table style="text_align:center;">

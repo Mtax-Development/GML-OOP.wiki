@@ -26,6 +26,16 @@
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
+        <td><div align="center"><code>scale?</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>|<a href="Scale">Scale</a>}</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
+        <td><div align="center"><code>angle?</code></div></td>
+        <td><div align="center"><code>{<a href="Angle">Angle</a>}</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
         <td><div align="center"><code>color?</code></div></td>
         <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color}</code></div></td>
         <td><div align="center">Yes</div></td>
@@ -43,4 +53,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Execute the draw of the text, using data of this constructor or specified replaced parts of it for this call only.
+Execute the draw of the text, using data of this constructor or specified temporarily replaced parts.

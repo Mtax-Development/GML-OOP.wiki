@@ -7,12 +7,12 @@
     </tr>
     <tr>
         <td><div align="center"><code>target</code></div></td>
-        <td><div align="center"><code>{<a href="Vector4">Vector4</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Vector4">Vector4</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
         <td><div align="center"><code>rate</code></div></td>
-        <td><div align="center"><code>{<a href="Vector4">Vector4</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Vector4">Vector4</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>

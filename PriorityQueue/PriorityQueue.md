@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <a href="PriorityQueue">Priority Queue</a> Data Structure, which stores data in a linear model that orders values based on their assigned priority.
+Constructs a <a href="PriorityQueue">Priority Queue</a> Data Structure, which stores data in a linear model, which orders values based on their assigned priority.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -22,7 +22,7 @@ Constructs a <a href="PriorityQueue">Priority Queue</a> Data Structure, which st
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:priority<a href="Queue">Queue</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:priority<a href="Queue">Queue</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>
@@ -39,7 +39,7 @@ Constructs a <a href="PriorityQueue">Priority Queue</a> Data Structure, which st
     </tr>
     <tr>
         <td><div align="center">Wrapper</div></td>
-        <td><div align="center"><code>priority<a href="Queue">Queue</a> {<a href="Overview#data-type-listing">int</a>:priority<a href="Queue">Queue</a>}</code></div></td>
+        <td><div align="center"><code>priority<a href="Queue">Queue</a> {<a href="Overview#data-type-listing">handle</a>:priority<a href="Queue">Queue</a>}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the <code><a href="ParticleType#properties">color</a></code> property of the particles of this <a href="ParticleType">Particle Type</a> to a static value made from a set of three HSV values, each being either a static value or randomized from a 0-255 <a href="Range">Range</a>.
+Set the <code><a href="ParticleType#properties">color</a></code> property of the particles of this <a href="ParticleType">Particle Type</a> to a static value made from a set of three HSV values, each being either a static value or randomized from a 0-255 <a href="Range">Range</a>. This change affects only new particles.

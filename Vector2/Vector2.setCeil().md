@@ -1,4 +1,4 @@
-<h3>Argument</h3>
+<h3>Arguments</h3>
 <table style="text_align:center;">
     <tr>
         <td><div align="center"><b>Name<b></div></td>
@@ -6,8 +6,13 @@
         <td><div align="center"><b>Optional<b></div></td>
     </tr>
     <tr>
-        <td><div align="center"><code>value?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Vector2">Vector2</a>|<a href="Scale">Scale</a>}</code></div></td>
+        <td><div align="center"><code>value1?</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Overview#data-type-listing">real</a>[]|<a href="Scale">Scale</a>|<a href="Vector2">Vector2</a>}</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
+        <td><div align="center"><code>value2?</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
 </table>
@@ -18,4 +23,14 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set all of the values of to their equivalents rounded up or the ones of the specified value.
+Set all values to equivalent integers after rounding them up. The numbers used are based on what arguments are provided: 
+<br>
+&emsp; • None: Current constructor properties will be rounded. 
+<br>
+&emsp; • A single number: Will be used for both values. 
+<br>
+&emsp; • A single array: First two positions will be used for <code><a href="Vector2#properties">x</a></code> and <code><a href="Vector2#properties">y</a></code> values, respectively. 
+<br>
+&emsp; • A single constructor: Respective properties will be used. 
+<br>
+&emsp; • Two numbers: Will be used for <code><a href="Vector2#properties">x</a></code> and <code><a href="Vector2#properties">y</a></code> values, respectively.

@@ -22,7 +22,7 @@ Constructs a <b>Grid</b> Data Structure, which stores data in a model similar to
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:grid}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:grid}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
@@ -44,7 +44,7 @@ Constructs a <b>Grid</b> Data Structure, which stores data in a model similar to
     </tr>
     <tr>
         <td><div align="center">Wrapper</div></td>
-        <td><div align="center"><code>grid {<a href="Overview#data-type-listing">int</a>:grid}</code></div></td>
+        <td><div align="center"><code>grid {<a href="Overview#data-type-listing">handle</a>:grid}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

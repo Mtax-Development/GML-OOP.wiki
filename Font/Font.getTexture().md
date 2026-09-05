@@ -3,7 +3,7 @@
 None.
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">PointER</a>}</code>
+<code>{po<a href="Overview#data-type-listing">int</a>er}</code>
 
 <h3>Description</h3>
 

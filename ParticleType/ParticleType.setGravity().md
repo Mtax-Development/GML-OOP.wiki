@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the <code><a href="ParticleType#properties">gravity</a></code> properties of the particles of this <a href="ParticleType">Particle Type</a>, which will move particles towards the specified direction, in addition to its own <code><a href="ParticleType#properties">speed</a></code>.
+Set the <code><a href="ParticleType#properties">gravity</a></code> properties of the particles of this <a href="ParticleType">Particle Type</a> to move particles towards the specified direction, while also applying their own <code><a href="ParticleType#properties">speed</a></code>. This change affects both new and existing particles.

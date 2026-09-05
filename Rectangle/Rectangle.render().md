@@ -12,7 +12,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>fill_color?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color4">Color4</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>|<a href="Color4">Color4</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
@@ -21,13 +21,13 @@
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
-        <td><div align="center"><code>outline_color?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color4">Color4</a>}</code></div></td>
+        <td><div align="center"><code>outline_size?</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
-        <td><div align="center"><code>outline_size?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
+        <td><div align="center"><code>outline_color?</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>|<a href="Color4">Color4</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
@@ -43,4 +43,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Execute the draw of this Shape as a sprite, using data of this constructor or specified replaced parts of it for this call only.
+Execute the draw of this Shape as a primitive, using data of this constructor or specified temporarily replaced parts.

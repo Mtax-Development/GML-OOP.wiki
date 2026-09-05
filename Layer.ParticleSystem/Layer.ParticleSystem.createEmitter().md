@@ -13,8 +13,8 @@
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Layer.ParticleSystem">ParticleSystem</a>.<a href="Layer.ParticleSystem.ParticleEmitter">ParticleEmitter</a>} | On error: {<a href="Overview#data-type-listing">noone</a>}</code>
+<code>{<a href="Layer.ParticleSystem">ParticleSystem</a>.<a href="Layer.ParticleSystem.ParticleEmitter">ParticleEmitter</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 
-Create a <a href="Layer.ParticleSystem.ParticleEmitter">Particle Emitter</a> in this <a href="Layer.ParticleSystem">Particle System</a>.
+Create a <a href="Layer.ParticleSystem.ParticleEmitter">Particle Emitter</a> Resource in this <a href="Layer.ParticleSystem">Particle System</a> and return it.

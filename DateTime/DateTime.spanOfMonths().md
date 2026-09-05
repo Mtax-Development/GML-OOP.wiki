@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return number of months between date components of this <code><a href="DateTime">DateTime</a></code> and an other one. Incomplete months are returned as a fraction.
+Return the number of months between this and a specified <code><a href="DateTime">DateTime</a></code>. Incomplete months will be returned as a fraction.

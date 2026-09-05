@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a container for two colors.
+Constructs a Container for two colors.
 
 <h3>Specification</h3>
 <table style="text_align:center;">

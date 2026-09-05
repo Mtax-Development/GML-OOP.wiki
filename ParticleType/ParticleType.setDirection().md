@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the movemement direction properties of particle of this <a href="ParticleType">Particle Type</a>, which is applied only while the partices have any speed, otherwise equaling 0.
+Set the movemement direction properties of particle of this <a href="ParticleType">Particle Type</a>, applied only while the partices have any <code><a href="ParticleType#properties">speed</a></code>. This change affects only new particles.

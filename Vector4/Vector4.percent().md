@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the percentage value representing the specified value inside of the boundaries made by the values of this <code><a href="Vector4">Vector4</a></code> as a numerical value in which one whole number is one full percentage.
+Return the percentage value representing the specified value inside of the boundaries made by the values of this <code><a href="Vector4">Vector4</a></code> as a numerical value, in which one whole number is one full percentage.

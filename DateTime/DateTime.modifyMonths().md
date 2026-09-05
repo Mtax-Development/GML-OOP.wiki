@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Modify the months in this <code><a href="DateTime">DateTime</a></code> by a specified number.
+Modify the months of this <code><a href="DateTime">DateTime</a></code> by the specified number.

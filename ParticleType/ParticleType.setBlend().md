@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the additive blending property of particles of this <a href="ParticleType">Particle Type</a>, which alters their rendering when their locations overlap.
+Set the additive blending property of particles of this <a href="ParticleType">Particle Type</a>, which alters their rendering when their locations overlap. This change affects both new and existing particles.

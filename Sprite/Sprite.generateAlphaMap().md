@@ -7,13 +7,13 @@
     </tr>
     <tr>
         <td><div align="center"><code>other</code></div></td>
-        <td><div align="center"><code>{<a href="Sprite">Sprite</a>|<a href="Overview#data-type-listing">int</a>:sprite}</code></div></td>
+        <td><div align="center"><code>{<a href="Sprite">Sprite</a>|<a href="Overview#data-type-listing">handle</a>:sprite}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Sprite">Sprite</a>} | On error: {<a href="Overview#data-type-listing">noone</a>}</code>
+<code>{<a href="Sprite">Sprite</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 

@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Sort all values in the <code><a href="List">List</a></code> in ascending or descending order. Numbers will be placed before the strings.
+Sort all values in the <code><a href="List">List</a></code> in ascending or descending order. Numeric values will be sorted to be placed before string values.

@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Continously create Particles using the stream configuration.
+Continuously create Particles using the stream configuration.

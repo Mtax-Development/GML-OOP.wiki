@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return number of years between date components of this <code><a href="DateTime">DateTime</a></code> and an other one. Incomplete years are returned as a fraction.
+Return the number of years between this and a specified <code><a href="DateTime">DateTime</a></code>. Incomplete years will be returned as a fraction.

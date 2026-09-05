@@ -6,15 +6,15 @@
         <td><div align="center"><b>Optional<b></div></td>
     </tr>
     <tr>
-        <td><div align="center"><code>value?</code></div></td>
+        <td><div align="center"><code>value</code></div></td>
         <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Vector2">Vector2</a>|<a href="Vector4">Vector4</a>}</code></div></td>
-        <td><div align="center">Yes</div></td>
+        <td><div align="center">No</div></td>
     </tr>
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Vector2">Vector2</a>|<a href="Vector4">Vector4</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
+<code>{<a href="Vector4">Vector4</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 
-Return the difference between either the values of this <code><a href="Vector4">Vector4</a></code> as a <a href="Vector2">Vector2</a> or them and the specified value or the ones of the specified <a href="Vector2">Vector2</a> or <code><a href="Vector4">Vector4</a></code> as a <code><a href="Vector4">Vector4</a></code>.
+Return the result of substracting the specified value from the values of this <code><a href="Vector4">Vector4</a></code>.

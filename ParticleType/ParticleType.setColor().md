@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the color property of this particles of this <a href="ParticleType">Particle Type</a> to either one static color or a gradual gradient color change over the <code><a href="ParticleType#properties">life</a></code> time of each particle.
+Set the color property of this particles of this <a href="ParticleType">Particle Type</a> to either one static color or a gradual gradient color change over the <code><a href="ParticleType#properties">life</a></code> time of each particle. This change affects only new particles.

@@ -20,11 +20,16 @@
         <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
+    <tr>
+        <td><div align="center"><code>count?</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>|<a href="Overview#data-type-listing">all</a>}</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">int</a>|<a href="Overview#data-type-listing">undefined</a>}</code>
+<code>{<a href="Overview#data-type-listing">int</a>|<a href="Overview#data-type-listing">int</a>[]|<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 
-Return the position of the first instance of a substring in the string, starting from its start, end or with offset of either. The position will equal the position of the first character of the substring, always counting from the start. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if the substring does not exist in the string.
+Return the first position of a substring instance in a string, a specific number of them in an array, or all of them, starting from the start or end of the string, or specified offset from either. Positions will equal the position of the first character of the substring, always counting from the start of the string. If the string does not contain the specified substring, <code>{<a href="Overview#data-type-listing">undefined</a>}</code> will be returned.

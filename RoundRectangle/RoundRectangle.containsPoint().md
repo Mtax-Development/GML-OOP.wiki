@@ -1,4 +1,4 @@
-<h3>Argument</h3>
+<h3>Arguments</h3>
 <table style="text_align:center;">
     <tr>
         <td><div align="center"><b>Name<b></div></td>
@@ -10,6 +10,11 @@
         <td><div align="center"><code>{<a href="Vector2">Vector2</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
+    <tr>
+        <td><div align="center"><code>includeOutline?</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">bool</a>}</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
 </table>
 
 <h3>Returns</h3>
@@ -17,4 +22,4 @@
 
 <h3>Description</h3>
 
-Checks whether a point in space is within this <a href="Rectangle">Rectangle</a>, treating this Shape as an unrounded <a href="Rectangle">Rectangle</a>.
+Checks whether a point in space is within this Shape. Its <code><a href="RoundRectangle#properties">location</a></code> can include the outer edge of the outline if specified.

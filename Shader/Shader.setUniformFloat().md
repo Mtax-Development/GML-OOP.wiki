@@ -12,7 +12,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>value1</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Overview#data-type-listing">real</a>[]|<a href="Vector2">Vector2</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Overview#data-type-listing">real</a>[]|<a href="Vector2">Vector2</a>|<a href="Vector3">Vector3</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
@@ -38,4 +38,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Pass one or more float-type numbers as a uniform to this <code><a href="Shader">Shader</a></code>. If only one value argument is passed, it can be an array or <a href="Vector2">Vector2</a>. Otherwise all value arguments have to be numbers.
+Use the specified uniform to pass to this <code><a href="Shader">Shader</a></code> one or more floating-point numbers. If only one value argument is passed, it can be an array, <a href="Vector2">Vector2</a> or a <a href="Vector3">Vector3</a>. Otherwise all value arguments have to be numbers.

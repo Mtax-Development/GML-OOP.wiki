@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Get the number of which <code><a href="DateTime#properties">week</a></code> in the <code><a href="DateTime#properties">year</a></code> the date component is. This number starts at 0.
+Return the number of which <code><a href="DateTime#properties">week</a></code> in the <code><a href="DateTime#properties">year</a></code> the date component is, starting from 0.

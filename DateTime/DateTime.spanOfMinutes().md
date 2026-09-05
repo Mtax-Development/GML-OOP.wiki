@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return number of minutes between time components of this <code><a href="DateTime">DateTime</a></code> and an other one. Incomplete minutes are returned as a fraction.
+Return the number of minutes between this and a specified <code><a href="DateTime">DateTime</a></code>. Incomplete minutes will be returned as a fraction.

@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Scale</b> container that can be used for drawing or manipulated in other ways.
+Constructs a Container for x and y size pair used in rendering.
 <br>
 <br>
 It is a universal constructor containing two values that can be expressed on a two-dimensional plane, horizontal as x and vertical as y. The value of 1 represents the default scale of the axis. Any other value is a multiplication of that scale. Negative values represent a mirroring on that axis.

@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the value operated by this parser to the specified value or the value of the specified parser by ensuring it is an array. An already existing array will be set as a reference, not as a copy, meaning changes in the array will be reflected in any variable or parser which has that array assigned.
+Set the value operated by this parser to the specified one or one of the specified parser, by ensuring it is an array. An already existing array will be set as a reference, not as a copy, so changes in it will be reflected in any variable or parser that have it assigned.

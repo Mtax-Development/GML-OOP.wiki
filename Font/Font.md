@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Font</b> resource defining glyphs used in text rendering.
+Constructs a <b>Font</b> Resource defining glyphs used in text rendering.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -22,7 +22,7 @@ Constructs a <b>Font</b> resource defining glyphs used in text rendering.
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:font}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:font}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
@@ -85,17 +85,15 @@ Constructs a <b>Font</b> resource defining glyphs used in text rendering.
         <td><div align="center"><code>{<a href="Overview#data-type-listing">bool</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
-</table>
-
-<h3>Events</h3>
-<table>
     <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
+        <td><div align="center">signedDistanceField</div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">bool</a>}</code></div></td>
+        <td><div align="center">No</div></td>
     </tr>
     <tr>
-        <td><div align="center">beforeActivation</div></td>
-        <td><div align="center">afterActivation</div></td>
+        <td><div align="center">signedDistanceFieldSpread</div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
+        <td><div align="center">No</div></td>
     </tr>
 </table>
 
@@ -107,7 +105,7 @@ Constructs a <b>Font</b> resource defining glyphs used in text rendering.
     </tr>
     <tr>
         <td><div align="center">Wrapper</div></td>
-        <td><div align="center"><code>font {<a href="Overview#data-type-listing">int</a>:font}</code></div></td>
+        <td><div align="center"><code>font {<a href="Overview#data-type-listing">handle</a>:font}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">From file</div></td>
@@ -121,7 +119,9 @@ Constructs a <b>Font</b> resource defining glyphs used in text rendering.
                                 <br>
                                 <code>glyphs {<a href="Range">Range</a>}</code>
                                 <br>
-                                <code>antialiasing {<a href="Overview#data-type-listing">bool</a>}</code></div></td>
+                                <code>antialiasing? {<a href="Overview#data-type-listing">bool</a>}</code>
+                                <br>
+                                <code>signedDistanceFieldSpread? {<a href="Overview#data-type-listing">int</a>}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Sprite (UTF-8)</div></td>
@@ -133,7 +133,7 @@ Constructs a <b>Font</b> resource defining glyphs used in text rendering.
                                 <br>
                                 <code>separation {<a href="Overview#data-type-listing">int</a>}</code>
                                 <br>
-                                <code>antialiasing {<a href="Overview#data-type-listing">bool</a>}</code></div></td>
+                                <code>antialiasing? {<a href="Overview#data-type-listing">bool</a>}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Sprite (glyph map)</div></td>
@@ -141,11 +141,9 @@ Constructs a <b>Font</b> resource defining glyphs used in text rendering.
                                 <br>
                                 <code>glyphs {<a href="Overview#data-type-listing">string</a>}</code>
                                 <br>
-                                <code>proportional {<a href="Overview#data-type-listing">bool</a>}</code>
+                                <code>proportional {<a href="Overview#data-type-listing">bool</a>}separation{<a href="Overview#data-type-listing">int</a>}</code>
                                 <br>
-                                <code>separation {<a href="Overview#data-type-listing">int</a>}</code>
-                                <br>
-                                <code>antialiasing {<a href="Overview#data-type-listing">bool</a>}</code></div></td>
+                                <code>antialiasing? {<a href="Overview#data-type-listing">bool</a>}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

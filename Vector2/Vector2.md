@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a Vector container for x and y coordinate pair.
+Constructs a Container for x and y coordinate pair.
 <br>
 <br>
 It is a universal constructor containing two values that can be expressed on a two-dimensional plane, horizontal as x and vertical as y. Examples of what these values represent include positioning, speed, or graphical and mathematical values.
@@ -57,7 +57,7 @@ It is a universal constructor containing two values that can be expressed on a t
     </tr>
     <tr>
         <td><div align="center">One number for all values</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>} value</code></div></td>
+        <td><div align="center"><code>value {<a href="Overview#data-type-listing">real</a>}</code></div></td>
         <td><div align="center"></div></td>
     </tr>
     <tr>

@@ -56,6 +56,14 @@
                     </blockquote>
                 </details>
                 <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Color2.equals()">equals()</a>
+                        <br>
+                        &#x25cf; <a href="Color2.interpolate()">interpolate()</a>
+                    </blockquote>
+                </details>
+                <details open>
                     <summary>Setters</summary>
                     <blockquote>
                         &#x25cf; <a href="Color2.reverse()">reverse()</a>
@@ -85,6 +93,14 @@
                     </blockquote>
                 </details>
                 <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Color3.equals()">equals()</a>
+                        <br>
+                        &#x25cf; <a href="Color3.interpolate()">interpolate()</a>
+                    </blockquote>
+                </details>
+                <details open>
                     <summary>Setters</summary>
                     <blockquote>
                         &#x25cf; <a href="Color3.reverse()">reverse()</a>
@@ -111,6 +127,14 @@
                     <summary>Management</summary>
                     <blockquote>
                         &#x25cf; <a href="Color4.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Color4.equals()">equals()</a>
+                        <br>
+                        &#x25cf; <a href="Color4.interpolate()">interpolate()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -235,6 +259,33 @@
             </blockquote>
         </details>
         <details>
+            <summary><a href="EulerAngle">EulerAngle</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="EulerAngle.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Setters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="EulerAngle.set()">set()</a>
+                        <br>
+                        &#x25cf; <a href="EulerAngle.modify()">modify()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="EulerAngle.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="EulerAngle.toArray()">toArray()</a>
+                    </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
             <summary><a href="Range">Range</a></summary>
             <blockquote>
                 <details open>
@@ -246,7 +297,15 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
-                        &#x25cf; <a href="Range.clampTo()">clampTo()</a>
+                        &#x25cf; <a href="Range.sum()">sum()</a>
+                        <br>
+                        &#x25cf; <a href="Range.difference()">difference()</a>
+                        <br>
+                        &#x25cf; <a href="Range.product()">product()</a>
+                        <br>
+                        &#x25cf; <a href="Range.quotient()">quotient()</a>
+                        <br>
+                        &#x25cf; <a href="Range.clamp()">clamp()</a>
                         <br>
                         &#x25cf; <a href="Range.interpolate()">interpolate()</a>
                         <br>
@@ -342,14 +401,32 @@
                         <br>
                         &#x25cf; <a href="Scale.equals()">equals()</a>
                         <br>
+                        &#x25cf; <a href="Scale.sum()">sum()</a>
+                        <br>
+                        &#x25cf; <a href="Scale.difference()">difference()</a>
+                        <br>
+                        &#x25cf; <a href="Scale.product()">product()</a>
+                        <br>
+                        &#x25cf; <a href="Scale.quotient()">quotient()</a>
+                        <br>
                         &#x25cf; <a href="Scale.getMinimum()">getMinimum()</a>
                         <br>
                         &#x25cf; <a href="Scale.getMaximum()">getMaximum()</a>
+                        <br>
+                        &#x25cf; <a href="Scale.getSign()">getSign()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Setters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Scale.add()">add()</a>
+                        <br>
+                        &#x25cf; <a href="Scale.substract()">substract()</a>
+                        <br>
+                        &#x25cf; <a href="Scale.multiply()">multiply()</a>
+                        <br>
+                        &#x25cf; <a href="Scale.divide()">divide()</a>
+                        <br>
                         &#x25cf; <a href="Scale.approach()">approach()</a>
                         <br>
                         &#x25cf; <a href="Scale.grow()">grow()</a>
@@ -362,7 +439,7 @@
                         <br>
                         &#x25cf; <a href="Scale.mirrorY()">mirrorY()</a>
                         <br>
-                        &#x25cf; <a href="Scale.setAll()">setAll()</a>
+                        &#x25cf; <a href="Scale.set()">set()</a>
                         <br>
                         &#x25cf; <a href="Scale.setAll()">setAll()</a>
                     </blockquote>
@@ -384,6 +461,14 @@
                     <summary>Management</summary>
                     <blockquote>
                         &#x25cf; <a href="TextAlign.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="TextAlign.equals()">equals()</a>
+                        <br>
+                        &#x25cf; <a href="TextAlign.getMultiplier()">getMultiplier()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -440,15 +525,23 @@
                         <br>
                         &#x25cf; <a href="Vector2.equals()">equals()</a>
                         <br>
+                        &#x25cf; <a href="Vector2.exceeds()">exceeds()</a>
+                        <br>
+                        &#x25cf; <a href="Vector2.subceeds()">subceeds()</a>
+                        <br>
                         &#x25cf; <a href="Vector2.sum()">sum()</a>
                         <br>
                         &#x25cf; <a href="Vector2.difference()">difference()</a>
+                        <br>
+                        &#x25cf; <a href="Vector2.absoluteDifference()">absoluteDifference()</a>
                         <br>
                         &#x25cf; <a href="Vector2.product()">product()</a>
                         <br>
                         &#x25cf; <a href="Vector2.quotient()">quotient()</a>
                         <br>
                         &#x25cf; <a href="Vector2.dotProduct()">dotProduct()</a>
+                        <br>
+                        &#x25cf; <a href="Vector2.crossProduct()">crossProduct()</a>
                         <br>
                         &#x25cf; <a href="Vector2.getAngle()">getAngle()</a>
                         <br>
@@ -482,7 +575,11 @@
                         <br>
                         &#x25cf; <a href="Vector2.shrink()">shrink()</a>
                         <br>
-                        &#x25cf; <a href="Vector2.clampTo()">clampTo()</a>
+                        &#x25cf; <a href="Vector2.clamp()">clamp()</a>
+                        <br>
+                        &#x25cf; <a href="Vector2.setMinimum()">setMinimum()</a>
+                        <br>
+                        &#x25cf; <a href="Vector2.setMaximum()">setMaximum()</a>
                         <br>
                         &#x25cf; <a href="Vector2.flip()">flip()</a>
                         <br>
@@ -512,6 +609,93 @@
             </blockquote>
         </details>
         <details>
+            <summary><a href="Vector3">Vector3</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Vector3.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Vector3.contains()">contains()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.equals()">equals()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.exceeds()">exceeds()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.subceeds()">subceeds()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.sum()">sum()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.difference()">difference()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.absoluteDifference()">absoluteDifference()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.product()">product()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.quotient()">quotient()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.dotProduct()">dotProduct()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.crossProduct()">crossProduct()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.getDistance()">getDistance()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.getMinimum()">getMinimum()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.getMaximum()">getMaximum()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.getMagnitude()">getMagnitude()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.getNormalized()">getNormalized()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.getSign()">getSign()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Setters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Vector3.add()">add()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.substract()">substract()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.multiply()">multiply()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.divide()">divide()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.approach()">approach()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.grow()">grow()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.shrink()">shrink()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.mirror()">mirror()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.set()">set()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.setAll()">setAll()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.setFloor()">setFloor()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.setRound()">setRound()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.setCeil()">setCeil()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Vector3.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Vector3.toArray()">toArray()</a>
+                    </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
             <summary><a href="Vector4">Vector4</a></summary>
             <blockquote>
                 <details open>
@@ -527,9 +711,15 @@
                         <br>
                         &#x25cf; <a href="Vector4.equals()">equals()</a>
                         <br>
+                        &#x25cf; <a href="Vector4.exceeds()">exceeds()</a>
+                        <br>
+                        &#x25cf; <a href="Vector4.subceeds()">subceeds()</a>
+                        <br>
                         &#x25cf; <a href="Vector4.sum()">sum()</a>
                         <br>
                         &#x25cf; <a href="Vector4.difference()">difference()</a>
+                        <br>
+                        &#x25cf; <a href="Vector4.absoluteDifference()">absoluteDifference()</a>
                         <br>
                         &#x25cf; <a href="Vector4.product()">product()</a>
                         <br>
@@ -560,6 +750,8 @@
                         &#x25cf; <a href="Vector4.getSign()">getSign()</a>
                         <br>
                         &#x25cf; <a href="Vector4.isBetween()">isBetween()</a>
+                        <br>
+                        &#x25cf; <a href="Vector4.isDegenerate()">isDegenerate()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -575,7 +767,11 @@
                         <br>
                         &#x25cf; <a href="Vector4.approach()">approach()</a>
                         <br>
-                        &#x25cf; <a href="Vector4.clampTo()">clampTo()</a>
+                        &#x25cf; <a href="Vector4.clamp()">clamp()</a>
+                        <br>
+                        &#x25cf; <a href="Vector4.setMinimum()">setMinimum()</a>
+                        <br>
+                        &#x25cf; <a href="Vector4.setMaximum()">setMaximum()</a>
                         <br>
                         &#x25cf; <a href="Vector4.grow()">grow()</a>
                         <br>
@@ -591,6 +787,8 @@
                         <br>
                         &#x25cf; <a href="Vector4.sort()">sort()</a>
                         <br>
+                        &#x25cf; <a href="Vector4.roundToBorder()">roundToBorder()</a>
+                        <br>
                         &#x25cf; <a href="Vector4.set()">set()</a>
                         <br>
                         &#x25cf; <a href="Vector4.setAll()">setAll()</a>
@@ -602,6 +800,8 @@
                         &#x25cf; <a href="Vector4.setCeil()">setCeil()</a>
                         <br>
                         &#x25cf; <a href="Vector4.setCursor()">setCursor()</a>
+                        <br>
+                        &#x25cf; <a href="Vector4.setBoundary()">setBoundary()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -651,7 +851,7 @@
                         <br>
                         &#x25cf; <a href="Grid.getValue()">getValue()</a>
                         <br>
-                        &#x25cf; <a href="Grid.getCellNumber()">getCellNumber()</a>
+                        &#x25cf; <a href="Grid.getCellCount()">getCellCount()</a>
                         <br>
                         &#x25cf; <a href="Grid.getRow()">getRow()</a>
                         <br>
@@ -933,6 +1133,10 @@
                         &#x25cf; <a href="PriorityQueue.getLast()">getLast()</a>
                         <br>
                         &#x25cf; <a href="PriorityQueue.getPriority()">getPriority()</a>
+                        <br>
+                        &#x25cf; <a href="PriorityQueue.getFirstPriority()">getFirstPriority()</a>
+                        <br>
+                        &#x25cf; <a href="PriorityQueue.getLastPriority()">getLastPriority()</a>
                         <br>
                         &#x25cf; <a href="PriorityQueue.getSize()">getSize()</a>
                         <br>
@@ -1220,6 +1424,8 @@
                         <br>
                         &#x25cf; <a href="ArrayParser.add()">add()</a>
                         <br>
+                        &#x25cf; <a href="ArrayParser.addUnique()">addUnique()</a>
+                        <br>
                         &#x25cf; <a href="ArrayParser.set()">set()</a>
                         <br>
                         &#x25cf; <a href="ArrayParser.insert()">insert()</a>
@@ -1240,12 +1446,88 @@
             </blockquote>
         </details>
         <details>
+            <summary><a href="AudioPlayer">AudioPlayer</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="AudioPlayer.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Execution</summary>
+                    <blockquote>
+                        &#x25cf; <a href="AudioPlayer.play()">play()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="AudioPlayer.toString()">toString()</a>
+                    </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
+            <summary><a href="Callback">Callback</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Callback.isFunctional()">isFunctional()</a>
+                        <br>
+                        &#x25cf; <a href="Callback.clear()">clear()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Callback.prependArgument()">prependArgument()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Setters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Callback.set()">set()</a>
+                        <br>
+                        &#x25cf; <a href="Callback.setAll()">setAll()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Execution</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Callback.execute()">execute()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Callback.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Callback.toArray()">toArray()</a>
+                    </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
             <summary><a href="SpriteRenderer">SpriteRenderer</a></summary>
             <blockquote>
                 <details open>
                     <summary>Management</summary>
                     <blockquote>
                         &#x25cf; <a href="SpriteRenderer.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="SpriteRenderer.equals()">equals()</a>
+                        <br>
+                        &#x25cf; <a href="SpriteRenderer.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="SpriteRenderer.getUV()">getUV()</a>
+                        <br>
+                        &#x25cf; <a href="SpriteRenderer.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -1260,6 +1542,8 @@
                         &#x25cf; <a href="SpriteRenderer.toString()">toString()</a>
                         <br>
                         &#x25cf; <a href="SpriteRenderer.toArray()">toArray()</a>
+                        <br>
+                        &#x25cf; <a href="SpriteRenderer.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -1308,13 +1592,13 @@
                         <br>
                         &#x25cf; <a href="StringParser.getPart()">getPart()</a>
                         <br>
-                        &#x25cf; <a href="StringParser.getSubstringCount()">getSubstringCount()</a>
-                        <br>
                         &#x25cf; <a href="StringParser.getLetters()">getLetters()</a>
                         <br>
                         &#x25cf; <a href="StringParser.getDigits()">getDigits()</a>
                         <br>
                         &#x25cf; <a href="StringParser.getLettersAndDigits()">getLettersAndDigits()</a>
+                        <br>
+                        &#x25cf; <a href="StringParser.getSubstringCount()">getSubstringCount()</a>
                         <br>
                         &#x25cf; <a href="StringParser.getSubstringPosition()">getSubstringPosition()</a>
                         <br>
@@ -1329,6 +1613,8 @@
                         &#x25cf; <a href="StringParser.remove()">remove()</a>
                         <br>
                         &#x25cf; <a href="StringParser.formatNumber()">formatNumber()</a>
+                        <br>
+                        &#x25cf; <a href="StringParser.formatStruct()">formatStruct()</a>
                         <br>
                         &#x25cf; <a href="StringParser.insert()">insert()</a>
                         <br>
@@ -1345,6 +1631,8 @@
                         &#x25cf; <a href="StringParser.setLowercase()">setLowercase()</a>
                         <br>
                         &#x25cf; <a href="StringParser.setUppercase()">setUppercase()</a>
+                        <br>
+                        &#x25cf; <a href="StringParser.capitalize()">capitalize()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -1367,6 +1655,12 @@
                         &#x25cf; <a href="StringParser.toArray()">toArray()</a>
                         <br>
                         &#x25cf; <a href="StringParser.fromArray()">fromArray()</a>
+                        <br>
+                        &#x25cf; <a href="StringParser.toFile()">toFile()</a>
+                        <br>
+                        &#x25cf; <a href="StringParser.fromFile()">fromFile()</a>
+                        <br>
+                        &#x25cf; <a href="StringParser.fromJSON()">fromJSON()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -1390,6 +1684,8 @@
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="SurfaceRenderer.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="SurfaceRenderer.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -1406,7 +1702,19 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="TextRenderer.equals()">equals()</a>
+                        <br>
+                        &#x25cf; <a href="TextRenderer.getScaleMultiplier()">getScaleMultiplier()</a>
+                        <br>
+                        &#x25cf; <a href="TextRenderer.getPixelSize()">getPixelSize()</a>
+                        <br>
                         &#x25cf; <a href="TextRenderer.getBoundaryOffset()">getBoundaryOffset()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Setters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="TextRenderer.wrapText()">wrapText()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -1419,6 +1727,8 @@
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="TextRenderer.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="TextRenderer.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -1428,6 +1738,41 @@
 <details>
     <summary>Resource</summary>
     <blockquote>
+        <details>
+            <summary><a href="Audio">Audio</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Audio.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Audio.isPlaying()">isPlaying()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Setters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Audio.setOffset()">setOffset()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Execution</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Audio.play()">play()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Audio.toString()">toString()</a>
+                    </blockquote>
+                </details>
+            </blockquote>
+        </details>
         <details>
             <summary><a href="Buffer">Buffer</a></summary>
             <blockquote>
@@ -1506,6 +1851,132 @@
             </blockquote>
         </details>
         <details>
+            <summary><a href="Camera">Camera</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Camera.isFunctional()">isFunctional()</a>
+                        <br>
+                        &#x25cf; <a href="Camera.destroy()">destroy()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Execution</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Camera.applySettings()">applySettings()</a>
+                        <br>
+                        &#x25cf; <a href="Camera.createOrtographicProjectionMatrix()">createOrtographicProjectionMatrix()</a>
+                        <br>
+                        &#x25cf; <a href="Camera.createPerspectiveProjectionMatrix()">createPerspectiveProjectionMatrix()</a>
+                        <br>
+                        &#x25cf; <a href="Camera.createPerspectiveFieldOfViewProjectionMatrix()">createPerspectiveFieldOfViewProjectionMatrix()</a>
+                        <br>
+                        &#x25cf; <a href="Camera.createViewMatrix()">createViewMatrix()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Camera.toString()">toString()</a>
+                    </blockquote>
+                </details>
+            <hr>
+            <details>
+                <summary><a href="Camera.OrtographicProjectionMatrix">Camera.OrtographicProjectionMatrix</a></summary>
+                <blockquote>
+                    <details open>
+                        <summary>Management</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.OrtographicProjectionMatrix.isFunctional()">isFunctional()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Execution</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.OrtographicProjectionMatrix.build()">build()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Conversion</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.OrtographicProjectionMatrix.toString()">toString()</a>
+                        </blockquote>
+                    </details>
+                </blockquote>
+            </details>
+            <details>
+                <summary><a href="Camera.PerspectiveProjectionMatrix">Camera.PerspectiveProjectionMatrix</a></summary>
+                <blockquote>
+                    <details open>
+                        <summary>Management</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.PerspectiveProjectionMatrix.isFunctional()">isFunctional()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Execution</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.PerspectiveProjectionMatrix.build()">build()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Conversion</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.PerspectiveProjectionMatrix.toString()">toString()</a>
+                        </blockquote>
+                    </details>
+                </blockquote>
+            </details>
+            <details>
+                <summary><a href="Camera.PerspectiveFieldOfViewProjectionMatrix">Camera.PerspectiveFieldOfViewProjectionMatrix</a></summary>
+                <blockquote>
+                    <details open>
+                        <summary>Management</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.PerspectiveFieldOfViewProjectionMatrix.isFunctional()">isFunctional()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Execution</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.PerspectiveFieldOfViewProjectionMatrix.build()">build()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Conversion</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.PerspectiveFieldOfViewProjectionMatrix.toString()">toString()</a>
+                        </blockquote>
+                    </details>
+                </blockquote>
+            </details>
+            <details>
+                <summary><a href="Camera.ViewMatrix">Camera.ViewMatrix</a></summary>
+                <blockquote>
+                    <details open>
+                        <summary>Management</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.ViewMatrix.isFunctional()">isFunctional()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Execution</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.ViewMatrix.build()">build()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Conversion</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Camera.ViewMatrix.toString()">toString()</a>
+                        </blockquote>
+                    </details>
+                </blockquote>
+            </details>
+            </blockquote>
+        </details>
+        <details>
             <summary><a href="Font">Font</a></summary>
             <blockquote>
                 <details open>
@@ -1519,6 +1990,8 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Font.equals()">equals()</a>
+                        <br>
                         &#x25cf; <a href="Font.getTexture()">getTexture()</a>
                         <br>
                         &#x25cf; <a href="Font.getTexel()">getTexel()</a>
@@ -2024,8 +2497,6 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
-                        &#x25cf; <a href="Shader.getSampler()">getSampler()</a>
-                        <br>
                         &#x25cf; <a href="Shader.isActive()">isActive()</a>
                     </blockquote>
                 </details>
@@ -2038,6 +2509,8 @@
                         <br>
                         &#x25cf; <a href="Shader.setUniformMatrix()">setUniformMatrix()</a>
                         <br>
+                        &#x25cf; <a href="Shader.setUniformTexture()">setUniformTexture()</a>
+                        <br>
                         &#x25cf; <a href="Shader.updateUniforms()">updateUniforms()</a>
                     </blockquote>
                 </details>
@@ -2045,6 +2518,8 @@
                     <summary>Execution</summary>
                     <blockquote>
                         &#x25cf; <a href="Shader.setActive()">setActive()</a>
+                        <br>
+                        &#x25cf; <a href="Shader.createUniformData()">createUniformData()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -2053,6 +2528,30 @@
                         &#x25cf; <a href="Shader.toString()">toString()</a>
                     </blockquote>
                 </details>
+            <hr>
+            <details>
+                <summary><a href="Shader.Uniform">Shader.Uniform</a></summary>
+                <blockquote>
+                    <details open>
+                        <summary>Management</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Shader.Uniform.isFunctional()">isFunctional()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Execution</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Shader.Uniform.update()">update()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Conversion</summary>
+                        <blockquote>
+                            &#x25cf; <a href="Shader.Uniform.toString()">toString()</a>
+                        </blockquote>
+                    </details>
+                </blockquote>
+            </details>
             </blockquote>
         </details>
         <details>
@@ -2077,9 +2576,11 @@
                         <br>
                         &#x25cf; <a href="Sprite.getTexture()">getTexture()</a>
                         <br>
+                        &#x25cf; <a href="Sprite.getUV()">getUV()</a>
+                        <br>
                         &#x25cf; <a href="Sprite.getTexel()">getTexel()</a>
                         <br>
-                        &#x25cf; <a href="Sprite.getUV()">getUV()</a>
+                        &#x25cf; <a href="Sprite.getTextureTrim()">getTextureTrim()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -2138,6 +2639,8 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Surface.equals()">equals()</a>
+                        <br>
                         &#x25cf; <a href="Surface.getPixel()">getPixel()</a>
                         <br>
                         &#x25cf; <a href="Surface.getTexture()">getTexture()</a>
@@ -2175,34 +2678,109 @@
                 </details>
             </blockquote>
         </details>
-    </blockquote>
-</details>
-<details>
-    <summary>Shape</summary>
-    <blockquote>
         <details>
-            <summary><a href="Arrow">Arrow</a></summary>
+            <summary><a href="VertexBuffer">VertexBuffer</a></summary>
             <blockquote>
                 <details open>
                     <summary>Management</summary>
                     <blockquote>
-                        &#x25cf; <a href="Arrow.isFunctional()">isFunctional()</a>
+                        &#x25cf; <a href="VertexBuffer.isFunctional()">isFunctional()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.destroy()">destroy()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.copy()">copy()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="VertexBuffer.getSize()">getSize()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Setters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="VertexBuffer.setLocation2D()">setLocation2D()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.setLocation3D()">setLocation3D()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.setColor()">setColor()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.setUV()">setUV()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.setNormal()">setNormal()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Execution</summary>
                     <blockquote>
-                        &#x25cf; <a href="Arrow.render()">render()</a>
+                        &#x25cf; <a href="VertexBuffer.render()">render()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.setActive()">setActive()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.createPrimitiveRenderData()">createPrimitiveRenderData()</a>
+                        <br>
+                        &#x25cf; <a href="VertexBuffer.makeReadOnly()">makeReadOnly()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Conversion</summary>
                     <blockquote>
-                        &#x25cf; <a href="Arrow.toString()">toString()</a>
+                        &#x25cf; <a href="VertexBuffer.toString()">toString()</a>
+                    </blockquote>
+                </details>
+            <hr>
+            <details>
+                <summary><a href="VertexBuffer.PrimitiveRenderData">VertexBuffer.PrimitiveRenderData</a></summary>
+                <blockquote>
+                    <details open>
+                        <summary>Management</summary>
+                        <blockquote>
+                            &#x25cf; <a href="VertexBuffer.PrimitiveRenderData.isFunctional()">isFunctional()</a>
+                            <br>
+                            &#x25cf; <a href="VertexBuffer.PrimitiveRenderData.destroy()">destroy()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Execution</summary>
+                        <blockquote>
+                            &#x25cf; <a href="VertexBuffer.PrimitiveRenderData.render()">render()</a>
+                        </blockquote>
+                    </details>
+                    <details open>
+                        <summary>Conversion</summary>
+                        <blockquote>
+                            &#x25cf; <a href="VertexBuffer.PrimitiveRenderData.toString()">toString()</a>
+                        </blockquote>
+                    </details>
+                </blockquote>
+            </details>
+            </blockquote>
+        </details>
+        <details>
+            <summary><a href="VertexFormat">VertexFormat</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="VertexFormat.isFunctional()">isFunctional()</a>
+                        <br>
+                        &#x25cf; <a href="VertexFormat.destroy()">destroy()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="VertexFormat.toString()">toString()</a>
                     </blockquote>
                 </details>
             </blockquote>
         </details>
+    </blockquote>
+</details>
+<details>
+    <summary>Shape</summary>
+    <blockquote>
         <details>
             <summary><a href="Circle">Circle</a></summary>
             <blockquote>
@@ -2215,6 +2793,8 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Circle.equals()">equals()</a>
+                        <br>
                         &#x25cf; <a href="Circle.collision()">collision()</a>
                         <br>
                         &#x25cf; <a href="Circle.containsPoint()">containsPoint()</a>
@@ -2226,6 +2806,10 @@
                         &#x25cf; <a href="Circle.cursorPressed()">cursorPressed()</a>
                         <br>
                         &#x25cf; <a href="Circle.cursorReleased()">cursorReleased()</a>
+                        <br>
+                        &#x25cf; <a href="Circle.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="Circle.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -2238,6 +2822,51 @@
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="Circle.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Circle.toArray()">toArray()</a>
+                        <br>
+                        &#x25cf; <a href="Circle.toVertexBuffer()">toVertexBuffer()</a>
+                    </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
+            <summary><a href="Cube">Cube</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Cube.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Cube.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="Cube.getUV()">getUV()</a>
+                        <br>
+                        &#x25cf; <a href="Cube.getNormal()">getNormal()</a>
+                        <br>
+                        &#x25cf; <a href="Cube.getSpriteFrameOrder()">getSpriteFrameOrder()</a>
+                        <br>
+                        &#x25cf; <a href="Cube.getVertexSign()">getVertexSign()</a>
+                        <br>
+                        &#x25cf; <a href="Cube.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Execution</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Cube.render()">render()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Cube.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Cube.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -2254,7 +2883,25 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Ellipse.equals()">equals()</a>
+                        <br>
                         &#x25cf; <a href="Ellipse.collision()">collision()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.containsPoint()">containsPoint()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.cursorOver()">cursorOver()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.cursorPressed()">cursorPressed()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.cursorHold()">cursorHold()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.cursorReleased()">cursorReleased()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.getOutlineLocation()">getOutlineLocation()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -2267,6 +2914,10 @@
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="Ellipse.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.toArray()">toArray()</a>
+                        <br>
+                        &#x25cf; <a href="Ellipse.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -2283,21 +2934,80 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Line.equals()">equals()</a>
+                        <br>
                         &#x25cf; <a href="Line.collision()">collision()</a>
+                        <br>
+                        &#x25cf; <a href="Line.containsPoint()">containsPoint()</a>
+                        <br>
+                        &#x25cf; <a href="Line.cursorOver()">cursorOver()</a>
+                        <br>
+                        &#x25cf; <a href="Line.cursorPressed()">cursorPressed()</a>
+                        <br>
+                        &#x25cf; <a href="Line.cursorHold()">cursorHold()</a>
+                        <br>
+                        &#x25cf; <a href="Line.cursorReleased()">cursorReleased()</a>
+                        <br>
+                        &#x25cf; <a href="Line.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="Line.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Execution</summary>
                     <blockquote>
                         &#x25cf; <a href="Line.render()">render()</a>
-                        <br>
-                        &#x25cf; <a href="Line.__createPixelSprite()">__createPixelSprite()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="Line.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Line.toArray()">toArray()</a>
+                        <br>
+                        &#x25cf; <a href="Line.toVertexBuffer()">toVertexBuffer()</a>
+                    </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
+            <summary><a href="Plane">Plane</a></summary>
+            <blockquote>
+                <details open>
+                    <summary>Management</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Plane.isFunctional()">isFunctional()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Getters</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Plane.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="Plane.getUV()">getUV()</a>
+                        <br>
+                        &#x25cf; <a href="Plane.getNormal()">getNormal()</a>
+                        <br>
+                        &#x25cf; <a href="Plane.getTransform()">getTransform()</a>
+                        <br>
+                        &#x25cf; <a href="Plane.getVertexSign()">getVertexSign()</a>
+                        <br>
+                        &#x25cf; <a href="Plane.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Execution</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Plane.render()">render()</a>
+                    </blockquote>
+                </details>
+                <details open>
+                    <summary>Conversion</summary>
+                    <blockquote>
+                        &#x25cf; <a href="Plane.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Plane.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -2314,6 +3024,8 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Point.equals()">equals()</a>
+                        <br>
                         &#x25cf; <a href="Point.collision()">collision()</a>
                         <br>
                         &#x25cf; <a href="Point.cursorOver()">cursorOver()</a>
@@ -2323,20 +3035,24 @@
                         &#x25cf; <a href="Point.cursorPressed()">cursorPressed()</a>
                         <br>
                         &#x25cf; <a href="Point.cursorReleased()">cursorReleased()</a>
+                        <br>
+                        &#x25cf; <a href="Point.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Execution</summary>
                     <blockquote>
                         &#x25cf; <a href="Point.render()">render()</a>
-                        <br>
-                        &#x25cf; <a href="Point.__createPixelSprite()">__createPixelSprite()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="Point.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Point.toArray()">toArray()</a>
+                        <br>
+                        &#x25cf; <a href="Point.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -2353,6 +3069,8 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Rectangle.equals()">equals()</a>
+                        <br>
                         &#x25cf; <a href="Rectangle.collision()">collision()</a>
                         <br>
                         &#x25cf; <a href="Rectangle.containsPoint()">containsPoint()</a>
@@ -2364,20 +3082,28 @@
                         &#x25cf; <a href="Rectangle.cursorPressed()">cursorPressed()</a>
                         <br>
                         &#x25cf; <a href="Rectangle.cursorReleased()">cursorReleased()</a>
+                        <br>
+                        &#x25cf; <a href="Rectangle.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="Rectangle.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
+                        <br>
+                        &#x25cf; <a href="Rectangle.getOutlineLocation()">getOutlineLocation()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Execution</summary>
                     <blockquote>
                         &#x25cf; <a href="Rectangle.render()">render()</a>
-                        <br>
-                        &#x25cf; <a href="Rectangle.__createPixelSprite()">__createPixelSprite()</a>
                     </blockquote>
                 </details>
                 <details open>
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="Rectangle.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Rectangle.toArray()">toArray()</a>
+                        <br>
+                        &#x25cf; <a href="Rectangle.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -2394,17 +3120,23 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
-                        &#x25cf; <a href="RoundRectangle.collision()">collision()</a>
+                        &#x25cf; <a href="RoundRectangle.equals()">equals()</a>
                         <br>
                         &#x25cf; <a href="RoundRectangle.containsPoint()">containsPoint()</a>
                         <br>
                         &#x25cf; <a href="RoundRectangle.cursorOver()">cursorOver()</a>
                         <br>
-                        &#x25cf; <a href="RoundRectangle.cursorHold()">cursorHold()</a>
-                        <br>
                         &#x25cf; <a href="RoundRectangle.cursorPressed()">cursorPressed()</a>
                         <br>
+                        &#x25cf; <a href="RoundRectangle.cursorHold()">cursorHold()</a>
+                        <br>
                         &#x25cf; <a href="RoundRectangle.cursorReleased()">cursorReleased()</a>
+                        <br>
+                        &#x25cf; <a href="RoundRectangle.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="RoundRectangle.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
+                        <br>
+                        &#x25cf; <a href="RoundRectangle.getOutlineLocation()">getOutlineLocation()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -2417,6 +3149,10 @@
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="RoundRectangle.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="RoundRectangle.toArray()">toArray()</a>
+                        <br>
+                        &#x25cf; <a href="RoundRectangle.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>
@@ -2433,6 +3169,8 @@
                 <details open>
                     <summary>Getters</summary>
                     <blockquote>
+                        &#x25cf; <a href="Triangle.equals()">equals()</a>
+                        <br>
                         &#x25cf; <a href="Triangle.containsPoint()">containsPoint()</a>
                         <br>
                         &#x25cf; <a href="Triangle.cursorOver()">cursorOver()</a>
@@ -2442,6 +3180,12 @@
                         &#x25cf; <a href="Triangle.cursorPressed()">cursorPressed()</a>
                         <br>
                         &#x25cf; <a href="Triangle.cursorReleased()">cursorReleased()</a>
+                        <br>
+                        &#x25cf; <a href="Triangle.getVertexLocation()">getVertexLocation()</a>
+                        <br>
+                        &#x25cf; <a href="Triangle.getPrimitiveRenderData()">getPrimitiveRenderData()</a>
+                        <br>
+                        &#x25cf; <a href="Triangle.getOutlineLocation()">getOutlineLocation()</a>
                     </blockquote>
                 </details>
                 <details open>
@@ -2454,6 +3198,10 @@
                     <summary>Conversion</summary>
                     <blockquote>
                         &#x25cf; <a href="Triangle.toString()">toString()</a>
+                        <br>
+                        &#x25cf; <a href="Triangle.toArray()">toArray()</a>
+                        <br>
+                        &#x25cf; <a href="Triangle.toVertexBuffer()">toVertexBuffer()</a>
                     </blockquote>
                 </details>
             </blockquote>

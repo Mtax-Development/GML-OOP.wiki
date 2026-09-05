@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the life length property of particles of this <a href="ParticleType">Particle Type</a>, which is the amount of steps after which they are destroyed.
+Set the life length property of particles of this <a href="ParticleType">Particle Type</a>, which is the amount of steps after which they are destroyed. This change affects only new particles.

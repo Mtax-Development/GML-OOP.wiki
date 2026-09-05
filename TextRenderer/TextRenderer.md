@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a handler containing information for string rendering.
+Constructs a Handler containing information for string rendering.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -46,6 +46,18 @@ Constructs a handler containing information for string rendering.
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
+        <td><div align="center">scale</div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>|<a href="Scale">Scale</a>}</code></div></td>
+        <td><div align="center"><code>Scale(1, 1)</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
+        <td><div align="center">angle</div></td>
+        <td><div align="center"><code>{<a href="Angle">Angle</a>}</code></div></td>
+        <td><div align="center"><code>Angle(0)</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
         <td><div align="center">color</div></td>
         <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color}</code></div></td>
         <td><div align="center"><code>c_white</code></div></td>
@@ -56,18 +68,6 @@ Constructs a handler containing information for string rendering.
         <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>}</code></div></td>
         <td><div align="center"><code>1</code></div></td>
         <td><div align="center">Yes</div></td>
-    </tr>
-</table>
-
-<h3>Events</h3>
-<table>
-    <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeRender</div></td>
-        <td><div align="center">afterRender</div></td>
     </tr>
 </table>
 
@@ -86,6 +86,10 @@ Constructs a handler containing information for string rendering.
                                 <code>location {<a href="Vector2">Vector2</a>}</code>
                                 <br>
                                 <code>align? {<a href="TextAlign">TextAlign</a>}</code>
+                                <br>
+                                <code>scale? {<a href="Overview#data-type-listing">int</a>|<a href="Scale">Scale</a>}</code>
+                                <br>
+                                <code>angle? {<a href="Angle">Angle</a>}</code>
                                 <br>
                                 <code>color? {<a href="Overview#data-type-listing">int</a>:color}</code>
                                 <br>

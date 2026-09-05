@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Replace any number of values in the specified cells in this <code><a href="Grid">Grid</a></code> by the specified values.
+Replace any number of values in the specified cells in this <code><a href="Grid">Grid</a></code> with the specified values.

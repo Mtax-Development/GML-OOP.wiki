@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Divide the values of this <code><a href="Vector2">Vector2</a></code> by specified value or the values of other specified <code><a href="Vector2">Vector2</a></code>. Attempts of division by 0 are ignored.
+Divide respective values of this <code><a href="Vector2">Vector2</a></code> by the specified value, ignoring division by 0.

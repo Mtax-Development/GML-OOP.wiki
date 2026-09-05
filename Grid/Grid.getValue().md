@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the value of cell at the specified position in this <code><a href="Grid">Grid</a></code>. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Grid">Grid</a></code> does not exist or the position is outside it.
+Return either the value of a cell at the specified position in this <code><a href="Grid">Grid</a></code> or <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="Grid">Grid</a></code> does not exist or that position is outside it.

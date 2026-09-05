@@ -12,7 +12,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>value...</code></div></td>
-        <td><div align="center"><code>{<a href="List">List</a>|<a href="Overview#data-type-listing">int</a>:list}</code></div></td>
+        <td><div align="center"><code>{<a href="List">List</a>|<a href="Overview#data-type-listing">handle</a>:list}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>

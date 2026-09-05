@@ -18,4 +18,14 @@ Not applicable.
 
 <h3>Description</h3>
 
-Sort the values in the array in the specified order. The order can be specified as <code>{<a href="Overview#data-type-listing">bool</a>}</code> for ascending order or as a sorting <code>{<a href="Overview#data-type-listing">function</a>}</code>. If ordering is specified as <code>{<a href="Overview#data-type-listing">bool</a>}</code>, the sorting will work properly only when all array values are either numbers or strings. If ordering is specified as a <code>{<a href="Overview#data-type-listing">function</a>}</code>, it has to accept two arguments, which are to be used to comapre every element of the array with each other in pairs, then return a number, which is 0 for equality and negative or positive value for such respective comparison result.
+Sort the values in the array in the specified order, in a way depending on the type of sorting specified: 
+<br>
+&emsp; • <code>{<a href="Overview#data-type-listing">bool</a>}</code>: True for ascending and false for descending. All array values should be either numbers or strings. 
+<br>
+&emsp; • <code>{<a href="Overview#data-type-listing">function</a>}</code>: The specified function must accept two arguments to compare every value in the array with each other in pairs, then return the result as a number with following meanings: 
+<br>
+&emsp; • 0: both values are equal. 
+<br>
+&emsp; • A negative number: first argument before second one. 
+<br>
+&emsp; • A positive number: second argument before first one.

@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Add the specified data of the specified data type to this <code><a href="Buffer">Buffer</a></code>, then advance the seek position by number of bytes written. Returns 0 if write was successful, -1 if it was not or an array of such in case of multiple writings.
+Add the specified data of the specified data type to this <code><a href="Buffer">Buffer</a></code>, then advance the seek position by number of bytes written. Returns 0 if write was successful, -1 if it was not or an array of such in case of multiple write operations.

@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Use the zlib compression to create a copy of this <code><a href="Buffer">Buffer</a></code> with entirety of its data decompressed. A decompressed <code><a href="Buffer">Buffer</a></code> will be returned. If this <code><a href="Buffer">Buffer</a></code> was replaced by it, self will be returned for this. Otherwise it will be a new, separate <code><a href="Buffer">Buffer</a></code>.
+Create a copy of this <code><a href="Buffer">Buffer</a></code> with entirety of its data processed with zlib decompression, restoring its data to original form. A decompressed <code><a href="Buffer">Buffer</a></code>, will be returned, either as a separate copy or by replacing the reference of this <code><a href="Buffer">Buffer</a></code>.

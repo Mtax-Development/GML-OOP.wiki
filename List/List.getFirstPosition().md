@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the first found position of the specified value or -1 if the value does not exist.
+Return the first found position of the specified value or -1 if it does not exist in this <code><a href="List">List</a></code>.

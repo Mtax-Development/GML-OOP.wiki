@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the color property of this <a href="ParticleType">Particle Type</a> to a random static value between two colors.
+Set the color property of this <a href="ParticleType">Particle Type</a> to a random static value between two colors. This change affects only new particles.

@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the horizontal and vertical speed of Elements of this <code><a href="Layer">Layer</a></code> except object instances.
+Set the horizontal and vertical speed of Elements of this <code><a href="Layer">Layer</a></code>, except of object instances.

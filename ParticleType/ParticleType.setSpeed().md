@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the movement speed properties of particles of this <a href="ParticleType">Particle Type</a>, indicating how fast each will move towards its <code><a href="ParticleType#properties">direction</a></code>.
+Set the movement speed properties of particles of this <a href="ParticleType">Particle Type</a> to change amount of distance it moves through towards its <code><a href="ParticleType#properties">direction</a></code> each update of its <a href="Layer.ParticleSystem">Particle System</a>. This change affects only new particles.

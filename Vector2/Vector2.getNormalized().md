@@ -13,8 +13,8 @@
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Vector2">Vector2</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
+<code>{<a href="Vector2">Vector2</a>}</code>
 
 <h3>Description</h3>
 
-Return the unit vector of this <code><a href="Vector2">Vector2</a></code>, which will have its values placed between -1 and 1, but with the same direction. These values are then multiplied by the specified magnitude.
+Return the unit vector of this <code><a href="Vector2">Vector2</a></code>, which will have its values placed between -1 and 1, but with the same direction. These values are then multiplied by the specified magnitude. If this operation would be invalid, a directionless vector will be returned.

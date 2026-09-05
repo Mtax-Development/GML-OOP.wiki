@@ -23,8 +23,8 @@
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Layer">Layer</a>.<a href="Layer.TilemapElement">TilemapElement</a>} | On error: {<a href="Overview#data-type-listing">noone</a>}</code>
+<code>{<a href="Layer">Layer</a>.<a href="Layer.TilemapElement">TilemapElement</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 
-Create a <a href="Layer.TilemapElement">Tilemap Element</a> on this <code><a href="Layer">Layer</a></code> at the specified specified location in the room and cell size and return it.
+Create a <a href="Layer.TilemapElement">Tilemap Element</a> Resource on this <code><a href="Layer">Layer</a></code> at the specified location in the <a href="Room">Room</a> and cell size, then return it.

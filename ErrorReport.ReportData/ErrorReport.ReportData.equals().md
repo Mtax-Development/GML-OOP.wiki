@@ -6,8 +6,8 @@
         <td><div align="center"><b>Optional<b></div></td>
     </tr>
     <tr>
-        <td><div align="center"><code>{ErrorReport.ReportData}</code></div></td>
         <td><div align="center"><code>other</code></div></td>
+        <td><div align="center"><code>{<a href="ErrorReport">ErrorReport</a>.<a href="ErrorReport.ReportData">ReportData</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>

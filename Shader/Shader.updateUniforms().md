@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Update the uniforms in this <code><a href="Shader">Shader</a></code> with all values held by the <code><a href="Shader#properties">uniform</a></code> struct.
+Pass to this <code><a href="Shader">Shader</a></code> values contained in <code><a href="Shader#properties">uniform</a></code> struct through uniforms with the same <code><a href="Shader#properties">name</a></code> as its properties.

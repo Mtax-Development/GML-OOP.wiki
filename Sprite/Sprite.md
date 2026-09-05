@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Sprite</b> resource used to render its image frames.
+Constructs a <b>Sprite</b> Resource used to render its image frames.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -23,7 +23,7 @@ Constructs a <b>Sprite</b> resource used to render its image frames.
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:sprite}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:sprite}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
@@ -35,7 +35,7 @@ Constructs a <b>Sprite</b> resource used to render its image frames.
     </tr>
     <tr>
         <td><div align="center">size</div></td>
-        <td><div align="center"><code>{<a href="Vector2">Vector2</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Scale">Scale</a>}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
@@ -77,18 +77,6 @@ Constructs a <b>Sprite</b> resource used to render its image frames.
     </tr>
 </table>
 
-<h3>Events</h3>
-<table>
-    <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeRender</div></td>
-        <td><div align="center">afterRender</div></td>
-    </tr>
-</table>
-
 <h3>Construction types</h3>
 <table>
     <tr>
@@ -97,7 +85,7 @@ Constructs a <b>Sprite</b> resource used to render its image frames.
     </tr>
     <tr>
         <td><div align="center">Wrapper</div></td>
-        <td><div align="center"><code>sprite {<a href="Overview#data-type-listing">int</a>:sprite}</code></div></td>
+        <td><div align="center"><code>sprite {<a href="Overview#data-type-listing">handle</a>:sprite}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">From file</div></td>
@@ -113,7 +101,7 @@ Constructs a <b>Sprite</b> resource used to render its image frames.
     </tr>
     <tr>
         <td><div align="center">From Surface</div></td>
-        <td><div align="center"><code>surface {<a href="Overview#data-type-listing">int</a>:surface|<a href="Surface">Surface</a>}</code>
+        <td><div align="center"><code>surface {<a href="Overview#data-type-listing">handle</a>:surface|<a href="Surface">Surface</a>}</code>
                                 <br>
                                 <code>part {<a href="Vector4">Vector4</a>|<a href="Overview#data-type-listing">all</a>}</code>
                                 <br>

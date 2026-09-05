@@ -7,7 +7,12 @@
     </tr>
     <tr>
         <td><div align="center"><code>font?</code></div></td>
-        <td><div align="center"><code>{<a href="Font">Font</a>|<a href="Overview#data-type-listing">int</a>:font}</code></div></td>
+        <td><div align="center"><code>{<a href="Font">Font</a>|<a href="Overview#data-type-listing">handle</a>:font}</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
+        <td><div align="center"><code>scale?</code></div></td>
+        <td><div align="center"><code>{<a href="Scale">Scale</a>|<a href="Overview#data-type-listing">int</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
@@ -27,4 +32,4 @@
 
 <h3>Description</h3>
 
-Return the number of pixels the string would occupy by applying either the specified or currently set <a href="Font">Font</a>. Limitations of width before forced line-break and separation between lines of text can be specified to be included.
+Return the number of pixels the string would occupy by applying either the specified or currently set <a href="Font">Font</a>, at specified <a href="Scale">Scale</a> or size of that <a href="Font">Font</a>. Limitations for width before forced line-break and separation between lines of text can be included by specifying them.

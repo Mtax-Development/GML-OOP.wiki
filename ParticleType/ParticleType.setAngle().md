@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the <a href="Angle">Angle</a> propierties of the particle of this <a href="ParticleType">Particle Type</a>, which rotates their visual representation. The <a href="Angle">Angle</a> can be specified to be relative to the <code><a href="ParticleType#properties">direction</a></code> that is applied only if the particle currently has any <code><a href="ParticleType#properties">speed</a></code>.
+Set the <a href="Angle">Angle</a> propierties of the particle of this <a href="ParticleType">Particle Type</a>, which rotates their visual representation. Specified <a href="Angle">Angle</a> can be relative to the <code><a href="ParticleType#properties">direction</a></code> that is applied only if the particle has any <code><a href="ParticleType#properties">speed</a></code>. This change affects only new particles.

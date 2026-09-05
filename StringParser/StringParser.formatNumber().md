@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add to the string or replace it with a number that has a specified formatting for number of displayed places of whole number and and decimal places. If there is less whole numbers than specified, the remaining places will be occupied by spaces added to the left. If there is less decimal numbers than specified, the remaining places will be occupied with zeros to the right.
+Add to the string or replace it with one containing a number formatted with a specified amount of displayed places for whole and decimal digits. If there is less whole numbers than specified, the remaining places will be occupied by spaces added to the left. If there is less decimal numbers than specified, the remaining places will be occupied with zeros to the right.

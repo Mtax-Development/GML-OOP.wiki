@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add one or more values to the specified positions of the array and push values on that position and after it forward by the number of added values. Empty positions before the specified position will be set to 0.
+Add one or more values to the specified positions of the array and push values on that position and after it forward by the number of added values. Empty positions before the specified one will be set to 0.

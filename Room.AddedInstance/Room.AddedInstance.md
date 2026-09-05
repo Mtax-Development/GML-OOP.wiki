@@ -1,5 +1,5 @@
 <h3>Description</h3>
-A container constructor for properties of instances added to <a href="Room">Room</a> before its activation.
+Container constructor for properties of instances added to <a href="Room">Room</a> before its activation.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -29,13 +29,13 @@ A container constructor for properties of instances added to <a href="Room">Room
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:instance}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:instance}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
         <td><div align="center">object</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:object}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:object}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
@@ -55,7 +55,7 @@ A container constructor for properties of instances added to <a href="Room">Room
     </tr>
     <tr>
         <td><div align="center">New element</div></td>
-        <td><div align="center"><code>object {<a href="Overview#data-type-listing">int</a>:object}</code>
+        <td><div align="center"><code>object {<a href="Overview#data-type-listing">handle</a>:object}</code>
                                 <br>
                                 <code>location? {<a href="Vector2">Vector2</a>}</code></div></td>
     </tr>

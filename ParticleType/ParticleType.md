@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <a href="ParticleType">Particle Type</a> resource storing particle configuration for creation within <a href="Layer.ParticleSystem">Particle System</a>s.
+Constructs a <a href="ParticleType">Particle Type</a> Resource storing particle configuration for creation within <a href="Layer.ParticleSystem">Particle System</a>s.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -23,7 +23,7 @@ Constructs a <a href="ParticleType">Particle Type</a> resource storing particle 
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:particleType}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:particleType}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
@@ -206,18 +206,6 @@ Constructs a <a href="ParticleType">Particle Type</a> resource storing particle 
         <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
         <td><div align="center"><code>0</code></div></td>
         <td><div align="center">No</div></td>
-    </tr>
-</table>
-
-<h3>Events</h3>
-<table>
-    <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeCreation</div></td>
-        <td><div align="center">afterCreation</div></td>
     </tr>
 </table>
 

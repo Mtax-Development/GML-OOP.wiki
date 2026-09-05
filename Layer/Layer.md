@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Layer</b> resource, used to group graphical elements and sort their rendering depth.
+Constructs a <b>Layer</b> Resource, used to group graphical elements and sort their rendering depth.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -23,7 +23,7 @@ Constructs a <b>Layer</b> resource, used to group graphical elements and sort th
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:layer}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:layer}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>

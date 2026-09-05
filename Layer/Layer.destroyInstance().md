@@ -7,14 +7,13 @@
     </tr>
     <tr>
         <td><div align="center"><code>target</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:instance|<a href="Overview#data-type-listing">int</a>:object|<a href="Overview#data-type-listing">all</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:instance|<a href="Overview#data-type-listing">handle</a>:object|<a href="Overview#data-type-listing">all</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>
 
 <h3>Returns</h3>
-
-Not applicable.
+<code>{<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 

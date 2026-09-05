@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Shader</b> resource used to alter drawing.
+Constructs a <b>Shader</b> Resource used to alter graphical rendering with GLSL or HLSL code executed by the Graphics Processing Unit. Values in its code can be set through <a href="Shader.Uniform">Uniform</a>s, the copy of which is then saved in a property with the same property name in the uniform struct of this constructor. They are contained in the <a href="Shader.Uniform">Uniform</a> constructors, used to further update their values. Values set while a <b>Shader</b> is not active will be ignored by its code.
 <br>
 <br>
 As <b>Shader</b> programs are written in their own languages, GameMaker Language makes use of several systems to communicate with them. Example of such are ones used to communicate with variables within the <b>Shader</b> code to manage uniforms and samplers. After being read, last received information will be added to an appropriate <code>{<a href="Overview#data-type-listing">struct</a>}</code> in this constructor for later reading, each in a newly created property named with the exact name of the variable inside the <b>Shader</b> code.
@@ -26,7 +26,7 @@ As <b>Shader</b> programs are written in their own languages, GameMaker Language
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:shader}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:shader}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
@@ -48,28 +48,6 @@ As <b>Shader</b> programs are written in their own languages, GameMaker Language
         <td><div align="center"><code>{}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
-    <tr>
-        <td><div align="center">sampler</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">struct</a>}</code></div></td>
-        <td><div align="center"><code>{}</code></div></td>
-        <td><div align="center">No</div></td>
-    </tr>
-</table>
-
-<h3>Events</h3>
-<table>
-    <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeActivation</div></td>
-        <td><div align="center">afterActivation</div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeDeactivation</div></td>
-        <td><div align="center">afterDeactivation</div></td>
-    </tr>
 </table>
 
 <h3>Construction types</h3>
@@ -80,7 +58,7 @@ As <b>Shader</b> programs are written in their own languages, GameMaker Language
     </tr>
     <tr>
         <td><div align="center">New constructor</div></td>
-        <td><div align="center"><code>shader {<a href="Overview#data-type-listing">int</a>:shader}</code></div></td>
+        <td><div align="center"><code>shader {<a href="Overview#data-type-listing">handle</a>:shader}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

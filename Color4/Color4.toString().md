@@ -22,7 +22,7 @@
 
 <h3>Description</h3>
 
-Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented as color names for built-in constants or RGB value, unless use of HSV is specified. 
+Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented as color names for built-in constants or values of RGB components, unless specified to use HSV components instead. 
 <br>
 <br>
-<b>NOTE:</b> The constant for Silver is the same as for Light Gray. It cannot be differentiated and will not be represented.
+<b>NOTE:</b> The constant value for Silver is the same as for Light Gray. It cannot be differentiated and will not be represented.

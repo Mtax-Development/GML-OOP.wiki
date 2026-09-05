@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a container for four colors. For rectangular shapes, these colors are organized by the following coordinates: 
+Constructs a Container for four colors. Each color corresponds to respective corner of a rectangular Shape: 
 <br>
 &emsp; • color1: X1 Y1 
 <br>

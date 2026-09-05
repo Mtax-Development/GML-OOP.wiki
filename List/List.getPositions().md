@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return an array with all positions of the specified value.
+Return an array with all positions of the specified value in this <code><a href="List">List</a></code>.

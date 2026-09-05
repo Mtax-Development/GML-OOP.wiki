@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Replace this <code><a href="Grid">Grid</a></code> with one that has the <code><a href="Grid#properties">size</a></code> and values of the specified 1D or 2D array. Since arrays can have columns of varying sizes and represent no value in some <code><a href="Grid">Grid</a></code> cells, a default value will be used in such cases.
+Replace this <code><a href="Grid">Grid</a></code> with one that has the <code><a href="Grid#properties">size</a></code> and values of the specified one-dimensional or two-dimensional array. Since arrays can have columns of varying sizes and represent no value in some <code><a href="Grid">Grid</a></code> cells, a default value will be used in such cases.

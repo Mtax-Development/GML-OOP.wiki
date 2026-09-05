@@ -29,13 +29,13 @@ Constructs a <a href="Layer.TilemapElement">Tilemap Element</a> used to draw Til
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:tilemapElement}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:tilemapElement}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
         <td><div align="center">tileset</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:tileset}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:tileset}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
@@ -61,7 +61,7 @@ Constructs a <a href="Layer.TilemapElement">Tilemap Element</a> used to draw Til
     </tr>
     <tr>
         <td><div align="center">New element</div></td>
-        <td><div align="center"><code>tileset {<a href="Overview#data-type-listing">int</a>:tileset}</code>
+        <td><div align="center"><code>tileset {<a href="Overview#data-type-listing">handle</a>:tileset}</code>
                                 <br>
                                 <code>location {<a href="Vector2">Vector2</a>}</code>
                                 <br>

@@ -1,30 +1,11 @@
 <h3>Arguments</h3>
-<table style="text_align:center;">
-    <tr>
-        <td><div align="center"><b>Name<b></div></td>
-        <td><div align="center"><b>Type<b></div></td>
-        <td><div align="center"><b>Optional<b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center"><code>button</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">constant</a>:<a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Game_Input/Mouse_Input/Mouse_Input.htm">mb_*</a>}</code></div></td>
-        <td><div align="center">No</div></td>
-    </tr>
-    <tr>
-        <td><div align="center"><code>device?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
-        <td><div align="center">Yes</div></td>
-    </tr>
-    <tr>
-        <td><div align="center"><code>GUI?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">bool</a>}</code></div></td>
-        <td><div align="center">Yes</div></td>
-    </tr>
-</table>
+
+None.
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">bool</a>}</code>
+
+Not applicable.
 
 <h3>Description</h3>
 
-Check if the cursor is over this Shape while its specified mouse button is pressed or held. If the device is specified, the position of the cursor on the GUI layer can be used.
+Check if the system cursor <code><a href="Point#properties">location</a></code> is over this Shape while its specified input is being held this frame. A target device can be specified for use with multiple cursor input sources. In that case, its position can also be specified to be calculated according to current GUI layer size.

@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a container for two text alignment constants, used in text rendering.
+Constructs a Container for two text alignment constants used in text rendering.
 
 <h3>Specification</h3>
 <table style="text_align:center;">

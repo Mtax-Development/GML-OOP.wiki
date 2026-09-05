@@ -32,7 +32,7 @@
 
 <h3>Description</h3>
 
-Execute a function once for each element in this Data Structure. It can be treated as read-only for this operation, in which case it will be performed solely on its copy and the original will not be modified in order to read the values. The values will be iterated through starting from the ones with the highest priority, unless ascending order is specified. The following arguments will be provided to the function and can be accessed in it by using their name or the argument array: 
+Execute a function once for each element in this Data Structure. It can be treated as read-only for this operation to perform it solely on its copy, without modifying the original to read the values. They will be iterated through starting from ones with the highest priority, unless ascending order is specified. The following arguments will be provided to the function and can be accessed in it by using their name or the argument array: 
 <br>
 &emsp; • argument[0]: _i <code>{<a href="Overview#data-type-listing">int</a>}</code> 
 <br>

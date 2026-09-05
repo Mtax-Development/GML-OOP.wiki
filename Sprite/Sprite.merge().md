@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>other</code></div></td>
-        <td><div align="center"><code>{<a href="Sprite">Sprite</a>|<a href="Overview#data-type-listing">int</a>:sprite}</code></div></td>
+        <td><div align="center"><code>{<a href="Sprite">Sprite</a>|<a href="Overview#data-type-listing">handle</a>:sprite}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>
@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add the frames of another <code><a href="Sprite">Sprite</a></code> after the frames of this <code><a href="Sprite">Sprite</a></code>. The added frames will be resized to the <code><a href="Sprite#properties">size</a></code> of this <code><a href="Sprite">Sprite</a></code>.
+Add the frames of another <code><a href="Sprite">Sprite</a></code> after the frames of this <code><a href="Sprite">Sprite</a></code>. These frames will be resized to the <code><a href="Sprite#properties">size</a></code> of this <code><a href="Sprite">Sprite</a></code>.

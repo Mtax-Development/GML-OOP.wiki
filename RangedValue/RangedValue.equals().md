@@ -6,8 +6,8 @@
         <td><div align="center"><b>Optional<b></div></td>
     </tr>
     <tr>
-        <td><div align="center"><code>other</code></div></td>
-        <td><div align="center"><code>{<a href="RangedValue">RangedValue</a>}</code></div></td>
+        <td><div align="center"><code>value</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="RangedValue">RangedValue</a>|[]}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>
@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Check if the <code><a href="RangedValue#properties">value</a></code> is equal to the <code><a href="RangedValue#properties">value</a></code> of another <a href="RangedValue">Ranged Value</a>.
+Check if the value is the same as the specified number or value of a specified <a href="RangedValue">Ranged Value</a>. Those values can be specified in an array to check if any of them matches all of its values with the ones of this constructor.

@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a handler storing information for <a href="Sprite">Sprite</a> rendering.
+Constructs a Handler storing information for <a href="Sprite">Sprite</a> rendering.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -83,18 +83,6 @@ Constructs a handler storing information for <a href="Sprite">Sprite</a> renderi
     </tr>
 </table>
 
-<h3>Events</h3>
-<table>
-    <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeRender</div></td>
-        <td><div align="center">afterRender</div></td>
-    </tr>
-</table>
-
 <h3>Construction types</h3>
 <table>
     <tr>
@@ -103,7 +91,7 @@ Constructs a handler storing information for <a href="Sprite">Sprite</a> renderi
     </tr>
     <tr>
         <td><div align="center">New constructor</div></td>
-        <td><div align="center"><code>sprite? {<a href="Sprite">Sprite</a>}</code>
+        <td><div align="center"><code>sprite {<a href="Sprite">Sprite</a>}</code>
                                 <br>
                                 <code>location? {<a href="Vector2">Vector2</a>|<a href="Vector4">Vector4</a>}</code>
                                 <br>
@@ -121,7 +109,7 @@ Constructs a handler storing information for <a href="Sprite">Sprite</a> renderi
                                 <br>
                                 <code>origin? {<a href="Vector2">Vector2</a>}</code>
                                 <br>
-                                <code>target? {<a href="Surface">Surface</a>|<a href="Overview#data-type-listing">int</a>:surface}</code></div></td>
+                                <code>target? {<a href="Surface">Surface</a>|<a href="Overview#data-type-listing">handle</a>:surface}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

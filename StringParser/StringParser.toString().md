@@ -27,4 +27,4 @@
 
 <h3>Description</h3>
 
-Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the string of this constructor, where linebreaks are replaced with spaces if not specified to use multiline.
+Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the string of this constructor, where linebreaks are replaced with spaces if multiline usage is not specified.

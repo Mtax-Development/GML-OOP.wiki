@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the shape property of this <a href="ParticleType">Particle Type</a>, which replaces its <a href="Sprite">Sprite</a> if it is set.
+Set the shape property of this <a href="ParticleType">Particle Type</a>, which replaces its <a href="Sprite">Sprite</a> if it is set. This change affects both new and existing particles.

@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the <a href="Sprite">Sprite</a> properties of particles of this <a href="ParticleType">Particle Type</a>, which replaces its <code><a href="ParticleType#properties">shape</a></code> is it is set. The <a href="Sprite">Sprite</a> can be animated using its own animation speed, unless it is set to match the <code><a href="ParticleType#properties">life</a></code> time of this <a href="ParticleType">Particle Type</a>. The animation will play from either the start to finish or randomized frames if specified.
+Set the <a href="Sprite">Sprite</a> properties of particles of this <a href="ParticleType">Particle Type</a>, which replaces its <code><a href="ParticleType#properties">shape</a></code> is it is set. Specified <a href="Sprite">Sprite</a> can be animated using its own animation speed, unless it is set to match the <code><a href="ParticleType#properties">life</a></code> time of this <a href="ParticleType">Particle Type</a>. The animation will play from either the start to finish or randomized frames if specified. This change affects both new and existing particles.

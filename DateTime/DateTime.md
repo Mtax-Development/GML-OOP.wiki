@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a container representing date and time.
+Constructs a Container representing date and time.
 
 <h3>Specification</h3>
 <table style="text_align:center;">

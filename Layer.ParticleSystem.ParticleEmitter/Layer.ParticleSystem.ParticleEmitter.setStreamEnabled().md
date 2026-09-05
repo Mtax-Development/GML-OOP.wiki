@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Toggle continous particle streaming.
+Toggle continuous particle streaming.

@@ -3,8 +3,8 @@
 None.
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">real</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
+<code>{<a href="Overview#data-type-listing">real</a>}</code>
 
 <h3>Description</h3>
 
-Return the vector length.
+Return vector length of this <code><a href="Vector2">Vector2</a></code>.

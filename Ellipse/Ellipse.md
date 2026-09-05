@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs an <b>Ellipse</b> shape.
+Constructs an <b>Ellipse</b> Shape, which is a <a href="Circle">Circle</a> that can be extended at single axis to fit between two points of its specified location. It is a series of triangles placed circularly from center, the amount of which equals the specified precision.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -24,7 +24,7 @@ Constructs an <b>Ellipse</b> shape.
     <tr>
         <td><div align="center">location</div></td>
         <td><div align="center"><code>{<a href="Vector4">Vector4</a>}</code></div></td>
-        <td><div align="center"><code>undefined</code></div></td>
+        <td><div align="center">None</div></td>
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
@@ -40,8 +40,14 @@ Constructs an <b>Ellipse</b> shape.
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
+        <td><div align="center">outline_size</div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
+        <td><div align="center"><code>0</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
         <td><div align="center">outline_color</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>}</code></div></td>
         <td><div align="center"><code>undefined</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
@@ -51,17 +57,11 @@ Constructs an <b>Ellipse</b> shape.
         <td><div align="center"><code>1</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
-</table>
-
-<h3>Events</h3>
-<table>
     <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeRender</div></td>
-        <td><div align="center">afterRender</div></td>
+        <td><div align="center">precision</div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:divisibleBy4}</code></div></td>
+        <td><div align="center"><code>24</code></div></td>
+        <td><div align="center">Yes</div></td>
     </tr>
 </table>
 
@@ -79,9 +79,17 @@ Constructs an <b>Ellipse</b> shape.
                                 <br>
                                 <code>fill_alpha? {<a href="Overview#data-type-listing">real</a>}</code>
                                 <br>
-                                <code>outline_color? {<a href="Overview#data-type-listing">int</a>:color}</code>
+                                <code>outline_size? {<a href="Overview#data-type-listing">int</a>}</code>
                                 <br>
-                                <code>outline_alpha? {<a href="Overview#data-type-listing">real</a>}</code></div></td>
+                                <code>outline_color? {<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>}</code>
+                                <br>
+                                <code>outline_alpha? {<a href="Overview#data-type-listing">real</a>}</code>
+                                <br>
+                                <code>precision? {<a href="Overview#data-type-listing">int</a>:divisibleBy4}</code></div></td>
+    </tr>
+    <tr>
+        <td><div align="center">From Circle</div></td>
+        <td><div align="center"><code>circle {<a href="Circle">Circle</a>}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

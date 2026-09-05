@@ -11,7 +11,7 @@
         <td><div align="center">No</div></td>
     </tr>
     <tr>
-        <td><div align="center"><code>getFull?</code></div></td>
+        <td><div align="center"><code>full?</code></div></td>
         <td><div align="center"><code>{<a href="Overview#data-type-listing">bool</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Get the pixel color on a specific spot on a <code><a href="Surface">Surface</a></code>. A full abgr 32bit information can be obtainted if specified.
+Get the color on a specific pixel on this <code><a href="Surface">Surface</a></code>. A full abgr 32bit information can be obtainted if specified.

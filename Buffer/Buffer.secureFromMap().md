@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Obfuscate and save a <a href="Map">Map</a> in this <code><a href="Buffer">Buffer</a></code>, fingerprinted for use on this device only. Arrays will be saved as DS <a href="List">List</a>s.
+Obfuscate and save a <a href="Map">Map</a> in this <code><a href="Buffer">Buffer</a></code>, after fingerprinting it for use only on the device executing the application. Arrays will be saved as DS <a href="List">List</a>s.

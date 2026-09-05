@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the data of the specified type from this <code><a href="Buffer">Buffer</a></code>, then advance its seek position by the number of bytes read. If multiple values are read, they will be returned in an array. All numbers are standardized to the <code>{<a href="Overview#data-type-listing">real</a>}</code> type, instead of types unique to buffers.
+Return the data of the specified type from this <code><a href="Buffer">Buffer</a></code>, then advance its seek position by the number of bytes read. If multiple values are read, they will be returned in an array. All returned numbers are standardized as the <code>{<a href="Overview#data-type-listing">real</a>}</code> type, instead of returning data types unique to buffers.

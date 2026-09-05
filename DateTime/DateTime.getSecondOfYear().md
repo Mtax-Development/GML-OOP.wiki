@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Get the number of which <code><a href="DateTime#properties">second</a></code> in the <code><a href="DateTime#properties">year</a></code> the date component is.
+Return the number of which <code><a href="DateTime#properties">second</a></code> in the <code><a href="DateTime#properties">year</a></code> the date component is.

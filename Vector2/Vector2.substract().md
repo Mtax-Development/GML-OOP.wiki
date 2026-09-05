@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Substract the values of this <code><a href="Vector2">Vector2</a></code> the specified value or the values of other specified <code><a href="Vector2">Vector2</a></code>.
+Substract the specified value from the respective values of this <code><a href="Vector2">Vector2</a></code>.

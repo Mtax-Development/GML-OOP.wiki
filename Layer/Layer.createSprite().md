@@ -18,8 +18,8 @@
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Layer">Layer</a>.<a href="Layer.SpriteElement">SpriteElement</a>} | On error: {<a href="Overview#data-type-listing">noone</a>}</code>
+<code>{<a href="Layer">Layer</a>.<a href="Layer.SpriteElement">SpriteElement</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 
-Create a <a href="Layer.SpriteElement">Sprite Element</a> on this <code><a href="Layer">Layer</a></code> and return it.
+Create a <a href="Layer.SpriteElement">Sprite Element</a> Resource on this <code><a href="Layer">Layer</a></code> and return it.

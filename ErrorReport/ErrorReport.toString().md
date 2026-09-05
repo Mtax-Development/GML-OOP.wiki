@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with the error and configuration data.
+Create a string representing this constructor. Overrides the <a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/string.htm">string()</a> conversion. Content will be represented with error and configuration data.

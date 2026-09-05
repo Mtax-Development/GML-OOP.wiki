@@ -31,7 +31,7 @@ Creating a <b>Buffer</b> is done by specifying <code>{<a href="Overview#data-typ
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:buffer}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:buffer}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>
@@ -51,8 +51,20 @@ Creating a <b>Buffer</b> is done by specifying <code>{<a href="Overview#data-typ
                                 <code>aligment? {<a href="Overview#data-type-listing">int</a>}</code></div></td>
     </tr>
     <tr>
+        <td><div align="center">From VertexBuffer</div></td>
+        <td><div align="center"><code>vertex<b>Buffer</b> {<a href="VertexBuffer">VertexBuffer</a>}</code>
+                                <br>
+                                <code>type {<a href="Overview#data-type-listing">constant</a>:<a href="https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/buffer_get_type.htm">buffer_[bufferType]</a>}</code>
+                                <br>
+                                <code>alignment? {<a href="Overview#data-type-listing">int</a>}</code>
+                                <br>
+                                <code>vertex_first? {<a href="Overview#data-type-listing">int</a>}</code>
+                                <br>
+                                <code>vertex_count? {<a href="Overview#data-type-listing">int</a>}</code></div></td>
+    </tr>
+    <tr>
         <td><div align="center">Wrapper</div></td>
-        <td><div align="center"><code>other {<a href="Overview#data-type-listing">int</a>:buffer}</code></div></td>
+        <td><div align="center"><code>other {<a href="Overview#data-type-listing">handle</a>:buffer}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

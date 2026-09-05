@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Queue</b> Data Structure, which stores data in a linear, first-in-first-out model that disallows order manipulation.
+Constructs a <b>Queue</b> Data Structure, which stores data in a linear, first-in-first-out model, which disallows order manipulation.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -22,7 +22,7 @@ Constructs a <b>Queue</b> Data Structure, which stores data in a linear, first-i
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:queue}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:queue}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>
@@ -39,7 +39,7 @@ Constructs a <b>Queue</b> Data Structure, which stores data in a linear, first-i
     </tr>
     <tr>
         <td><div align="center">Wrapper</div></td>
-        <td><div align="center"><code>queue {<a href="Overview#data-type-listing">int</a>:queue}</code></div></td>
+        <td><div align="center"><code>queue {<a href="Overview#data-type-listing">handle</a>:queue}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

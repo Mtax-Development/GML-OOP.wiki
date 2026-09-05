@@ -7,12 +7,12 @@
     </tr>
     <tr>
         <td><div align="center"><code>error_location?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:instance|<a href="Overview#data-type-listing">struct</a>|<a href="Overview#data-type-listing">string</a>|[]}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:instance|<a href="Overview#data-type-listing">string</a>|<a href="Overview#data-type-listing">struct</a>|[]}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
         <td><div align="center"><code>error_detail?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">struct</a>:exception|<a href="Overview#data-type-listing">string</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">string</a>|<a href="Overview#data-type-listing">struct</a>:exception}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
 </table>

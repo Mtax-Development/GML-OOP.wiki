@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return number of days between date components of this <code><a href="DateTime">DateTime</a></code> and an other one. Incomplete days are returned as a fraction.
+Return the number of days between this and a specified <code><a href="DateTime">DateTime</a></code>. Incomplete days will be returned as a fraction.

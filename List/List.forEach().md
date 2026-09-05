@@ -24,7 +24,7 @@
 
 Execute a function once for each element in this Data Structure. The following arguments will be provided to the function and can be accessed in it by using their name or the argument array: 
 <br>
-&emsp; • argument[0]: +i <code>{<a href="Overview#data-type-listing">int</a>}</code> 
+&emsp; • argument[0]: _i <code>{<a href="Overview#data-type-listing">int</a>}</code> 
 <br>
 &emsp; • argument[1]: _value <code>{<a href="Overview#data-type-listing">any</a>}</code> 
 <br>

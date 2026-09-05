@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Add to the values of this <code><a href="Vector4">Vector4</a></code> the specified value or the values of other specified <code><a href="Vector4">Vector4</a></code> or <a href="Vector2">Vector2</a>.
+Add the specified value to respective values of this <code><a href="Vector4">Vector4</a></code>.

@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the result of multiplication of either the values of this <code><a href="Vector4">Vector4</a></code> as a <a href="Vector2">Vector2</a> or them multiplied by the specified value or the ones of the specified <a href="Vector2">Vector2</a> or <code><a href="Vector4">Vector4</a></code> as a <code><a href="Vector4">Vector4</a></code>.
+Return the result of respectively multiplying the values of this <code><a href="Vector4">Vector4</a></code> by the specified value or its own properties if the value is not specified.

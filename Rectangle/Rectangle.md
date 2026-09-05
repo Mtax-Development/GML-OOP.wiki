@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Rectangle</b> shape.
+Constructs a two-dimensional <b>Rectangle</b> Shape, which is an unrotated region between two specified points.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -29,7 +29,7 @@ Constructs a <b>Rectangle</b> shape.
     </tr>
     <tr>
         <td><div align="center">fill_color</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color4">Color4</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>|<a href="Color4">Color4</a>}</code></div></td>
         <td><div align="center"><code>undefined</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
@@ -40,15 +40,15 @@ Constructs a <b>Rectangle</b> shape.
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
-        <td><div align="center">outline_color</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color4">Color4</a>}</code></div></td>
-        <td><div align="center"><code>undefined</code></div></td>
-        <td><div align="center">Yes</div></td>
-    </tr>
-    <tr>
         <td><div align="center">outline_size</div></td>
         <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>}</code></div></td>
         <td><div align="center"><code>0</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
+        <td><div align="center">outline_color</div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>|<a href="Color4">Color4</a>}</code></div></td>
+        <td><div align="center"><code>undefined</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
@@ -56,18 +56,6 @@ Constructs a <b>Rectangle</b> shape.
         <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>}</code></div></td>
         <td><div align="center"><code>1</code></div></td>
         <td><div align="center">Yes</div></td>
-    </tr>
-</table>
-
-<h3>Events</h3>
-<table>
-    <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeRender</div></td>
-        <td><div align="center">afterRender</div></td>
     </tr>
 </table>
 
@@ -81,15 +69,19 @@ Constructs a <b>Rectangle</b> shape.
         <td><div align="center">New constructor</div></td>
         <td><div align="center"><code>location {<a href="Vector4">Vector4</a>}</code>
                                 <br>
-                                <code>fill_color? {<a href="Overview#data-type-listing">int</a>:color|<a href="Color4">Color4</a>}</code>
+                                <code>fill_color? {<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>|<a href="Color4">Color4</a>}</code>
                                 <br>
                                 <code>fill_alpha? {<a href="Overview#data-type-listing">real</a>}</code>
                                 <br>
-                                <code>outline_color? {<a href="Overview#data-type-listing">int</a>:color|<a href="Color4">Color4</a>}</code>
-                                <br>
                                 <code>outline_size? {<a href="Overview#data-type-listing">int</a>}</code>
                                 <br>
+                                <code>outline_color? {<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>|<a href="Color4">Color4</a>}</code>
+                                <br>
                                 <code>outline_alpha? {<a href="Overview#data-type-listing">real</a>}</code></div></td>
+    </tr>
+    <tr>
+        <td><div align="center">From RoundRectangle</div></td>
+        <td><div align="center"><code>round<b>Rectangle</b> {<a href="RoundRectangle">RoundRectangle</a>}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

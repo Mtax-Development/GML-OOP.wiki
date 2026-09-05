@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Room</b> resource used to group and execute other resources.
+Constructs a <b>Room</b> Resource used to group and execute other Resources.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -23,7 +23,7 @@ Constructs a <b>Room</b> resource used to group and execute other resources.
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:room}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:room}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>
@@ -65,7 +65,7 @@ Constructs a <b>Room</b> resource used to group and execute other resources.
     </tr>
     <tr>
         <td><div align="center">previousRoom</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:room}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:room}</code></div></td>
         <td><div align="center"><code>undefined</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
@@ -85,7 +85,7 @@ Constructs a <b>Room</b> resource used to group and execute other resources.
     </tr>
     <tr>
         <td><div align="center">Wrapper</div></td>
-        <td><div align="center"><code>other {<a href="Overview#data-type-listing">int</a>:room}</code></div></td>
+        <td><div align="center"><code>other {<a href="Overview#data-type-listing">handle</a>:room}</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

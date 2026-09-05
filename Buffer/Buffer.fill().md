@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Fill this <code><a href="Buffer">Buffer</a></code> with data of the specified data type, starting from its start or the specified offset to it and ending if either the specified size in bytes has been written or the end of this <code><a href="Buffer">Buffer</a></code> is reached.
+Fill this <code><a href="Buffer">Buffer</a></code> with data of the specified data type, starting from its start or the specified offset from it, and ending if either the specified size in bytes has been written or the end of this <code><a href="Buffer">Buffer</a></code> was reached.

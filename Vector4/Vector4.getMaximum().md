@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the highest of all values or if the values are specified to be separated, the highlowest of each value pair.
+Return the highest of all values or if the values are specified to be separated, the highest of each value pair as <a href="Vector2">Vector2</a>.

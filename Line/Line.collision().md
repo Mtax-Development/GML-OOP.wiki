@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>object</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:object}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:object|<a href="Overview#data-type-listing">handle</a>:instance}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
@@ -17,7 +17,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>excludedInstance?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:instance}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:instance}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
@@ -33,8 +33,11 @@
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">int</a>|<a href="List">List</a>}</code>
+<code>{<a href="Overview#data-type-listing">handle</a>:<a href="Overview#data-type-listing">int</a>|<a href="List">List</a>}</code>
 
 <h3>Description</h3>
 
-Check for a collision within this Shape with instances of the specified object, treating the <code><a href="Line#properties">size</a></code> of this Shape as 1. Returns the ID of a single colliding instance or noone. If <a href="List">List</a> use is specified, a <a href="List">List</a> will be returned instead, either empty or containing IDs of the colliding instances. If specified, the additions to that <a href="List">List</a> can be ordered by distance from the center of the Shape.
+Check for the presence of precise colision masks or bounding boxes of all instances of the specified object or a single specified instance. An ID of any matching instance or <code>{<a href="Overview#data-type-listing">noone</a>}</code> will be returned, unless specified to return them in a <a href="List">List</a>, in which case any matching IDs will be added at the end of it. These additions can be pecified to be ordered by distance from the center of this Shape. An instance can be specified to exclude it from the result. 
+<br>
+<br>
+<b>NOTE:</b> The <code><a href="Line#properties">size</a></code> of this shape will be treated as 1 for this operation.

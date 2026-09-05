@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the <a href="Scale">Scale</a> of particles of this <a href="ParticleType">Particle Type</a>, which stretches them on the x and y axes.
+Set the <a href="Scale">Scale</a> of particles of this <a href="ParticleType">Particle Type</a>. This change affects both new and existing particles.

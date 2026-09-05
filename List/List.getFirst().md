@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return the first value in this <code><a href="List">List</a></code>. Returns <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="List">List</a></code> does not exists or is empty.
+Return the first value in this <code><a href="List">List</a></code> or <code>{<a href="Overview#data-type-listing">undefined</a>}</code> if this <code><a href="List">List</a></code> is empty or does not exist.

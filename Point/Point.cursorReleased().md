@@ -27,4 +27,4 @@
 
 <h3>Description</h3>
 
-Check if the cursor is over this Shape while the specified mouse button was released in this frame. If the device is specified, the position of the cursor on the GUI layer can be used.
+Check if the system cursor <code><a href="Point#properties">location</a></code> is over this Shape while its specified input was released this frame. A target device can be specified for use with multiple cursor input sources. In that case, its position can also be specified to be calculated according to current GUI layer size.

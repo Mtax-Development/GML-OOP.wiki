@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Get the number of days in the <code><a href="DateTime#properties">month</a></code> of the date component.
+Return the number of days in the <code><a href="DateTime#properties">month</a></code> of the date component.

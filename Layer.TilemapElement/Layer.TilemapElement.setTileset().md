@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>tileset</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:tileset}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:tileset}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>

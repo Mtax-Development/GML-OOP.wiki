@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>other</code></div></td>
-        <td><div align="center"><code>{<a href="Sprite">Sprite</a>|<a href="Overview#data-type-listing">int</a>:sprite}</code></div></td>
+        <td><div align="center"><code>{<a href="Sprite">Sprite</a>|<a href="Overview#data-type-listing">handle</a>:sprite}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>

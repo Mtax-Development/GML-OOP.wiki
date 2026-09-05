@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>decimalDotCount?</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>|<a href="Overview#data-type-listing">noone</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>|<a href="Overview#data-type-listing">all</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
 </table>
@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the string as a number if it contains numerical characters. A counter for the dot character can be specified to treat all remaining number characters as decimal places after that many dot characters were found in the string. Specifying it as 0 will treat the entire number as decimal. Specifying it as <code>{<a href="Overview#data-type-listing">noone</a>}</code> will treat the entire number as integer.
+Return the string as a number if it contains numerical characters. A separator counter can be specified to treat all remaining number characters as decimal places after that finding that many dot characters. It can also be specified either as 0 to treat the the entire number as a decimal or as <code>{<a href="Overview#data-type-listing">all</a>}</code> to treat it as an integer.

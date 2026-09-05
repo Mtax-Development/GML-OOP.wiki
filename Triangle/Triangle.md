@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>Triangle</b> shape.
+Constructs a two-dimensional <b>Triangle</b> Shape, connecting three specified points. The size of its outline is specified by scaled proportionally to the fill, enlarging it without altering its proportions.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -52,8 +52,14 @@ Constructs a <b>Triangle</b> shape.
         <td><div align="center">Yes</div></td>
     </tr>
     <tr>
+        <td><div align="center">outline_scale</div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>}</code></div></td>
+        <td><div align="center"><code>0</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
+    <tr>
         <td><div align="center">outline_color</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color3">Color3</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>|<a href="Color3">Color3</a>}</code></div></td>
         <td><div align="center"><code>undefined</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
@@ -62,18 +68,6 @@ Constructs a <b>Triangle</b> shape.
         <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>}</code></div></td>
         <td><div align="center"><code>1</code></div></td>
         <td><div align="center">Yes</div></td>
-    </tr>
-</table>
-
-<h3>Events</h3>
-<table>
-    <tr>
-        <td><div align="center"><b>Pre-execution</b></div></td>
-        <td><div align="center"><b>Post-execution</b></div></td>
-    </tr>
-    <tr>
-        <td><div align="center">beforeRender</div></td>
-        <td><div align="center">afterRender</div></td>
     </tr>
 </table>
 
@@ -95,7 +89,9 @@ Constructs a <b>Triangle</b> shape.
                                 <br>
                                 <code>fill_alpha? {<a href="Overview#data-type-listing">real</a>}</code>
                                 <br>
-                                <code>outline_color? {<a href="Overview#data-type-listing">int</a>:color|<a href="Color3">Color3</a>}</code>
+                                <code>outline_scale? {<a href="Overview#data-type-listing">real</a>}</code>
+                                <br>
+                                <code>outline_color? {<a href="Overview#data-type-listing">int</a>:color|<a href="Color2">Color2</a>|<a href="Color3">Color3</a>}</code>
                                 <br>
                                 <code>outline_alpha? {<a href="Overview#data-type-listing">real</a>}</code></div></td>
     </tr>

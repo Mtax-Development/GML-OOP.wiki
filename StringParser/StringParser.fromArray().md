@@ -23,4 +23,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the string into one created from connecting all values of the specified array. A specified connector string can be included in between parts of the string.
+Set the string to one created from connecting all values of the specified array. A specified connector string can be included in between parts of the string.

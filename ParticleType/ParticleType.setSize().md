@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the size properties of this <a href="ParticleType">Particle Type</a>, which multiplies the <a href="Scale">Scale</a> of the particles.
+Set the size properties of this <a href="ParticleType">Particle Type</a> to multiply the <a href="Scale">Scale</a> of the particles. This change affects only new particles.

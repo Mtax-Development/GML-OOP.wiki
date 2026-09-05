@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>particleSystem</code></div></td>
-        <td><div align="center"><code>{<a href="Layer.ParticleSystem">ParticleSystem</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Layer">Layer</a>.<a href="Layer.ParticleSystem">ParticleSystem</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
@@ -33,4 +33,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Directly create any number of Particles of this type in random locations within the specified Shape.
+Directly create any number of Particles of this type in random locations within the specified two-dimensional Shape.

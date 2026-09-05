@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>other</code></div></td>
-        <td><div align="center"><code>{<a href="Layer">Layer</a>|<a href="Overview#data-type-listing">int</a>:layer|<a href="Overview#data-type-listing">string</a>:layer}</code></div></td>
+        <td><div align="center"><code>{<a href="Layer">Layer</a>|<a href="Overview#data-type-listing">handle</a>:layer|<a href="Overview#data-type-listing">string</a>:layer}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>

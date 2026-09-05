@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>value</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Overview#data-type-listing">real</a>[]|<a href="Vector2">Vector2</a>|<a href="Scale">Scale</a>}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>|<a href="Overview#data-type-listing">real</a>[]|<a href="Scale">Scale</a>|<a href="Vector2">Vector2</a>}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>

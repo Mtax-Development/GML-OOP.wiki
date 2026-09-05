@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <a href="Layer.ParticleSystem.ParticleEmitter">Particle Emitter</a> resource in a <a href="Layer.ParticleSystem">Particle System</a>, used to create particles of a Particles Type in a region.
+Constructs a <a href="Layer.ParticleSystem.ParticleEmitter">Particle Emitter</a> Resource in a <a href="Layer.ParticleSystem">Particle System</a>, used to create particles of a Particles Type in a region.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -29,7 +29,7 @@ Constructs a <a href="Layer.ParticleSystem.ParticleEmitter">Particle Emitter</a>
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:particleEmitter}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:particleEmitter}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>

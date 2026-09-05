@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Execute the draw of this Shape as a sprite, using data of this constructor or specified replaced parts of it for this call only.
+Execute the draw of this Shape as a sprite, using data of this constructor or specified temporarily replaced parts.

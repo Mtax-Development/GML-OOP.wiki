@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a <b>List</b> Data Structure, which stores data in a linear model, offering flexibility while doing so. It is easily resized, sorted and manipulated in other ways.
+Constructs a <b>List</b> Data Structure, which stores data linearly and can be flexibly manipulated in terms of operations like sorting or resizing.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -22,7 +22,7 @@ Constructs a <b>List</b> Data Structure, which stores data in a linear model, of
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:list}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:list}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>
@@ -39,7 +39,7 @@ Constructs a <b>List</b> Data Structure, which stores data in a linear model, of
     </tr>
     <tr>
         <td><div align="center">Wrapper</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:list} list</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:list} list</code></div></td>
     </tr>
     <tr>
         <td><div align="center">Empty</div></td>

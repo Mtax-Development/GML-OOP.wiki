@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-Return a version of the string containing only its digits.
+Return a variation of the string containing only its digits.

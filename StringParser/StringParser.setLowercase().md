@@ -8,4 +8,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set all letters from English alphabet in the string to lowercase.
+Set all letters from the English alphabet in the string to their lowercase variation.

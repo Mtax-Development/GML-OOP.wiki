@@ -17,4 +17,4 @@
 
 <h3>Description</h3>
 
-Return the result of division of the values of this <code><a href="Vector2">Vector2</a></code> divided by the specified value or the ones of the specified <code><a href="Vector2">Vector2</a></code>. Attempts of division by 0 are ignored.
+Return the result of respectively dividing the values of this <code><a href="Vector2">Vector2</a></code> by the specified value, ignoring divison by 0.

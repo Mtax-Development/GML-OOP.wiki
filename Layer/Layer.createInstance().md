@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>object</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:object}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:object}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
@@ -23,7 +23,7 @@
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">int</a>:instance} | On error: {<a href="Overview#data-type-listing">noone</a>}</code>
+<code>{<a href="Overview#data-type-listing">handle</a>:instance} | On error: {<a href="Overview#data-type-listing">noone</a>}</code>
 
 <h3>Description</h3>
 

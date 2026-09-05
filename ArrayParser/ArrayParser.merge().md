@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>data...</code></div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">any</a>|<a href="Overview#data-type-listing">any</a>[]|con<a href="Overview#data-type-listing">struct</a>or:Parser|con<a href="Overview#data-type-listing">struct</a>or:DataStructure}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">any</a>|<a href="Overview#data-type-listing">any</a>[]|con<a href="Overview#data-type-listing">struct</a>or:parser|con<a href="Overview#data-type-listing">struct</a>or:dataStructure}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
 </table>

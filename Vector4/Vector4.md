@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a Vector container for two x and y coordinate pairs.
+Constructs a Container for two x and y coordinate pairs.
 <br>
 <br>
 It is a universal constructor containing two sets of values expressing two points on a two-dimensional plane, horizontal as x and vertical as y. This is the minimum information request to construct a rectangular shape in such space, which is the usual use of this constructor.
@@ -73,7 +73,7 @@ It is a universal constructor containing two sets of values expressing two point
     </tr>
     <tr>
         <td><div align="center">One number for all values</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">real</a>} value</code></div></td>
+        <td><div align="center"><code>value {<a href="Overview#data-type-listing">real</a>}</code></div></td>
         <td><div align="center"></div></td>
     </tr>
     <tr>

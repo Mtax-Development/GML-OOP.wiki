@@ -1,5 +1,5 @@
 <h3>Description</h3>
-Constructs a handler for parsing arrays.
+Constructs a Handler for parsing arrays.
 <br>
 <br>
 While this constructor is not intended to be constructed for every string in a project, it provides additional functionalities when advanced array manipulation is necessary.

@@ -29,7 +29,7 @@ Constructs a <a href="Layer.SpriteElement">Sprite Element</a> used to draw a <a 
     </tr>
     <tr>
         <td><div align="center">ID</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:spriteElement}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:spriteElement}</code></div></td>
         <td><div align="center">None</div></td>
         <td><div align="center">No</div></td>
     </tr>

@@ -3,7 +3,7 @@
 None.
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">struct</a>:nineslice} | On error: {<a href="Overview#data-type-listing">noone</a>}</code>
+<code>{<a href="Overview#data-type-listing">struct</a>:nineslice} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
 
 <h3>Description</h3>
 

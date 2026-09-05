@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the <code><a href="ParticleType#properties">alpha</a></code> property of particle of this <a href="ParticleType">Particle Type</a> to either one static value or a gradual change over the <code><a href="ParticleType#properties">life</a></code> time of each particle.
+Set the <code><a href="ParticleType#properties">alpha</a></code> property of particle of this <a href="ParticleType">Particle Type</a> to either one static value or a gradual change over the <code><a href="ParticleType#properties">life</a></code> time of each particle. This change affects both new and existing particles.

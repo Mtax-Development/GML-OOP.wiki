@@ -52,7 +52,7 @@
     </tr>
     <tr>
         <td><div align="center"><code>target?</code></div></td>
-        <td><div align="center"><code>{<a href="Surface">Surface</a>|<a href="Overview#data-type-listing">int</a>:surface}</code></div></td>
+        <td><div align="center"><code>{<a href="Surface">Surface</a>|<a href="Overview#data-type-listing">handle</a>:surface}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
 </table>
@@ -63,4 +63,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Execute the draw, using data of this constructor or specified replaced parts of it for this call only.
+Execute the draw, using data of this constructor or its specified temporarily replaced parts.

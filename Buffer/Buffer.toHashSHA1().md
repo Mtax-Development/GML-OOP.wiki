@@ -22,4 +22,4 @@
 
 <h3>Description</h3>
 
-Create a string representing entirety or part of data of this <code><a href="Buffer">Buffer</a></code> hashed by the SHA-1 algorithm. A byte offset can be specified for where the operation will start and then continue until either the specified size in bytes was affected or the end of this <code><a href="Buffer">Buffer</a></code> is reached.
+Create a string representing either the entirety or a part of data of this <code><a href="Buffer">Buffer</a></code> hashed by the SHA-1 algorithm. A byte offset can be specified for where the operation will start and continue until either the specified amount of bytes was affected or the end of this <code><a href="Buffer">Buffer</a></code> was reached.

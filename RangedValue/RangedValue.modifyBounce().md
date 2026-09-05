@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Modify the value by the specified number, then continously bounce it back towards the <a href="Range">Range</a> if it would exceed its boundary.
+Modify the value by the specified number, then continuously bounce it back towards the <a href="Range">Range</a> if it would exceed its boundary.

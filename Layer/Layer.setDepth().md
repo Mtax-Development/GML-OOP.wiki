@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set depth of this <code><a href="Layer">Layer</a></code>, which dictates its render sorting.
+Set the depth of this <code><a href="Layer">Layer</a></code>, which dictates its render sorting.

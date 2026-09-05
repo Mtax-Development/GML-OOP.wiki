@@ -1,5 +1,5 @@
 <h3>Description</h3>
-A container constructor storing information about a reported error.
+A Container constructor storing information about a reported error.
 
 <h3>Specification</h3>
 <table style="text_align:center;">
@@ -22,7 +22,7 @@ A container constructor storing information about a reported error.
     </tr>
     <tr>
         <td><div align="center">location</div></td>
-        <td><div align="center"><code>{<a href="Overview#data-type-listing">int</a>:instance|<a href="Overview#data-type-listing">struct</a>|<a href="Overview#data-type-listing">string</a>|[]}</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">handle</a>:instance|<a href="Overview#data-type-listing">struct</a>|<a href="Overview#data-type-listing">string</a>|[]}</code></div></td>
         <td><div align="center">No</div></td>
     </tr>
     <tr>
@@ -50,9 +50,9 @@ A container constructor storing information about a reported error.
     </tr>
     <tr>
         <td><div align="center">New element</div></td>
-        <td><div align="center"><code>location {<a href="Overview#data-type-listing">int</a>:instance|<a href="Overview#data-type-listing">struct</a>|<a href="Overview#data-type-listing">string</a>|[]}</code>
+        <td><div align="center"><code>location {<a href="Overview#data-type-listing">handle</a>:instance|<a href="Overview#data-type-listing">string</a>|<a href="Overview#data-type-listing">struct</a>|[]}</code>
                                 <br>
-                                <code>detail {<a href="Overview#data-type-listing">struct</a>:exception|<a href="Overview#data-type-listing">string</a>}</code>
+                                <code>detail {<a href="Overview#data-type-listing">string</a>|<a href="Overview#data-type-listing">struct</a>:exception}</code>
                                 <br>
                                 <code>callstack {<a href="Overview#data-type-listing">string</a>[]}</code>
                                 <br>

@@ -6,8 +6,8 @@
         <td><div align="center"><b>Optional<b></div></td>
     </tr>
     <tr>
-        <td><div align="center"><code>tiledata?</code></div></td>
-        <td><div align="center"><code>{<a href="Layer">Layer</a>.<a href="Layer.TilemapElement">TilemapElement</a>.<a href="Layer.TilemapElement.TileData">TileData</a>|<a href="Overview#data-type-listing">int</a>:tiledata}</code></div></td>
+        <td><div align="center"><code>tileData?</code></div></td>
+        <td><div align="center"><code>{<a href="Layer">Layer</a>.<a href="Layer.TilemapElement">TilemapElement</a>.<a href="Layer.TilemapElement.TileData">TileData</a>|<a href="Overview#data-type-listing">int</a>:tileData}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
 </table>

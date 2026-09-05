@@ -20,6 +20,11 @@
         <td><div align="center"><code>{<a href="Overview#data-type-listing">bool</a>}</code></div></td>
         <td><div align="center">Yes</div></td>
     </tr>
+    <tr>
+        <td><div align="center"><code>includeOutline?</code></div></td>
+        <td><div align="center"><code>{<a href="Overview#data-type-listing">bool</a>}</code></div></td>
+        <td><div align="center">Yes</div></td>
+    </tr>
 </table>
 
 <h3>Returns</h3>
@@ -27,4 +32,4 @@
 
 <h3>Description</h3>
 
-Check if the system cursor is over this Shape while its specified mouse button is pressed or held. If the device is specified, the position of the cursor on the GUI layer can be used.
+Check if the system cursor <code><a href="Rectangle#properties">location</a></code> is over this Shape while its specified input is being held this frame. The <code><a href="Rectangle#properties">location</a></code> of this Shape can include the outer edge of its outline if specified. A target device can be specified for use with multiple cursor input sources. In that case, its position can also be specified to be calculated according to current GUI layer size.

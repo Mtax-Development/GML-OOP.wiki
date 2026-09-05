@@ -28,4 +28,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Replace the specified target parts of the string with specified substitute string, either in its all instances or the specified count of times, as they are found from left to right.
+Replace the specified target parts of the string with specified substitute string, either in its all instances or the specified amount of times, by searching for them from the start of the string to its end.

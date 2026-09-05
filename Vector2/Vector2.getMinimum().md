@@ -7,4 +7,4 @@ None.
 
 <h3>Description</h3>
 
-sReturn the lowest of both values.
+Return the lowest of both values.

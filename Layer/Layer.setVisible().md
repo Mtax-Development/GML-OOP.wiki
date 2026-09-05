@@ -18,4 +18,4 @@ Not applicable.
 
 <h3>Description</h3>
 
-Set the visiblity property for all elements of this <code><a href="Layer">Layer</a></code>. Instances on a <code><a href="Layer">Layer</a></code> that is not visible will not have their Draw Events run.
+Set the visiblity property for all elements of this <code><a href="Layer">Layer</a></code>. Instances on a <code><a href="Layer">Layer</a></code> that is not visible will not have their Draw Events executed.

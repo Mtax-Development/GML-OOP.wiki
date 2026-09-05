@@ -13,8 +13,8 @@
 </table>
 
 <h3>Returns</h3>
-<code>{<a href="Overview#data-type-listing">bool</a>} | On error: {<a href="Overview#data-type-listing">undefined</a>}</code>
+<code>{<a href="Overview#data-type-listing">bool</a>}</code>
 
 <h3>Description</h3>
 
-Check if this and other array have the same content.
+Check if this and specified array have the same content.
